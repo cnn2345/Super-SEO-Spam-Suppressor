@@ -7182,7 +7182,6 @@ neg {name=221vhw1.shop; types=domain;}
 neg {name=221vin.com; types=domain;}
 neg {name=221war.tokyo; types=domain;}
 neg {name=221x38.cyou; types=domain;}
-neg {name=222-t.com; types=domain;}
 neg {name=222.5634111.com; types=domain;}
 neg {name=22222hb.com; types=domain;}
 neg {name=222354.info; types=domain;}
@@ -36454,7 +36453,6 @@ neg {name=allergiker-urlaub.buzz; types=domain;}
 neg {name=allergocover.care; types=domain;}
 neg {name=allergy-relief-guide.info; types=domain;}
 neg {name=allerhand-md.de; types=domain;}
-neg {name=allerleitrendshop.de; types=domain;}
 neg {name=allerockgunho.tk; types=domain;}
 neg {name=alleroed-mc.dk; types=domain;}
 neg {name=allerterre.site; types=domain;}
@@ -77299,7 +77297,6 @@ neg {name=chilviebuydenmay.tk; types=domain;}
 neg {name=chilwiribowhoufan.cf; types=domain;}
 neg {name=chimacakara.ga; types=domain;}
 neg {name=chimavolthengerp.tk; types=domain;}
-neg {name=chimballsas.com; types=domain;}
 neg {name=chimedaful.tk; types=domain;}
 neg {name=chimembtalisboi.ml; types=domain;}
 neg {name=chimeneasyaccesorios.es; types=domain;}
@@ -91271,7 +91268,6 @@ neg {name=crypsinbissnenaba.tk; types=domain;}
 neg {name=crypsiomitusyn.tk; types=domain;}
 neg {name=crypsoftremlilipop.tk; types=domain;}
 neg {name=crypteo.io; types=domain;}
-neg {name=crypto-bulot.com; types=domain;}
 neg {name=crypto-currency-exchanges.trade; types=domain;}
 neg {name=crypto-institute.com; types=domain;}
 neg {name=crypto-major.com; types=domain;}
@@ -103924,7 +103920,6 @@ neg {name=divolminsteepisi.cf; types=domain;}
 neg {name=divorce-success.com; types=domain;}
 neg {name=divorcepetition.xyz; types=domain;}
 neg {name=divorcioenciudadreal.es; types=domain;}
-neg {name=divorion.com; types=domain;}
 neg {name=divtgt.tokyo; types=domain;}
 neg {name=divxlemaces.tk; types=domain;}
 neg {name=diwadanbiha.gq; types=domain;}
@@ -236234,7 +236229,6 @@ neg {name=novalyxlabs.fr; types=domain;}
 neg {name=novalyxlabsfr.fr; types=domain;}
 neg {name=novambients.de; types=domain;}
 neg {name=novamenstruhilfe.de; types=domain;}
-neg {name=novando.de; types=domain;}
 neg {name=novanw.net; types=domain;}
 neg {name=novaoutletshopcheckout.online; types=domain;}
 neg {name=novaoutletshopcheckout.site; types=domain;}
@@ -251593,7 +251587,6 @@ neg {name=patagoniafrance.fr; types=domain;}
 neg {name=patagoniamagasinfrance.fr; types=domain;}
 neg {name=patagoniaoutlet.fr; types=domain;}
 neg {name=patagoniaoutletfrance.fr; types=domain;}
-neg {name=patagoniasat.at; types=domain;}
 neg {name=patagoniasparis.fr; types=domain;}
 neg {name=patagsfulteno.tk; types=domain;}
 neg {name=patalcatanu.ga; types=domain;}
@@ -334971,6 +334964,7 @@ neg {name=trade-call.com; types=domain;}
 neg {name=trade-forex-online.space; types=domain;}
 neg {name=trade-industry.eu; types=domain;}
 neg {name=trade-money.cam; types=domain;}
+neg {name=trade-pro.io; types=domain;}
 neg {name=trade-republic-france.fr; types=domain;}
 neg {name=trade-shop.online; types=domain;}
 neg {name=trade-x.net; types=domain;}
@@ -378308,7 +378302,6 @@ neg {name=xxxxcams.xyz; types=domain;}
 neg {name=xxxxclipblog.agency; types=domain;}
 neg {name=xxxxcumwap.buzz; types=domain;}
 neg {name=xxxxhereforum.buzz; types=domain;}
-neg {name=xxxxlutz.shop; types=domain;}
 neg {name=xxxxnewsxcams.xyz; types=domain;}
 neg {name=xxxxnxxhd.agency; types=domain;}
 neg {name=xxxxredhorny.agency; types=domain;}
@@ -389251,6 +389244,7 @@ neg {name=zigb41d.work; types=domain;}
 neg {name=zigcynacomta.tk; types=domain;}
 neg {name=zigggastclapavexib.tk; types=domain;}
 neg {name=ziggssanchintvani.tk; types=domain;}
+neg {name=zignalor.at; types=domain;}
 neg {name=zigoko.bar; types=domain;}
 neg {name=zigora.tokyo; types=domain;}
 neg {name=zigsai.bar; types=domain;}
