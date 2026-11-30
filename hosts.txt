@@ -5486,8 +5486,6 @@
 0.0.0.0 www.1-coolzino.fr
 0.0.0.0 1-jj.xyz
 0.0.0.0 www.1-jj.xyz
-0.0.0.0 1-rx-shop.com
-0.0.0.0 www.1-rx-shop.com
 0.0.0.0 1-speaking.com
 0.0.0.0 www.1-speaking.com
 0.0.0.0 1-win.fr
@@ -6344,6 +6342,8 @@
 0.0.0.0 www.123tng.buzz
 0.0.0.0 123vin.com
 0.0.0.0 www.123vin.com
+0.0.0.0 123woning.com
+0.0.0.0 www.123woning.com
 0.0.0.0 123xrw.shop
 0.0.0.0 www.123xrw.shop
 0.0.0.0 1243278.com
@@ -11254,8 +11254,6 @@
 0.0.0.0 www.1ne6hz.cyou
 0.0.0.0 1neegr8.shop
 0.0.0.0 www.1neegr8.shop
-0.0.0.0 1netzteil.de
-0.0.0.0 www.1netzteil.de
 0.0.0.0 1neuq.cyou
 0.0.0.0 www.1neuq.cyou
 0.0.0.0 1newstoregame.com
@@ -60234,10 +60232,6 @@
 0.0.0.0 www.abobfolgaupi.ml
 0.0.0.0 abocakchanmoti.tk
 0.0.0.0 www.abocakchanmoti.tk
-0.0.0.0 abodeare.com
-0.0.0.0 www.abodeare.com
-0.0.0.0 abodeena.com
-0.0.0.0 www.abodeena.com
 0.0.0.0 abodespot.com
 0.0.0.0 www.abodespot.com
 0.0.0.0 abodisneyplus.fr
@@ -69214,6 +69208,8 @@
 0.0.0.0 www.aiajmz.tokyo
 0.0.0.0 aiakid.rest
 0.0.0.0 www.aiakid.rest
+0.0.0.0 aiakku.de
+0.0.0.0 www.aiakku.de
 0.0.0.0 aiallure.com
 0.0.0.0 www.aiallure.com
 0.0.0.0 aialone.xyz
@@ -94676,6 +94672,8 @@
 0.0.0.0 www.autohaus-keilhauer.de
 0.0.0.0 autohaus-talk.de
 0.0.0.0 www.autohaus-talk.de
+0.0.0.0 autohaus-wustenberg.de
+0.0.0.0 www.autohaus-wustenberg.de
 0.0.0.0 autohauselsdorf.de
 0.0.0.0 www.autohauselsdorf.de
 0.0.0.0 autohausfuerst.de
@@ -116612,6 +116610,8 @@
 0.0.0.0 www.bitportfolio.de
 0.0.0.0 bitprofix.com
 0.0.0.0 www.bitprofix.com
+0.0.0.0 bitpsolution.com
+0.0.0.0 www.bitpsolution.com
 0.0.0.0 bitreactor.dk
 0.0.0.0 www.bitreactor.dk
 0.0.0.0 bitrotervadore.gq
@@ -124448,8 +124448,6 @@
 0.0.0.0 www.boxklimade.com
 0.0.0.0 boxlcw.bar
 0.0.0.0 www.boxlcw.bar
-0.0.0.0 boxloadpallet.com
-0.0.0.0 www.boxloadpallet.com
 0.0.0.0 boxmailserver-283.xyz
 0.0.0.0 www.boxmailserver-283.xyz
 0.0.0.0 boxmaster.org
@@ -126598,6 +126596,8 @@
 0.0.0.0 www.brennholz-pellets.com
 0.0.0.0 brennholz-quelle.de
 0.0.0.0 www.brennholz-quelle.de
+0.0.0.0 brennholz-sale.com
+0.0.0.0 www.brennholz-sale.com
 0.0.0.0 brennholz-wieslohn.de
 0.0.0.0 www.brennholz-wieslohn.de
 0.0.0.0 brennholz-world.at
@@ -144756,6 +144756,8 @@
 0.0.0.0 www.catw.info
 0.0.0.0 catwacuretlygun.cf
 0.0.0.0 www.catwacuretlygun.cf
+0.0.0.0 catwebshop.com
+0.0.0.0 www.catwebshop.com
 0.0.0.0 catwolf.org
 0.0.0.0 www.catwolf.org
 0.0.0.0 catysofremar.tk
@@ -167656,8 +167658,6 @@
 0.0.0.0 www.coindigital.xyz
 0.0.0.0 coinediswarene.gq
 0.0.0.0 www.coinediswarene.gq
-0.0.0.0 coinentvklp.top
-0.0.0.0 www.coinentvklp.top
 0.0.0.0 coinfund.xyz
 0.0.0.0 www.coinfund.xyz
 0.0.0.0 coinglobal.xyz
@@ -200198,8 +200198,6 @@
 0.0.0.0 www.dewebphypu.tk
 0.0.0.0 deweeranacsmonsre.ga
 0.0.0.0 www.deweeranacsmonsre.ga
-0.0.0.0 deweins.com
-0.0.0.0 www.deweins.com
 0.0.0.0 dewelviking.tk
 0.0.0.0 www.dewelviking.tk
 0.0.0.0 dewesraveperfland.tk
@@ -222396,6 +222394,8 @@
 0.0.0.0 www.easycleancook.com
 0.0.0.0 easycleanswpeden.tk
 0.0.0.0 www.easycleanswpeden.tk
+0.0.0.0 easycontainer-gmbh.de
+0.0.0.0 www.easycontainer-gmbh.de
 0.0.0.0 easyconvenient.com
 0.0.0.0 www.easyconvenient.com
 0.0.0.0 easydealforever.xyz
@@ -227638,6 +227638,8 @@
 0.0.0.0 www.einfachknorke.de
 0.0.0.0 einfachlagerverwaltung.de
 0.0.0.0 www.einfachlagerverwaltung.de
+0.0.0.0 einfachmobel.com
+0.0.0.0 www.einfachmobel.com
 0.0.0.0 einfahbacken.de
 0.0.0.0 www.einfahbacken.de
 0.0.0.0 einigkeit-tettenweis.de
@@ -228472,8 +228474,6 @@
 0.0.0.0 www.ekzjhg.bar
 0.0.0.0 ekzjhg.rest
 0.0.0.0 www.ekzjhg.rest
-0.0.0.0 ekzsale.shop
-0.0.0.0 www.ekzsale.shop
 0.0.0.0 ekzx.cc
 0.0.0.0 www.ekzx.cc
 0.0.0.0 ekzywn.rest
@@ -233072,6 +233072,8 @@
 0.0.0.0 www.engineeredmodernapplications.buzz
 0.0.0.0 engines.tv
 0.0.0.0 www.engines.tv
+0.0.0.0 enginflux.at
+0.0.0.0 www.enginflux.at
 0.0.0.0 engjfg.tokyo
 0.0.0.0 www.engjfg.tokyo
 0.0.0.0 englandsoccerfanstore.com
@@ -265320,8 +265322,6 @@
 0.0.0.0 www.fortiremafurdough.cf
 0.0.0.0 fortirerire.tk
 0.0.0.0 www.fortirerire.tk
-0.0.0.0 fortis-heizoel.de
-0.0.0.0 www.fortis-heizoel.de
 0.0.0.0 fortis-prime.com
 0.0.0.0 www.fortis-prime.com
 0.0.0.0 fortisagipar.tk
@@ -276882,6 +276882,8 @@
 0.0.0.0 www.gakker.eu
 0.0.0.0 gakspyn.tokyo
 0.0.0.0 www.gakspyn.tokyo
+0.0.0.0 galabau-brennholz.com
+0.0.0.0 www.galabau-brennholz.com
 0.0.0.0 galabau-trautmann.de
 0.0.0.0 www.galabau-trautmann.de
 0.0.0.0 galabingo-casino.fr
@@ -278338,8 +278340,6 @@
 0.0.0.0 www.gartenbau-blomberg.de
 0.0.0.0 gartenbau-service.de
 0.0.0.0 www.gartenbau-service.de
-0.0.0.0 gartenbaukunster.de
-0.0.0.0 www.gartenbaukunster.de
 0.0.0.0 gartenbaurheinruhr.de
 0.0.0.0 www.gartenbaurheinruhr.de
 0.0.0.0 gartenbedarf-online.com
@@ -280832,6 +280832,8 @@
 0.0.0.0 www.geirodefmoiplanun.ml
 0.0.0.0 geiromumema.ml
 0.0.0.0 www.geiromumema.ml
+0.0.0.0 geisleranhanger.de
+0.0.0.0 www.geisleranhanger.de
 0.0.0.0 geislurourunarde.ml
 0.0.0.0 www.geislurourunarde.ml
 0.0.0.0 geisopgeco.tk
@@ -301822,8 +301824,6 @@
 0.0.0.0 www.gym-nation.de
 0.0.0.0 gym-shark-france.fr
 0.0.0.0 www.gym-shark-france.fr
-0.0.0.0 gym2goshop.de
-0.0.0.0 www.gym2goshop.de
 0.0.0.0 gymanoi.xyz
 0.0.0.0 www.gymanoi.xyz
 0.0.0.0 gymcnba.tokyo
@@ -303984,8 +303984,6 @@
 0.0.0.0 www.habitat-impact-positif.fr
 0.0.0.0 habitataro.com
 0.0.0.0 www.habitataro.com
-0.0.0.0 habitatero.com
-0.0.0.0 www.habitatero.com
 0.0.0.0 habitatovae.com
 0.0.0.0 www.habitatovae.com
 0.0.0.0 habitspaschers.fr
@@ -346150,6 +346148,8 @@
 0.0.0.0 www.investissement-ehpad-2023.fr
 0.0.0.0 investissement.strategie-business.com
 0.0.0.0 www.investissement.strategie-business.com
+0.0.0.0 investissement.svbs-ltd.com
+0.0.0.0 www.investissement.svbs-ltd.com
 0.0.0.0 investixcrypto.com
 0.0.0.0 www.investixcrypto.com
 0.0.0.0 investly-explained.com
@@ -368492,8 +368492,6 @@
 0.0.0.0 www.kaminexpertstore.com
 0.0.0.0 kamingmbh.de
 0.0.0.0 www.kamingmbh.de
-0.0.0.0 kaminholz-deppes.com
-0.0.0.0 www.kaminholz-deppes.com
 0.0.0.0 kaminholz-premium.de
 0.0.0.0 www.kaminholz-premium.de
 0.0.0.0 kaminholz-wohnort.com
@@ -369138,6 +369136,8 @@
 0.0.0.0 www.kartamelejensie.cf
 0.0.0.0 karteczki3d.pl
 0.0.0.0 www.karteczki3d.pl
+0.0.0.0 kartensammlungen.com
+0.0.0.0 www.kartensammlungen.com
 0.0.0.0 kartideajesszo.ml
 0.0.0.0 www.kartideajesszo.ml
 0.0.0.0 kartnucremoteva.tk
@@ -378482,8 +378482,6 @@
 0.0.0.0 www.kosatil.xyz
 0.0.0.0 kosdebalweilock.ml
 0.0.0.0 www.kosdebalweilock.ml
-0.0.0.0 kosecikva.com
-0.0.0.0 www.kosecikva.com
 0.0.0.0 kosesobalunchver.cf
 0.0.0.0 www.kosesobalunchver.cf
 0.0.0.0 kosguk.es
@@ -424922,6 +424920,8 @@
 0.0.0.0 www.maverfire.tk
 0.0.0.0 maverification.fr
 0.0.0.0 www.maverification.fr
+0.0.0.0 maveroflipatm.com
+0.0.0.0 www.maveroflipatm.com
 0.0.0.0 maverruckgagghardhelp.tk
 0.0.0.0 www.maverruckgagghardhelp.tk
 0.0.0.0 maveweaphi.cf
@@ -424962,6 +424962,8 @@
 0.0.0.0 www.maviwhaphorithern.tk
 0.0.0.0 mavkfh.rest
 0.0.0.0 www.mavkfh.rest
+0.0.0.0 mavordenoatm.com
+0.0.0.0 www.mavordenoatm.com
 0.0.0.0 mavorsehsderlacar.tk
 0.0.0.0 www.mavorsehsderlacar.tk
 0.0.0.0 mavulcatiro.ga
@@ -447172,6 +447174,8 @@
 0.0.0.0 www.msvqti.bar
 0.0.0.0 msvqti.rest
 0.0.0.0 www.msvqti.rest
+0.0.0.0 msw-handel.de
+0.0.0.0 www.msw-handel.de
 0.0.0.0 mswcdsd.bar
 0.0.0.0 www.mswcdsd.bar
 0.0.0.0 mswczq.rest
@@ -472160,6 +472164,8 @@
 0.0.0.0 www.nordparisien.fr
 0.0.0.0 nordpass.fr
 0.0.0.0 www.nordpass.fr
+0.0.0.0 nordroestkaffee.shop
+0.0.0.0 www.nordroestkaffee.shop
 0.0.0.0 nordsee-agrar.com
 0.0.0.0 www.nordsee-agrar.com
 0.0.0.0 nordsmitpoper.tk
@@ -482306,8 +482312,6 @@
 0.0.0.0 www.officialadresim.biz
 0.0.0.0 officialdtspharmacy.shop
 0.0.0.0 www.officialdtspharmacy.shop
-0.0.0.0 officialdubaichocolate.shop
-0.0.0.0 www.officialdubaichocolate.shop
 0.0.0.0 officialeventss.buzz
 0.0.0.0 www.officialeventss.buzz
 0.0.0.0 officialfixdessertchocolatier.com
@@ -510478,6 +510482,8 @@
 0.0.0.0 www.petscysighpersgrosar.cf
 0.0.0.0 petsdouthecharpo.cf
 0.0.0.0 www.petsdouthecharpo.cf
+0.0.0.0 petsend.execturm.shop
+0.0.0.0 www.petsend.execturm.shop
 0.0.0.0 petserenviarec.tk
 0.0.0.0 www.petserenviarec.tk
 0.0.0.0 petsfanatic.com
@@ -546094,6 +546100,8 @@
 0.0.0.0 www.quenawiltiho.gq
 0.0.0.0 quendora.com
 0.0.0.0 www.quendora.com
+0.0.0.0 quendronal.com
+0.0.0.0 www.quendronal.com
 0.0.0.0 queneatingcheemon.cf
 0.0.0.0 www.queneatingcheemon.cf
 0.0.0.0 queneocresakprim.gq
@@ -554414,8 +554422,6 @@
 0.0.0.0 www.raporttehling.tk
 0.0.0.0 rapowordnaru.tk
 0.0.0.0 www.rapowordnaru.tk
-0.0.0.0 rapp-brennholz.com
-0.0.0.0 www.rapp-brennholz.com
 0.0.0.0 rappdeditan.tk
 0.0.0.0 www.rappdeditan.tk
 0.0.0.0 rappel-ameii.fr
@@ -555382,8 +555388,6 @@
 0.0.0.0 www.raumbauteile.com
 0.0.0.0 raumduftpflegebedarf.com
 0.0.0.0 www.raumduftpflegebedarf.com
-0.0.0.0 raumgartenwerk.de
-0.0.0.0 www.raumgartenwerk.de
 0.0.0.0 raumonmagire.ml
 0.0.0.0 www.raumonmagire.ml
 0.0.0.0 raumyburmemoo.tk
@@ -589294,6 +589298,8 @@
 0.0.0.0 www.sbgvdrc.bar
 0.0.0.0 sbhatzw.rest
 0.0.0.0 www.sbhatzw.rest
+0.0.0.0 sbhbrennholzhandelug.de
+0.0.0.0 www.sbhbrennholzhandelug.de
 0.0.0.0 sbhscc.bar
 0.0.0.0 www.sbhscc.bar
 0.0.0.0 sbhscc.rest
@@ -591216,8 +591222,6 @@
 0.0.0.0 www.scilwebpathecanne.ga
 0.0.0.0 scimatricscoachingclasses.in.net
 0.0.0.0 www.scimatricscoachingclasses.in.net
-0.0.0.0 scimonge.com
-0.0.0.0 www.scimonge.com
 0.0.0.0 scinanmirava.tk
 0.0.0.0 www.scinanmirava.tk
 0.0.0.0 scincallandbuhyd.ga
@@ -599262,8 +599266,6 @@
 0.0.0.0 www.sevabati.gq
 0.0.0.0 sevacomsau.tk
 0.0.0.0 www.sevacomsau.tk
-0.0.0.0 sevatrix.com
-0.0.0.0 www.sevatrix.com
 0.0.0.0 sevbesau.xyz
 0.0.0.0 www.sevbesau.xyz
 0.0.0.0 sevdrr.rest
@@ -600708,6 +600710,8 @@
 0.0.0.0 www.sfraide.fr
 0.0.0.0 sfral3.shop
 0.0.0.0 www.sfral3.shop
+0.0.0.0 sfraldruko.at
+0.0.0.0 www.sfraldruko.at
 0.0.0.0 sfrb8i.cyou
 0.0.0.0 www.sfrb8i.cyou
 0.0.0.0 sfrbusiness-mobiles.fr
@@ -606830,6 +606834,8 @@
 0.0.0.0 www.sissimnracomp.tk
 0.0.0.0 sissioconbyrea.tk
 0.0.0.0 www.sissioconbyrea.tk
+0.0.0.0 sissoko-keita.com
+0.0.0.0 www.sissoko-keita.com
 0.0.0.0 sissumeteatemp.gq
 0.0.0.0 www.sissumeteatemp.gq
 0.0.0.0 sissy-piss-diaper-porn.ru
@@ -635326,8 +635332,6 @@
 0.0.0.0 www.swathokuladbenchia.tk
 0.0.0.0 swatnidila.tk
 0.0.0.0 www.swatnidila.tk
-0.0.0.0 swatpants.com
-0.0.0.0 www.swatpants.com
 0.0.0.0 swattering.com
 0.0.0.0 www.swattering.com
 0.0.0.0 swatubcloussacge.tk
@@ -637246,6 +637250,8 @@
 0.0.0.0 www.sysdarofacta.gq
 0.0.0.0 sysdazokena.tk
 0.0.0.0 www.sysdazokena.tk
+0.0.0.0 syselforst.cz
+0.0.0.0 www.syselforst.cz
 0.0.0.0 sysgokidtaron.tk
 0.0.0.0 www.sysgokidtaron.tk
 0.0.0.0 syshizhi.com
@@ -651190,6 +651196,8 @@
 0.0.0.0 www.terusterpbulkzupf.ga
 0.0.0.0 tervalomicon.tk
 0.0.0.0 www.tervalomicon.tk
+0.0.0.0 tervandoka.com
+0.0.0.0 www.tervandoka.com
 0.0.0.0 tervanicorla.ml
 0.0.0.0 www.tervanicorla.ml
 0.0.0.0 tervechohocre.ga
@@ -703906,8 +703914,6 @@
 0.0.0.0 www.velimese-bld.gov.tr
 0.0.0.0 velinurero.tk
 0.0.0.0 www.velinurero.tk
-0.0.0.0 velionpartner.net
-0.0.0.0 www.velionpartner.net
 0.0.0.0 velipawmacktreeh.gq
 0.0.0.0 www.velipawmacktreeh.gq
 0.0.0.0 veliqo.fr
@@ -704000,6 +704006,8 @@
 0.0.0.0 www.velthebepoti.gq
 0.0.0.0 veltingdellra.tk
 0.0.0.0 www.veltingdellra.tk
+0.0.0.0 veltriscapital.com
+0.0.0.0 www.veltriscapital.com
 0.0.0.0 velttemptavesinlie.gq
 0.0.0.0 www.velttemptavesinlie.gq
 0.0.0.0 velucrafounquikind.gq
@@ -715716,8 +715724,6 @@
 0.0.0.0 www.viomunconszil.tk
 0.0.0.0 vioneonalfufar.tk
 0.0.0.0 www.vioneonalfufar.tk
-0.0.0.0 vionicmexico.com
-0.0.0.0 www.vionicmexico.com
 0.0.0.0 vionicshoesfrance.fr
 0.0.0.0 www.vionicshoesfrance.fr
 0.0.0.0 vionrenores.tk
@@ -716248,6 +716254,8 @@
 0.0.0.0 www.virejimcula.cf
 0.0.0.0 virekabsandthani.tk
 0.0.0.0 www.virekabsandthani.tk
+0.0.0.0 virelagentatm.com
+0.0.0.0 www.virelagentatm.com
 0.0.0.0 virelmoewant.tk
 0.0.0.0 www.virelmoewant.tk
 0.0.0.0 virement-boursorama.fr
@@ -716738,8 +716746,6 @@
 0.0.0.0 www.vitalassur-formulaire.fr
 0.0.0.0 vitalassur.fr
 0.0.0.0 www.vitalassur.fr
-0.0.0.0 vitaldelikatesse.com
-0.0.0.0 www.vitaldelikatesse.com
 0.0.0.0 vitale-actualisation.fr
 0.0.0.0 www.vitale-actualisation.fr
 0.0.0.0 vitale-actualiser.fr
@@ -716922,6 +716928,8 @@
 0.0.0.0 www.vitals-formulairs.fr
 0.0.0.0 vitamin-ss.xyz
 0.0.0.0 www.vitamin-ss.xyz
+0.0.0.0 vitaminedirekt.com
+0.0.0.0 www.vitaminedirekt.com
 0.0.0.0 vitaminizingfrshc.buzz
 0.0.0.0 www.vitaminizingfrshc.buzz
 0.0.0.0 vitaminz.si
@@ -731526,6 +731534,8 @@
 0.0.0.0 www.westfielde.fr
 0.0.0.0 westfieldfrance.fr
 0.0.0.0 www.westfieldfrance.fr
+0.0.0.0 westflethpassage.shop
+0.0.0.0 www.westflethpassage.shop
 0.0.0.0 westflicrupfo.tk
 0.0.0.0 www.westflicrupfo.tk
 0.0.0.0 westflorsuppvinxand.ga
@@ -751666,6 +751676,8 @@
 0.0.0.0 www.xmanour.xyz
 0.0.0.0 xmanpower.fr
 0.0.0.0 www.xmanpower.fr
+0.0.0.0 xmasschmuck.com
+0.0.0.0 www.xmasschmuck.com
 0.0.0.0 xmate.pp.ua
 0.0.0.0 www.xmate.pp.ua
 0.0.0.0 xmb.cc
@@ -776578,6 +776590,8 @@
 0.0.0.0 www.zaloweb.vn
 0.0.0.0 zalsivibilis.tk
 0.0.0.0 www.zalsivibilis.tk
+0.0.0.0 zalvori.com
+0.0.0.0 www.zalvori.com
 0.0.0.0 zam7s90.cyou
 0.0.0.0 www.zam7s90.cyou
 0.0.0.0 zamaccajassangperc.ga
@@ -784162,6 +784176,8 @@
 0.0.0.0 www.zuluspins-fr.fr
 0.0.0.0 zuluuc.dk
 0.0.0.0 www.zuluuc.dk
+0.0.0.0 zulveninvestatm.com
+0.0.0.0 www.zulveninvestatm.com
 0.0.0.0 zulvoriax-official.fr
 0.0.0.0 www.zulvoriax-official.fr
 0.0.0.0 zulvoriaxofficial.fr
@@ -785568,8 +785584,6 @@
 0.0.0.0 www.zyoonut.tokyo
 0.0.0.0 zyp6wk.cyou
 0.0.0.0 www.zyp6wk.cyou
-0.0.0.0 zyphorbit-at.com
-0.0.0.0 www.zyphorbit-at.com
 0.0.0.0 zypkpg.shop
 0.0.0.0 www.zypkpg.shop
 0.0.0.0 zypnereaccoces.ml
