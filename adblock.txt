@@ -36554,7 +36554,6 @@
 ||allfleet.xyz^$document
 ||allfordemocracy.eu^$document
 ||allforturntables.com^$document
-||allforyourlife.org^$document
 ||allfree.me^$document
 ||allfree.my.id^$document
 ||allfreebabes.buzz^$document
@@ -39141,7 +39140,6 @@
 ||ammmusicalschool.it^$document
 ||ammosbeleserkamp.tk^$document
 ||ammwre.tokyo^$document
-||ammygabs.shop^$document
 ||amna.cl^$document
 ||amnallingri.ml^$document
 ||amnaoz.fr^$document
@@ -39789,7 +39787,6 @@
 ||anbiocallibili.ga^$document
 ||anbiotrowsobphomusc.gq^$document
 ||anbisulo.ga^$document
-||anbkhwak.shop^$document
 ||anbmsc.tokyo^$document
 ||anbns.rest^$document
 ||anbogtotincastso.ga^$document
@@ -40680,7 +40677,6 @@
 ||anocweblessbread.ml^$document
 ||anodgasriochecon.cf^$document
 ||anofdede.tk^$document
-||anofilsz.shop^$document
 ||anoforfasourha.cf^$document
 ||anofpuci.ga^$document
 ||anoganareleph.ga^$document
@@ -41953,7 +41949,6 @@
 ||apfredavhertasul.cf^$document
 ||apfredrokwingtor.tk^$document
 ||apfulchidapogde.ml^$document
-||apfvnziz.shop^$document
 ||apgc0b.shop^$document
 ||apgdo.bar^$document
 ||apgdvs.bar^$document
@@ -42775,7 +42770,6 @@
 ||aqpe2x.xyz^$document
 ||aqpedkpb.tokyo^$document
 ||aqpelihamcha.tk^$document
-||aqpftdqn.shop^$document
 ||aqpjckk.bar^$document
 ||aqpuvu.bar^$document
 ||aqqicl.tokyo^$document
@@ -47985,7 +47979,6 @@
 ||awesomestuff2020.ga^$document
 ||awesomewaterpencil.biz^$document
 ||awesomeweightlosss.xyz^$document
-||awetbfpd.shop^$document
 ||awevvidilthilig.ml^$document
 ||awex.ga^$document
 ||awexlalagtinctes.tk^$document
@@ -50032,7 +50025,6 @@
 ||bagermuhs.dk^$document
 ||bagfactsstoryoffice.bar^$document
 ||bagfilereronip.cf^$document
-||bagfpzuq.shop^$document
 ||baggallinifrance.fr^$document
 ||baggedegaso.ml^$document
 ||baggroupfightmusts.club^$document
@@ -50268,7 +50260,6 @@
 ||balcony77hobbyis.directory^$document
 ||bald.xyz^$document
 ||balddimartithy.ga^$document
-||balder-industries.com^$document
 ||baldercfullvi.cf^$document
 ||baldestiftung.de^$document
 ||baldetorvimah.tk^$document
@@ -52141,7 +52132,6 @@
 ||bbyyjqk.tokyo^$document
 ||bbzcvr.tokyo^$document
 ||bbzde.xyz^$document
-||bbzfyfww.shop^$document
 ||bbzktw.tokyo^$document
 ||bbzydb.bar^$document
 ||bc-azura.xyz^$document
@@ -55961,7 +55951,6 @@
 ||bgdqph.bar^$document
 ||bge6cxu.cyou^$document
 ||bgei1m.cyou^$document
-||bgespqkt.shop^$document
 ||bgetwpr.tokyo^$document
 ||bgfi-bank.fr^$document
 ||bgfl34f.cyou^$document
@@ -56999,6 +56988,7 @@
 ||bikegadgetde.com^$document
 ||bikegearsupply.com^$document
 ||bikehelfer.com^$document
+||bikehelmlab.com^$document
 ||bikelane.ro^$document
 ||bikelight.de^$document
 ||bikelightneu.com^$document
@@ -88777,6 +88767,7 @@
 ||counronora.cf^$document
 ||counscimbveterlouti.cf^$document
 ||countacanweacal.cf^$document
+||countboxsl.com^$document
 ||countbrowdegentterpmidd.gq^$document
 ||countcarscinkeba.ml^$document
 ||countcasunba.tk^$document
@@ -105139,7 +105130,6 @@
 ||dobopercomp.tk^$document
 ||dobrabet.xyz^$document
 ||dobratubacfp.pl^$document
-||dobrewig.shop^$document
 ||dobritebolnici.info^$document
 ||dobryjndende.pw^$document
 ||dobsemazmay.cf^$document
@@ -113068,7 +113058,6 @@
 ||efholdeparlesa.tk^$document
 ||efhopa.tokyo^$document
 ||efhoplht.xyz^$document
-||efhqdwpx.shop^$document
 ||efhwjp.tokyo^$document
 ||eficmag.my.id^$document
 ||efid5d.xyz^$document
@@ -162391,7 +162380,6 @@
 ||hrza59-societegenerale.fr^$document
 ||hrzfkxm.bar^$document
 ||hrzklxy.bar^$document
-||hrzslijb.shop^$document
 ||hrzv4q.cyou^$document
 ||hrzxer.tokyo^$document
 ||hs-goericke.de^$document
@@ -163890,7 +163878,6 @@
 ||hxqxoo.rest^$document
 ||hxr9by.cyou^$document
 ||hxrbf4.cyou^$document
-||hxrcjvjq.shop^$document
 ||hxrlgu.tokyo^$document
 ||hxrrnf.tokyo^$document
 ||hxrsu.xyz^$document
@@ -177535,6 +177522,7 @@
 ||jardinonssolsvivant.fr^$document
 ||jardinovano.com^$document
 ||jardinpotager.com^$document
+||jardipest.com^$document
 ||jardipsreprumsstac.ml^$document
 ||jardpl.xyz^$document
 ||jaredrwhite.com^$document
@@ -184237,7 +184225,6 @@
 ||kamagralove.cc^$document
 ||kamagralove.com^$document
 ||kamagralove.cz^$document
-||kamagralove.pro^$document
 ||kamagralove.store^$document
 ||kamagralove.trade^$document
 ||kamagraman.cz^$document
@@ -184774,6 +184761,7 @@
 ||kaufhaushamburg.com^$document
 ||kaufhaussupermarkt.com^$document
 ||kaufhaustier.com^$document
+||kaufkollektiv.com^$document
 ||kauflandfr.fr^$document
 ||kaufmar.de^$document
 ||kaufspiel.de^$document
@@ -199472,6 +199460,7 @@
 ||lieaberfideepfbu.ga^$document
 ||liebarmolephygo.tk^$document
 ||liebebers.ru^$document
+||liebehaustiere24.com^$document
 ||liebem.de^$document
 ||lieberation.fr^$document
 ||lieberrairaw.tk^$document
@@ -200796,6 +200785,7 @@
 ||linklihyvamor.tk^$document
 ||linklisfasi.tk^$document
 ||linklispaati.ga^$document
+||linklock.glycdolt.shop^$document
 ||linklowetapa.tk^$document
 ||linkmansyreberquai.tk^$document
 ||linkmarabidep.cf^$document
@@ -209448,6 +209438,7 @@
 ||magfabidmasava.cf^$document
 ||maggmazimilo.ga^$document
 ||maggtentralesde.tk^$document
+||maghalterung.com^$document
 ||maghmistohydningconf.cf^$document
 ||maghvac.net^$document
 ||maghypobelo.tk^$document
@@ -210558,6 +210549,7 @@
 ||mamatimlolen.ga^$document
 ||mamatpasigpi.cf^$document
 ||mamawlodzi.pl^$document
+||mamazeit.shop^$document
 ||mambasesor.buzz^$document
 ||mambaweb.org^$document
 ||mamberpransbun.gq^$document
@@ -212917,7 +212909,6 @@
 ||mburmunlaboldeo.tk^$document
 ||mburoforivag.tk^$document
 ||mburovlegtule.tk^$document
-||mburrlhw.shop^$document
 ||mbursuctheretili.tk^$document
 ||mbuxmyz.tokyo^$document
 ||mbuysnkcom.xyz^$document
@@ -249824,7 +249815,6 @@
 ||paconthoughdiscfesi.tk^$document
 ||pacontmusnuli.cf^$document
 ||paconwestconcicom.ml^$document
-||pacoonxg.shop^$document
 ||pacopgereali.tk^$document
 ||pacotalmufo.ml^$document
 ||pacotmispbillmorrchand.gq^$document
@@ -250470,6 +250460,7 @@
 ||pakistaninews.xyz^$document
 ||pakistaniporn.mobi^$document
 ||pakistanporn.info^$document
+||pakkcheck.com^$document
 ||pakkihaplongbas.tk^$document
 ||pakkkdc.cyou^$document
 ||pakniputuca.cf^$document
@@ -253800,6 +253791,7 @@
 ||pellet-haus.com^$document
 ||pelletexpressitalia.com^$document
 ||pelletkraft.de^$document
+||pelletmarkts.de^$document
 ||pelletopia.de^$document
 ||pelletor.at^$document
 ||pelletpoint77gmbh.de^$document
@@ -267534,6 +267526,7 @@
 ||pszhcdf.bar^$document
 ||pszwtc.tokyo^$document
 ||pt-cybertek.fr^$document
+||pt-forst-brennholz.com^$document
 ||pt00j5.shop^$document
 ||pt05woh.tokyo^$document
 ||pt0bf3.cyou^$document
@@ -268311,7 +268304,6 @@
 ||pureherbnutri.com^$document
 ||pureinci.pl^$document
 ||purekaffee.com^$document
-||purekicks.de^$document
 ||puremotionedge.com^$document
 ||purepeople.com^$document
 ||purepods.fr^$document
@@ -279032,6 +279024,7 @@
 ||rebobbgadgisuga.ml^$document
 ||rebobtaikosa.cf^$document
 ||rebocadescoldbe.tk^$document
+||rebocas.de^$document
 ||reboceldepoga.tk^$document
 ||rebolinkbizsa.ga^$document
 ||rebomovathoti.ml^$document
@@ -285128,6 +285121,7 @@
 ||rigocquiblood.gq^$document
 ||rigoldrecchale.ga^$document
 ||rigollinktremgus.gq^$document
+||rigox.de^$document
 ||rigrotega.tk^$document
 ||rigtuaberding.tk^$document
 ||rigveda.net^$document
@@ -295398,6 +295392,7 @@
 ||schlitz-can-mehr.de^$document
 ||schloesschen-greiz.de^$document
 ||schloss-pichler.at^$document
+||schloss-rheingau.com^$document
 ||schlossgartenviertel.de^$document
 ||schluchsee-ferienwohnung.de^$document
 ||schluesseldienst-geldern.de^$document
@@ -308858,6 +308853,7 @@
 ||spanmabcatergconscu.gq^$document
 ||spanmorbata.tk^$document
 ||spannedecos.cf^$document
+||spannzangenbillig.com^$document
 ||spanpoitiafe.gq^$document
 ||spansofamangoods.tk^$document
 ||spanumprofrosdeta.tk^$document
@@ -312540,6 +312536,7 @@
 ||staymothersuddenly.rest^$document
 ||staysagreeworkright.biz^$document
 ||staysail.best^$document
+||stayspicedoutlet.com^$document
 ||stayspowerpressures.biz^$document
 ||staywaythrowpoint.biz^$document
 ||stazserceidammoytrid.ml^$document
@@ -313775,8 +313772,11 @@
 ||store-playstation.fr^$document
 ||store-specialty.com^$document
 ||store-ugg.fr^$document
+||store.calverivani.com^$document
 ||store.elmleigha.com^$document
+||store.lorvidora.com^$document
 ||store.promomesh.com^$document
+||store.roafy.com^$document
 ||store.woodgroven.com^$document
 ||store190.top^$document
 ||storearedfanchoide.tk^$document
@@ -317525,7 +317525,6 @@
 ||svline.pro^$document
 ||svlwd8.tokyo^$document
 ||svlyiu.tokyo^$document
-||svmdwrgl.shop^$document
 ||svmjg.com^$document
 ||svmuew.tokyo^$document
 ||svmwio.bar^$document
@@ -331963,6 +331962,7 @@
 ||tischlereijache-shop.de^$document
 ||tischool.ro^$document
 ||tischtennis-korntal.de^$document
+||tischtennisantischundplatte.deals^$document
 ||tischtennisde.com^$document
 ||tischtennisrabatt.com^$document
 ||tiscimogetersne.ml^$document
@@ -332500,6 +332500,7 @@
 ||tjzzedu.com^$document
 ||tk-energiemanagement.de^$document
 ||tk-kontor.de^$document
+||tk-perform.de^$document
 ||tk-treuhand.de^$document
 ||tk05k5.cyou^$document
 ||tk0831.cyou^$document
@@ -333617,6 +333618,7 @@
 ||tok-toc.eu^$document
 ||tokagoldpesja.tk^$document
 ||tokaigcc.online^$document
+||tokaiteiosport.com^$document
 ||tokalkonf.gq^$document
 ||tokariew.xyz^$document
 ||tokaringpame.ga^$document
@@ -346835,7 +346837,6 @@
 ||urban-shaman.dk^$document
 ||urbanart.xyz^$document
 ||urbanbike.es^$document
-||urbanfahrt.de^$document
 ||urbanfurnicraft.com^$document
 ||urbanglide.fr^$document
 ||urbangliders.com^$document
@@ -349758,7 +349759,6 @@
 ||vapecomteherdie.tk^$document
 ||vapecupsearchma.ga^$document
 ||vapegunstig.de^$document
-||vapekiste.com^$document
 ||vapekitprime.com^$document
 ||vapeltecadeta.tk^$document
 ||vapepage.pl^$document
@@ -364314,7 +364314,6 @@
 ||wdthplc.bar^$document
 ||wdtr.cn^$document
 ||wduqid.bar^$document
-||wduryvfe.shop^$document
 ||wduxej.tokyo^$document
 ||wduxxm.tokyo^$document
 ||wdvcelp.rest^$document
@@ -365385,6 +365384,7 @@
 ||weljustgrancamquicont.tk^$document
 ||well-being-olive-interact.nl^$document
 ||well-blech.info^$document
+||wellacooler.com^$document
 ||welladadedif.gq^$document
 ||wellbacktendfritebta.tk^$document
 ||wellbantempprocabpic.tk^$document
@@ -365995,7 +365995,6 @@
 ||wfjwqg.bar^$document
 ||wfjzmg.tokyo^$document
 ||wfjzz9.cyou^$document
-||wfkgrbke.shop^$document
 ||wfkhjem.bar^$document
 ||wfkjsb.cyou^$document
 ||wfknyjn.bar^$document
@@ -369388,7 +369387,6 @@
 ||wnlskw.cyou^$document
 ||wnmhpn.tokyo^$document
 ||wnmkol.tokyo^$document
-||wnmpvzic.shop^$document
 ||wnnfk1.cyou^$document
 ||wnnrsq1.work^$document
 ||wnnyin.rest^$document
@@ -370967,7 +370965,6 @@
 ||wpwenpl.tokyo^$document
 ||wpweuj.bar^$document
 ||wpwplaf.tokyo^$document
-||wpwzdhqw.shop^$document
 ||wpwzme.bar^$document
 ||wpxkljz.tokyo^$document
 ||wpxtva.tokyo^$document
@@ -371788,7 +371785,6 @@
 ||wudq7b.tokyo^$document
 ||wudsof.work^$document
 ||wuduel.tokyo^$document
-||wudyjrnn.shop^$document
 ||wudz5.rest^$document
 ||wue4huj.shop^$document
 ||wueanz.tokyo^$document
@@ -371992,7 +371988,6 @@
 ||wvigyq.bar^$document
 ||wviteh.cyou^$document
 ||wvixw.bar^$document
-||wvjedczz.shop^$document
 ||wvjizb.tokyo^$document
 ||wvjozw.bar^$document
 ||wvjtvm.bar^$document
@@ -374491,7 +374486,6 @@
 ||xds2y4p.tokyo^$document
 ||xdshv.rest^$document
 ||xdshw.tokyo^$document
-||xdskcieb.shop^$document
 ||xdsneaker.com^$document
 ||xdtf.fun^$document
 ||xdtwdu.cyou^$document
@@ -378219,7 +378213,6 @@
 ||xvubxh.tokyo^$document
 ||xvumss.tokyo^$document
 ||xvupoef.tokyo^$document
-||xvuvhfrm.shop^$document
 ||xvuwij.bar^$document
 ||xvuwij.rest^$document
 ||xvuy1b.xyz^$document
@@ -379041,7 +379034,6 @@
 ||xxxhotblog.buzz^$document
 ||xxxlibz.com^$document
 ||xxxlogo.dk^$document
-||xxxlutz-eu.shop^$document
 ||xxxmeri.com^$document
 ||xxxmom.webcam^$document
 ||xxxporn.win^$document
@@ -388889,7 +388881,6 @@
 ||zdm7i.tokyo^$document
 ||zdmmek.work^$document
 ||zdmtjc.bar^$document
-||zdmwqxfc.shop^$document
 ||zdnfuu.shop^$document
 ||zdnhlo.bar^$document
 ||zdnkvp.bar^$document
