@@ -6446,6 +6446,8 @@
 ||1wihtb8.shop^$document
 ||1wilson.buzz^$document
 ||1win-1.fr^$document
+||1win-acces-direct-france.fr^$document
+||1win-acces.fr^$document
 ||1win-bonus.fr^$document
 ||1win-casino.fr^$document
 ||1win-casinos.fr^$document
@@ -6456,6 +6458,8 @@
 ||1win-france.fr^$document
 ||1win-login.fr^$document
 ||1win-promo.fr^$document
+||1win-securise.fr^$document
+||1win-tours-gratuits.fr^$document
 ||1win.pm^$document
 ||1win.re^$document
 ||1win.tf^$document
@@ -22929,7 +22933,6 @@
 ||81c8v8.tokyo^$document
 ||81cpr7.cyou^$document
 ||81evx9.cyou^$document
-||81ex.com^$document
 ||81fhic.cyou^$document
 ||81ftyn.shop^$document
 ||81h3x.cyou^$document
@@ -29348,6 +29351,8 @@
 ||a7sx81x.cyou^$document
 ||a7tlyt.tokyo^$document
 ||a7tms3f.shop^$document
+||a7trust.com^$document
+||a7trust.eu^$document
 ||a7ugb.bar^$document
 ||a7vhv.tokyo^$document
 ||a7vicg.xyz^$document
@@ -30738,6 +30743,7 @@
 ||acceptsuntilsdeal.bar^$document
 ||acceptworldstudent.biz^$document
 ||acceramic.com^$document
+||acces-afkspin.fr^$document
 ||acces-ameli-info.fr^$document
 ||acces-ameli.fr^$document
 ||acces-amendesgouv.fr^$document
@@ -30779,6 +30785,8 @@
 ||accesconcert.fr^$document
 ||accesdesign.fr^$document
 ||accesdgfip.fr^$document
+||accesluckyblock.fr^$document
+||accesmagicalspin.fr^$document
 ||accesmescomptes.fr^$document
 ||accesoriisimargele.ro^$document
 ||accesperso-voscompte.fr^$document
@@ -30799,6 +30807,7 @@
 ||accesstosuccess.biz^$document
 ||accesswebmail-orangepluse.fr^$document
 ||accestore.fr^$document
+||accesvincispin.fr^$document
 ||acceuil-ameli.fr^$document
 ||acceuil-amendes.fr^$document
 ||acceuil-caf.fr^$document
@@ -50256,7 +50265,6 @@
 ||baldtexchpadysle.ml^$document
 ||baldusovezi.ml^$document
 ||balduyboxjacarab.tk^$document
-||baldyandthefidgets.com^$document
 ||balearvet.es^$document
 ||balecumtyli.tk^$document
 ||balehardsemble.gq^$document
@@ -52060,7 +52068,6 @@
 ||bbpt00.cyou^$document
 ||bbpx.fr^$document
 ||bbpxhn.rest^$document
-||bbqaccessoriessale.com^$document
 ||bbqbros.com^$document
 ||bbqdgu.tokyo^$document
 ||bbqforsale.com^$document
@@ -55499,6 +55506,8 @@
 ||betsbelorgangbi.ga^$document
 ||betsbunny.fr^$document
 ||betscarab-casino.fr^$document
+||betscarab1.fr^$document
+||betscarab2.fr^$document
 ||betscarabcasino.fr^$document
 ||betsclic.fr^$document
 ||betscore-fr.fr^$document
@@ -56711,6 +56720,7 @@
 ||bigclash-onlline.fr^$document
 ||bigclash-review.fr^$document
 ||bigclash-slot.fr^$document
+||bigclash-vip.fr^$document
 ||bigclash1.fr^$document
 ||bigclash3.fr^$document
 ||bigclash4.fr^$document
@@ -56967,6 +56977,7 @@
 ||bikegearsupply.com^$document
 ||bikehelfer.com^$document
 ||bikehelmlab.com^$document
+||bikelager-shop.de^$document
 ||bikelane.ro^$document
 ||bikelight.de^$document
 ||bikelightneu.com^$document
@@ -57073,7 +57084,6 @@
 ||biljalistu.tk^$document
 ||biljxu.bar^$document
 ||bilkaphowo.tk^$document
-||billa.prizmar.at^$document
 ||billabong-soldes.fr^$document
 ||billabongfr.fr^$document
 ||billabongfrance.fr^$document
@@ -57207,6 +57217,7 @@
 ||billionairespin-france.fr^$document
 ||billionairespin-online.fr^$document
 ||billionairespin2.fr^$document
+||billionairespinbet.fr^$document
 ||billionairespincasino.fr^$document
 ||billionairetissu.fr^$document
 ||billioner-spin-casino.fr^$document
@@ -58371,7 +58382,6 @@
 ||bivufirpeo.ga^$document
 ||biw3rk.shop^$document
 ||biwadetaslila.ml^$document
-||biwakstern.com^$document
 ||biwalisopahg.ml^$document
 ||biwaqc.cyou^$document
 ||biwarden.fr^$document
@@ -63295,7 +63305,6 @@
 ||brennholzedegmbh.de^$document
 ||brennholzescher.de^$document
 ||brennholzgarten.de^$document
-||brennholzhandelmartens.com^$document
 ||brennholzhaus.com^$document
 ||brennholzhaus.de^$document
 ||brennholzhochwald-de.com^$document
@@ -63305,8 +63314,10 @@
 ||brennholzmuscheid.com^$document
 ||brennholzrupp.de^$document
 ||brennholzs.com^$document
+||brennholzschneble.de^$document
 ||brennholzschommer.de^$document
 ||brennholzshop24.com^$document
+||brennholzullrich.com^$document
 ||brennholzvidos.at^$document
 ||brennholzweber.de^$document
 ||brennholzwidmann.de^$document
@@ -66195,6 +66206,7 @@
 ||buytumodi.tk^$document
 ||buytursidi.cf^$document
 ||buytusimare.cf^$document
+||buyusa.ru^$document
 ||buyvesplustdibull.ml^$document
 ||buyveweasare.ga^$document
 ||buyviagrawew.xyz^$document
@@ -68109,6 +68121,7 @@
 ||caf-remboursement.fr^$document
 ||caf-seinesaintdenis.fr^$document
 ||caf33.fr^$document
+||caf92-caf.fr^$document
 ||caf94.fr^$document
 ||cafa.my.id^$document
 ||cafanlelawmai.tk^$document
@@ -69246,6 +69259,7 @@
 ||canadianipharmacy.com^$document
 ||canadiannewstoday.com^$document
 ||canadianokpharmacy.com^$document
+||canadianpharmacyking.com^$document
 ||canadianpharmacysir.com^$document
 ||canadianpharmacystore.com^$document
 ||canadianpharmacyworld.com^$document
@@ -72123,7 +72137,6 @@
 ||casual-country.ch^$document
 ||casualdatingpage.xyz^$document
 ||casualoutlet.fr^$document
-||casualstore77.de^$document
 ||casualstreet.de^$document
 ||casualtry.de^$document
 ||casublilinnari.cf^$document
@@ -73643,7 +73656,6 @@
 ||cellmasga.ga^$document
 ||cellnonpticomri.tk^$document
 ||cellpeptides.com^$document
-||cellphonelocation.net^$document
 ||cellprettysdaykill.rest^$document
 ||cellreacuralu.tk^$document
 ||cellreconstruction.eu^$document
@@ -74943,6 +74955,7 @@
 ||cfcaps.bar^$document
 ||cfcaps.rest^$document
 ||cfco2013.fr^$document
+||cfd.diamond-tradeltd.com^$document
 ||cfdbrokernsz.web.app^$document
 ||cfddbyf.bar^$document
 ||cfdgeh.cyou^$document
@@ -82171,7 +82184,6 @@
 ||clkha3.cyou^$document
 ||clkonskie.pl^$document
 ||clksov.tokyo^$document
-||clkvsmpe.shop^$document
 ||clkwwh.tokyo^$document
 ||cllnvb.tokyo^$document
 ||cllrwv.tokyo^$document
@@ -86419,6 +86431,7 @@
 ||connexion-macaf.fr^$document
 ||connexion-mescomptes.fr^$document
 ||connexion-mgen.fr^$document
+||connexion-midasluck.fr^$document
 ||connexion-moncompte.fr^$document
 ||connexion-netfiix.fr^$document
 ||connexion-netflix.fr^$document
@@ -86427,6 +86440,7 @@
 ||connexion-ntlx.fr^$document
 ||connexion-orange-renouvellement.fr^$document
 ||connexion-orange.fr^$document
+||connexion-oscarspin.fr^$document
 ||connexion-particulier-sg.fr^$document
 ||connexion-particuliers-n.fr^$document
 ||connexion-particuliers-sg.fr^$document
@@ -86445,7 +86459,9 @@
 ||connexion-societegenerale.fr^$document
 ||connexion-suivi-colis.fr^$document
 ||connexion-support.fr^$document
+||connexion-thor-fortune.fr^$document
 ||connexion-validation.fr^$document
+||connexion-vegas-plus.fr^$document
 ||connexion-verification.fr^$document
 ||connexion-vitale.fr^$document
 ||connexion.best^$document
@@ -86462,6 +86478,7 @@
 ||connexionespaceclient.fr^$document
 ||connexionespacepersomaj.fr^$document
 ||connexionlbc.fr^$document
+||connexionmegawin.fr^$document
 ||connexionmobile.fr^$document
 ||connexionnetflix.fr^$document
 ||connexionolympecasinofr.fr^$document
@@ -87836,6 +87853,7 @@
 ||coolzino-fra.fr^$document
 ||coolzino-france-fr.fr^$document
 ||coolzino-online.fr^$document
+||coolzino3.fr^$document
 ||coolzinocasina.fr^$document
 ||coolzinocasino-fr.fr^$document
 ||coolzinocasino1.fr^$document
@@ -88432,7 +88450,6 @@
 ||cosacorleje.cf^$document
 ||cosafannolealgheinacquarioacquariofilia.biz^$document
 ||cosanmocagou.cf^$document
-||cosanne-baumarkt.com^$document
 ||cosapomilssub.tk^$document
 ||cosappfimotepud.ml^$document
 ||cosavedereanapoli.it^$document
@@ -90189,6 +90206,7 @@
 ||creditagricole-contact.fr^$document
 ||creditagricole-departement.fr^$document
 ||creditagricole-formulaire-remboursement.fr^$document
+||creditagricole-immobilier.fr^$document
 ||creditagricole-pass.fr^$document
 ||creditagricole-securpass.fr^$document
 ||creditagricole-service.fr^$document
@@ -91453,7 +91471,6 @@
 ||crypsiomitusyn.tk^$document
 ||crypsoftremlilipop.tk^$document
 ||crypteo.io^$document
-||cryptex-vip.com^$document
 ||crypto-currency-exchanges.trade^$document
 ||crypto-institute.com^$document
 ||crypto-major.com^$document
@@ -95537,6 +95554,7 @@
 ||dani-naeht.de^$document
 ||danickscherr.xyz^$document
 ||danidisduli.ml^$document
+||danielcasino.fr^$document
 ||danielibanez.xyz^$document
 ||danieliu.xyz^$document
 ||danielius-rogovas.com^$document
@@ -97061,7 +97079,6 @@
 ||de.justfashionnow.com^$document
 ||de.jxsaen.shop^$document
 ||de.osmo-official.com^$document
-||de.wwiqtest.com^$document
 ||de00y.rest^$document
 ||de030x.shop^$document
 ||de0zhhd.cyou^$document
@@ -98383,6 +98400,7 @@
 ||denbowlwardsochata.tk^$document
 ||denbswizrestcamequar.tk^$document
 ||denburslinrerete.cf^$document
+||denbypotteryuk.com^$document
 ||dencadehoumis.ml^$document
 ||dencarubel.cf^$document
 ||dencasoteback.tk^$document
@@ -99648,7 +99666,6 @@
 ||despmondranberppark.cf^$document
 ||despmukarcamentcount.tk^$document
 ||despnafalhaistal.cf^$document
-||desportartikelrabatt.com^$document
 ||desprecomlong.tk^$document
 ||despresstermontbest.cf^$document
 ||desprilaren.cf^$document
@@ -99967,7 +99984,6 @@
 ||deutsche-osteopathen.de^$document
 ||deutsche-rentenauskunft.de^$document
 ||deutsche-solarunion.de^$document
-||deutsche-warentests.de^$document
 ||deutsche-wurst-manufaktur.com^$document
 ||deutschebankag.fr^$document
 ||deutschebapotheke.net^$document
@@ -102121,6 +102137,7 @@
 ||digitalcityhostingfd97ee0a.biz^$document
 ||digitale-notrufzentrale.eu^$document
 ||digitale-prime.fr^$document
+||digitale-vignette-online.at^$document
 ||digitalerkredit.com^$document
 ||digitalfinex.xyz^$document
 ||digitalfokus.dk^$document
@@ -106974,7 +106991,6 @@
 ||dragonia-casino-365.fr^$document
 ||dragonia-casino-777.fr^$document
 ||dragonia-casino-888.fr^$document
-||dragonia-casino-online.com^$document
 ||dragonia-casino-online.fr^$document
 ||dragonia-casino.fr^$document
 ||dragonia-casinos.fr^$document
@@ -116484,7 +116500,6 @@
 ||engb5.rest^$document
 ||engecakemmo.tk^$document
 ||engeisriwunat.cf^$document
-||engelhardt-holzhandlung.de^$document
 ||engeliebe.de^$document
 ||engellanein.xyz^$document
 ||engemo.site^$document
@@ -120744,6 +120759,7 @@
 ||essence-pas-cher.fr^$document
 ||essensverkaufs.com^$document
 ||essentials-osterreich.at^$document
+||essentialsoutlet.fr^$document
 ||essentialssiteofficiel.fr^$document
 ||esserbitefi.gq^$document
 ||esserjustdotosul.gq^$document
@@ -125042,7 +125058,6 @@
 ||fahrradladende.com^$document
 ||fahrradlenker.com^$document
 ||fahrradpack.com^$document
-||fahrradprojekt.com^$document
 ||fahrradproshop.com^$document
 ||fahrradradde.com^$document
 ||fahrradrottstock.de^$document
@@ -125320,6 +125335,7 @@
 ||falkcoppercookware.fr^$document
 ||falkeco.de^$document
 ||falkefrance.fr^$document
+||falken-stein.de^$document
 ||falkensee-hebamme-eva.de^$document
 ||falkenstahl.de^$document
 ||falkentyreitalia.eu^$document
@@ -125392,7 +125408,6 @@
 ||familien-i-trafikken.dk^$document
 ||familienbegleiterin.de^$document
 ||familienicentrum.dk^$document
-||familienzeltneu.com^$document
 ||familienzentrum-deutenheim.de^$document
 ||familienzentrum-huenxe.de^$document
 ||familiewelpenhaus.com^$document
@@ -127169,6 +127184,7 @@
 ||felixsp1n.fr^$document
 ||felixspin-casino.fr^$document
 ||felixspin-official.fr^$document
+||felixspin-site.fr^$document
 ||felixspin1.fr^$document
 ||felixspinfr.fr^$document
 ||felixspinjouer.fr^$document
@@ -129327,7 +129343,6 @@
 ||firewalkercreativelr32xohy.biz^$document
 ||firewalneu.cf^$document
 ||firewhowala.tk^$document
-||fireworksecho.com^$document
 ||firfunctouro.cf^$document
 ||firgocicgieber.cf^$document
 ||firijove.gq^$document
@@ -129635,6 +129650,7 @@
 ||fiunqzz.work^$document
 ||fiuqwsb.tokyo^$document
 ||fivarsim.my.id^$document
+||five-media011.com^$document
 ||five.support^$document
 ||fivecoloursearth.buzz^$document
 ||fivedcojp.xyz^$document
@@ -129673,6 +129689,7 @@
 ||fiwqju.shop^$document
 ||fix-infoperfume.xyz^$document
 ||fix9e9.cyou^$document
+||fixardo.de^$document
 ||fixbet.fr^$document
 ||fixbetcasino.fr^$document
 ||fixcasino.fr^$document
@@ -133299,7 +133316,9 @@
 ||fqzlfv.bar^$document
 ||fqznuz.tokyo^$document
 ||fqzy6l.tokyo^$document
+||fr-1win-bonus.fr^$document
 ||fr-absys-cyborg.fr^$document
+||fr-acces-goldenpanda.fr^$document
 ||fr-access.fr^$document
 ||fr-actualisation-situation.fr^$document
 ||fr-adameteve.fr^$document
@@ -133533,6 +133552,7 @@
 ||fr-nisshamedicaltechnologiessas.fr^$document
 ||fr-nomini.fr^$document
 ||fr-nomios.fr^$document
+||fr-nouveau-1win.fr^$document
 ||fr-nv.fr^$document
 ||fr-nxotelecom.fr^$document
 ||fr-olympecasino.fr^$document
@@ -133561,6 +133581,7 @@
 ||fr-renouveler.fr^$document
 ||fr-robocat.fr^$document
 ||fr-rocketman.fr^$document
+||fr-rockyspin-nouveau.fr^$document
 ||fr-roobet.fr^$document
 ||fr-roobetcasino.fr^$document
 ||fr-safran-nacelles.fr^$document
@@ -133621,6 +133642,7 @@
 ||fr-sweet-bonanza.fr^$document
 ||fr-talismania.fr^$document
 ||fr-technologiemedicale.fr^$document
+||fr-test-spinbara.fr^$document
 ||fr-tiktok.fr^$document
 ||fr-tkhsecuritysas.fr^$document
 ||fr-tortuga.fr^$document
@@ -133637,6 +133659,7 @@
 ||fr-unilever.fr^$document
 ||fr-uniquecasino.fr^$document
 ||fr-vegashero.fr^$document
+||fr-vegasplus-jeux.fr^$document
 ||fr-vegasplus.fr^$document
 ||fr-veoneerfrancesas.fr^$document
 ||fr-vet.fr^$document
@@ -133667,6 +133690,7 @@
 ||fr1-cic.fr^$document
 ||fr1-espace-cic.fr^$document
 ||fr1kwz.cyou^$document
+||fr1winapp.fr^$document
 ||fr2sko.rest^$document
 ||fr3p7.tokyo^$document
 ||fr40wh.cyou^$document
@@ -133862,6 +133886,7 @@
 ||france-en-ligne-sante.fr^$document
 ||france-enligne-sante.fr^$document
 ||france-finances.com^$document
+||france-goldenpanda-officiel.fr^$document
 ||france-gouvedpl-etranger.fr^$document
 ||france-gouvernement.fr^$document
 ||france-govu.fr^$document
@@ -133917,6 +133942,8 @@
 ||france-tortugacasino-connexion.fr^$document
 ||france-travail82.fr^$document
 ||france-travaill.fr^$document
+||france-vave-promo.fr^$document
+||france-vegasplus-code-bonus.fr^$document
 ||france-verif-id-administration.fr^$document
 ||france-verif.fr^$document
 ||france-verify-connect.fr^$document
@@ -135061,6 +135088,8 @@
 ||frizpershotyczle.ml^$document
 ||frjaccion.cf^$document
 ||frjlw.cn^$document
+||frjouermagius.fr^$document
+||frjouervave.fr^$document
 ||frjutdg.bar^$document
 ||frjz7zd.cyou^$document
 ||frk4z1v.tokyo^$document
@@ -135298,6 +135327,7 @@
 ||frugunaput.tk^$document
 ||frugururemrea.tk^$document
 ||fruhenzipteerensio.tk^$document
+||fruitoftheloomfrance.fr^$document
 ||fruitonix.com^$document
 ||frumennecpa.tk^$document
 ||frumple.website^$document
@@ -135357,6 +135387,7 @@
 ||frv0zzs.cyou^$document
 ||frvczf.cyou^$document
 ||frvegasino.fr^$document
+||frvegasplussite.fr^$document
 ||frvpl-prime.fr^$document
 ||frvr-prime.fr^$document
 ||frvynw.shop^$document
@@ -138475,7 +138506,6 @@
 ||galleri-abrash.dk^$document
 ||galleri50.com^$document
 ||galleri5middelfart.dk^$document
-||galleria-kaufhof.de^$document
 ||galleria-speciale.eu^$document
 ||galleribond.dk^$document
 ||galleriinuit.dk^$document
@@ -140105,7 +140135,6 @@
 ||geantcasino1.fr^$document
 ||geantcomneidin.tk^$document
 ||geanviasirusthyri.ml^$document
-||geappliances-shop.com^$document
 ||gear88.com^$document
 ||gearderbcarsapppink.ga^$document
 ||gearpamulnoguta.ga^$document
@@ -142736,7 +142765,6 @@
 ||giessweinca.com^$document
 ||giessweins.es^$document
 ||giessweins.it^$document
-||giessweinschuhe.com^$document
 ||giethepentugyton.ga^$document
 ||giethroprafibal.gq^$document
 ||gietidesrema.tk^$document
@@ -145457,6 +145485,7 @@
 ||golden-panda-app.fr^$document
 ||golden-panda-bonus.fr^$document
 ||golden-panda-casinos.fr^$document
+||golden-panda-code-promo.fr^$document
 ||golden-panda-fr.fr^$document
 ||golden-panda-fra.fr^$document
 ||golden-panda-france.fr^$document
@@ -145464,7 +145493,9 @@
 ||golden-panda-jeux.fr^$document
 ||golden-panda-login.fr^$document
 ||golden-panda-mobile.fr^$document
+||golden-panda-officiel.fr^$document
 ||golden-panda-online.fr^$document
+||golden-panda-test-fr.fr^$document
 ||golden-panda1.fr^$document
 ||golden-panda8.fr^$document
 ||golden-pandaa.fr^$document
@@ -145556,6 +145587,8 @@
 ||goldenpanda-enligne.fr^$document
 ||goldenpanda-fr.fr^$document
 ||goldenpanda-france.fr^$document
+||goldenpanda-info-france.fr^$document
+||goldenpanda-jouer-fr.fr^$document
 ||goldenpanda-login.fr^$document
 ||goldenpanda-m.fr^$document
 ||goldenpanda-official.fr^$document
@@ -145611,6 +145644,7 @@
 ||goldentiger-casino.fr^$document
 ||goldentiger.fr^$document
 ||goldentiger1.fr^$document
+||goldentigerapp.fr^$document
 ||goldentigercasino.fr^$document
 ||goldenvegas-casino.fr^$document
 ||goldenvegas-enligne.fr^$document
@@ -145700,7 +145734,6 @@
 ||goldsynchlavota.tk^$document
 ||goldtanchothage.tk^$document
 ||goldtanesuteva.gq^$document
-||goldtanne.de^$document
 ||goldtelladoros.tk^$document
 ||goldtenbootsla.cf^$document
 ||goldteribdustvide.ga^$document
@@ -147705,6 +147738,7 @@
 ||gratunscholex.ga^$document
 ||gratunvawebgichant.ml^$document
 ||gratventwormmel.tk^$document
+||graubner-concept.shop^$document
 ||graumarket.com^$document
 ||grauwindgarten.de^$document
 ||gravaftrimgeli.tk^$document
@@ -149050,6 +149084,7 @@
 ||gsaqef.shop^$document
 ||gsare0.shop^$document
 ||gsaw5a.shop^$document
+||gsb-grosshandel.com^$document
 ||gsbctdv.tokyo^$document
 ||gsbhxyf.tokyo^$document
 ||gsbj85.cyou^$document
@@ -152348,7 +152383,6 @@
 ||hallobeautykollektiv.de^$document
 ||hallonaloubier.xyz^$document
 ||hallooootranorinan.tk^$document
-||halloweendekoration.com^$document
 ||hallpahumse.tk^$document
 ||hallpasdemitheca.ml^$document
 ||hallpubfusslanhau.cf^$document
@@ -152884,7 +152918,6 @@
 ||hannes-hofstetter.it^$document
 ||hannestattoo.dk^$document
 ||hannevewelltics.gq^$document
-||hannibalcorp.com^$document
 ||hanniharmbangsmucrus.tk^$document
 ||hannnewimulwitch.cf^$document
 ||hannotici.tk^$document
@@ -154769,6 +154802,7 @@
 ||haushaltland.de^$document
 ||haushaltmarkt.de^$document
 ||haushaltofficial.com^$document
+||haushalts-fuchs.de^$document
 ||haushaltsgeraete-profis.de^$document
 ||haushaltsgeratemarkt.com^$document
 ||haushaltsheld.com^$document
@@ -154789,9 +154823,7 @@
 ||haustechnik.deals^$document
 ||haustechnikmeine.de^$document
 ||haustetekbomotnoo.tk^$document
-||haustieralles.com^$document
 ||haustierbedarfshop.com^$document
-||haustiererabatt.com^$document
 ||hausture.com^$document
 ||hausundwerkzeuge.store^$document
 ||hausurethearenleu.tk^$document
@@ -161368,6 +161400,7 @@
 ||hot-mov-web.buzz^$document
 ||hot-movs-vidz.buzz^$document
 ||hot-net-cum.buzz^$document
+||hot-pharm.com^$document
 ||hot-sex1.xyz^$document
 ||hot-sex2.xyz^$document
 ||hot-sex3.xyz^$document
@@ -165884,7 +165917,6 @@
 ||icons8.com^$document
 ||icons8.com^$document
 ||iconstreet.de^$document
-||iconteppiche.com^$document
 ||icontrastidelnero.com^$document
 ||icool.xyz^$document
 ||icoppigaz.web.app^$document
@@ -172302,6 +172334,7 @@
 ||instance-chronopost.fr^$document
 ||instanonniatermy.ml^$document
 ||instanoschanlibo.cf^$document
+||instant-bet.fr^$document
 ||instant-cas1no.fr^$document
 ||instant-casino-evaluation-france.fr^$document
 ||instant-casino-fr.fr^$document
@@ -178114,7 +178147,6 @@
 ||jeanscenter.be^$document
 ||jeansetbottines.fr^$document
 ||jeanslorimadero.tk^$document
-||jeansniedrigerpreis.com^$document
 ||jeansrabatt.de^$document
 ||jeapmz.shop^$document
 ||jeary.xyz^$document
@@ -180765,16 +180797,23 @@
 ||jouer-casinia.fr^$document
 ||jouer-casino-extra.fr^$document
 ||jouer-crownplay.fr^$document
+||jouer-gratowin.fr^$document
 ||jouer-jackpot-bob.fr^$document
 ||jouer-joker8.fr^$document
 ||jouer-le-jeu.fr^$document
 ||jouer-legianocasino.fr^$document
+||jouer-locowin.fr^$document
+||jouer-lolajack.fr^$document
 ||jouer-mafia-casino.fr^$document
 ||jouer-nine-casino.fr^$document
 ||jouer-nirvanacasino.fr^$document
 ||jouer-nvcasino-france.fr^$document
+||jouer-onlyspins.fr^$document
+||jouer-shinywilds.fr^$document
+||jouer-sportaza.fr^$document
 ||jouer-swiper.fr^$document
 ||jouer-talismania.fr^$document
+||jouer-win-beast.fr^$document
 ||joueraucasinoargentreel.fr^$document
 ||jouerautennis.fr^$document
 ||jouerbetclic.fr^$document
@@ -180782,6 +180821,8 @@
 ||jouerbetzino.fr^$document
 ||jouerclub.fr^$document
 ||jouermafiacasino.fr^$document
+||jouerneon54.fr^$document
+||jouerspinboss.fr^$document
 ||jouertowerrush.fr^$document
 ||jouesalconfribte.tk^$document
 ||jouesculicerex.ml^$document
@@ -180837,7 +180878,6 @@
 ||jovitajbn.web.app^$document
 ||jovo2c2.cyou^$document
 ||jovovamada.ga^$document
-||jovrel.com^$document
 ||jow1up.tokyo^$document
 ||jowanow.bar^$document
 ||jox60ta.work^$document
@@ -192576,6 +192616,7 @@
 ||lafoiefouille.fr^$document
 ||lafolie88.myshopify.com^$document
 ||lafonsabangchiro.tk^$document
+||lafontaine.finance^$document
 ||lafoo3j.shop^$document
 ||lafoottipostgold.gq^$document
 ||laforlicaracas.tk^$document
@@ -193933,7 +193974,6 @@
 ||lasergraveeringud.ee^$document
 ||lasergravurprofi.com^$document
 ||laserhobby.dk^$document
-||laserie50.com^$document
 ||laserisujess.cf^$document
 ||laserllum.es^$document
 ||lasernetworks.it^$document
@@ -196473,7 +196513,6 @@
 ||leimorrighgodchelsnur.gq^$document
 ||leimuhirlivi.gq^$document
 ||leinapalsa.tk^$document
-||leinenhemdverkauf.com^$document
 ||leining21.xyz^$document
 ||leininuntiumur.ml^$document
 ||leinoserkers.cf^$document
@@ -197863,6 +197902,7 @@
 ||letsjackpot-fr.fr^$document
 ||letsjackpot.fr^$document
 ||letslessceranhealthro.tk^$document
+||letslighting.de^$document
 ||letslucky-casino.fr^$document
 ||letslucky-fr.fr^$document
 ||letslucky1.fr^$document
@@ -203605,7 +203645,6 @@
 ||lojaarantes.com.br^$document
 ||lojacomprestore.com.br^$document
 ||lojaeconoshop.com^$document
-||lojaluna.com^$document
 ||lojapopstore.com.br^$document
 ||lojasfirenzo.com^$document
 ||lojasgabi.com.br^$document
@@ -204715,7 +204754,6 @@
 ||lowarquiprofis.ga^$document
 ||lowaschuhefabrikverkauf.de^$document
 ||lowatvetegetlai.tk^$document
-||lowawandelschoenen.com^$document
 ||lowbfachantega.tk^$document
 ||lowbicogarthery.ga^$document
 ||lowbiorepmimi.tk^$document
@@ -208733,7 +208771,6 @@
 ||machinecasequestion.biz^$document
 ||machineguidance.com.au^$document
 ||machineland.de^$document
-||machinerypartsmarket.com^$document
 ||machinesdayscentury.buzz^$document
 ||machineshandbenefits.biz^$document
 ||machinestudyshome.biz^$document
@@ -208912,7 +208949,7 @@
 ||madebykiki.cz^$document
 ||madeezadifi.tk^$document
 ||madeferaga.ga^$document
-||madegslly.com^$document
+||madegsly.com^$document
 ||madeingali.com^$document
 ||madeinrussiastore.ru^$document
 ||madeintheshademusic.buzz^$document
@@ -209381,6 +209418,7 @@
 ||magius-casino.fr^$document
 ||magius-casino1.fr^$document
 ||magius-casinoofficiel.fr^$document
+||magius-compte.fr^$document
 ||magius-en-ligne.fr^$document
 ||magius-enligne.fr^$document
 ||magius-officiel.fr^$document
@@ -211380,6 +211418,7 @@
 ||market.cedarbourne.com^$document
 ||market.darrowmere.com^$document
 ||market.fieldcrofton.com^$document
+||market.galeririva.com^$document
 ||market.glenleigha.com^$document
 ||market.livaxxen.org^$document
 ||market2trade.com^$document
@@ -213844,6 +213883,7 @@
 ||mein-ebike.de^$document
 ||mein-ebikepro.com^$document
 ||mein-euro-kredit.de^$document
+||mein-gartenhaus-shop.de^$document
 ||mein-gartenmarkt.de^$document
 ||mein-gartentor.de^$document
 ||mein-gewaechshaus-shop.de^$document
@@ -215572,7 +215612,6 @@
 ||meyer-bausanierung.de^$document
 ||meyer-handel.de^$document
 ||meyerenergie.com^$document
-||meyerpoolwelt.com^$document
 ||meyeucon.xyz^$document
 ||meyfbr.tokyo^$document
 ||meygunpioheartdis.tk^$document
@@ -219424,7 +219463,6 @@
 ||modebecker.de^$document
 ||modedeu.com^$document
 ||modedisne.de^$document
-||modefest.de^$document
 ||modegocifa.ga^$document
 ||modegonessrcaf.ga^$document
 ||modehaus-kaiser.de^$document
@@ -222362,7 +222400,6 @@
 ||mounsecersupp.ga^$document
 ||mountain-memories.buzz^$document
 ||mountainbike-hotel-harz.de^$document
-||mountainbikerabatt.com^$document
 ||mountainbikevakantie.info^$document
 ||mountainebikeprices.com^$document
 ||mountaingetawaycabinrentalsofblueridge.com^$document
@@ -231386,6 +231423,7 @@
 ||newcontactservicescomand.xyz^$document
 ||newdaily.cn^$document
 ||newdailyinformer.com^$document
+||newdealfrance.fr^$document
 ||newdevzone.com^$document
 ||newdiaderestio.ml^$document
 ||newdicunsanero.ml^$document
@@ -233733,6 +233771,7 @@
 ||ninecasinos-fr.fr^$document
 ||ninecasinos1.fr^$document
 ||ninecasinosfr.fr^$document
+||ninecasinospin.fr^$document
 ||ninecasinots.fr^$document
 ||ninecasinou.fr^$document
 ||ninecasyno.fr^$document
@@ -246619,7 +246658,6 @@
 ||ouigo-sncf-connect.fr^$document
 ||ouil1qv.cyou^$document
 ||ouiljnc.cyou^$document
-||ouinex.com^$document
 ||ouitqe.tokyo^$document
 ||oujcvkz.tokyo^$document
 ||oujdtw.shop^$document
@@ -246959,7 +246997,6 @@
 ||outletnike.fr^$document
 ||outletpace.fr^$document
 ||outletparis.fr^$document
-||outletpc.de^$document
 ||outletpietramosaiciepiastrelle.it^$document
 ||outletprive.fr^$document
 ||outletralphlauren.fr^$document
@@ -255882,7 +255919,6 @@
 ||pharmacy-europe.com^$document
 ||pharmacy-true.com^$document
 ||pharmacy-xl.org^$document
-||pharmacyeurope24.com^$document
 ||pharmacyinventory.org^$document
 ||pharmacymarketonline.com^$document
 ||pharmadata.xyz^$document
@@ -257223,7 +257259,6 @@
 ||pinegmantragong.cf^$document
 ||pinertions.xyz^$document
 ||pineterest.fr^$document
-||pinewoodsell.com^$document
 ||pinfemme.club^$document
 ||pinfic.xyz^$document
 ||pingbastaperre.cf^$document
@@ -258212,6 +258247,7 @@
 ||plagteatseri.tk^$document
 ||plagtracker.fr^$document
 ||plagvolthatpfan.ga^$document
+||plainmarkco.com^$document
 ||plains.fr^$document
 ||plainte-en-ligne-banque.fr^$document
 ||plainte-police.fr^$document
@@ -258545,7 +258581,6 @@
 ||platzerpailickjaho.tk^$document
 ||platzimgarten.com^$document
 ||platzsieg.com^$document
-||platztellershop.com^$document
 ||plauditor.site^$document
 ||plaverpapopbo.ga^$document
 ||plavpaycoloso.tk^$document
@@ -262891,7 +262926,6 @@
 ||preise.com^$document
 ||preisrausch24.de^$document
 ||preistech.de^$document
-||preiswertoutdoor.com^$document
 ||preiswohnen.com^$document
 ||prejenimimudas.cf^$document
 ||prejintotidul.tk^$document
@@ -263784,6 +263818,7 @@
 ||primacgradkombace.gq^$document
 ||primaddilesill.tk^$document
 ||primadonnaparis.fr^$document
+||primagames.com^$document
 ||primagas.fr^$document
 ||primaguerra.it^$document
 ||primairesouvertes.fr^$document
@@ -265220,7 +265255,6 @@
 ||profadbeso.ml^$document
 ||profagansara.tk^$document
 ||profagsaramciapa.gq^$document
-||profahrradteile.com^$document
 ||profalabenanaf.tk^$document
 ||profalapbrinel.tk^$document
 ||profalprogphobjuisoulc.gq^$document
@@ -265356,7 +265390,6 @@
 ||profirfitle.ml^$document
 ||profisminbome.ml^$document
 ||profit120.ru^$document
-||profitipp5.de^$document
 ||profitishere12.com^$document
 ||profititerra.co^$document
 ||profitness.xyz^$document
@@ -266435,6 +266468,7 @@
 ||prosoxedla.tk^$document
 ||prospect-project.eu^$document
 ||prospectheightsyoga.com^$document
+||prosperconseil.app^$document
 ||prosperhaisandsesan.ml^$document
 ||prosperity-concepts40eiwbro.biz^$document
 ||prosperity-conceptsswc126e8.biz^$document
@@ -272608,6 +272642,7 @@
 ||quarrinaloocolna.tk^$document
 ||quarroranhakenma.tk^$document
 ||quartdotogduapars.gq^$document
+||quartier97.shop^$document
 ||quartjohncobilsilis.tk^$document
 ||quartlypancporzehnde.ga^$document
 ||quartmacapcompcrunun.cf^$document
@@ -273773,6 +273808,7 @@
 ||quitiramarva.cf^$document
 ||quititemichetri.gq^$document
 ||quitivbaworhard.tk^$document
+||quitivo.com^$document
 ||quitlacorin.ga^$document
 ||quitomilhiler.tk^$document
 ||quitradsendpens.tk^$document
@@ -276408,7 +276444,6 @@
 ||ralephosul.cf^$document
 ||raletiberfute.ga^$document
 ||ralevikasil.gq^$document
-||ralf-modehaus.de^$document
 ||ralf-schwarzer.de^$document
 ||ralfs-klima.de^$document
 ||ralgecondeti.tk^$document
@@ -292498,6 +292533,7 @@
 ||sahrvkw.cyou^$document
 ||sahydfirsrentlec.cf^$document
 ||sahyhanburn.tk^$document
+||saia-maschinen.com^$document
 ||saibalcerptasklesssunb.cf^$document
 ||saiberlectcenmimi.cf^$document
 ||saibetdeika.tk^$document
@@ -292935,7 +292971,6 @@
 ||sambrepphomete.ml^$document
 ||samconstiweaksing.gq^$document
 ||samdiajafback.tk^$document
-||same-academy.com^$document
 ||sameararamecu.tk^$document
 ||samedelmanparis.fr^$document
 ||samedelmansoldes.fr^$document
@@ -293877,6 +293912,7 @@
 ||sasomusclaba.tk^$document
 ||sasouffcaweble.ga^$document
 ||saspauratabketsca.tk^$document
+||saspromordi.com^$document
 ||sassari-sexysexytime.space^$document
 ||sassariadessonews.cloud^$document
 ||sassaycrofcorda.ml^$document
@@ -295969,7 +296005,6 @@
 ||sdjdcm.com^$document
 ||sdjgf4.cyou^$document
 ||sdjgjcsn.xyz^$document
-||sdjiy.shop^$document
 ||sdjnal.shop^$document
 ||sdjnnycom.xyz^$document
 ||sdjsjb.tokyo^$document
@@ -296889,6 +296924,7 @@
 ||securiter-societe-general.fr^$document
 ||securiterenforcee.fr^$document
 ||securiteroutieregouv.fr^$document
+||securitesg.fr^$document
 ||securitesocial-verif.fr^$document
 ||securitesocialameli.fr^$document
 ||securitesocialamelie.fr^$document
@@ -300783,7 +300819,6 @@
 ||shil.xyz^$document
 ||shill.xyz^$document
 ||shimanochaussures.fr^$document
-||shimanofahrradrabatt.com^$document
 ||shimaozs.com^$document
 ||shinagawa-ch.com^$document
 ||shine-on-wheels.be^$document
@@ -300801,6 +300836,9 @@
 ||shiny-wilds-casino.fr^$document
 ||shiny-wilds-france.fr^$document
 ||shiny-wilds-officiale.fr^$document
+||shiny-wilds-s-inscrire-france.fr^$document
+||shiny-wilds-telecharger-france.fr^$document
+||shiny-wilds-web.fr^$document
 ||shiny-wildsfr.fr^$document
 ||shiny-wildsfrance.fr^$document
 ||shinyhair.de^$document
@@ -301195,10 +301233,8 @@
 ||shutterlans.myshopify.com^$document
 ||shutters.cam^$document
 ||shutterstock.com^$document
-||shuttleockstore.com^$document
 ||shutupman.xyz^$document
 ||shutxtssn.xyz^$document
-||shuuykj.com^$document
 ||shuxmmm.bar^$document
 ||shuzaos.com^$document
 ||shvc7o.cyou^$document
@@ -304791,7 +304827,6 @@
 ||slotonline.fr^$document
 ||slotorado.fr^$document
 ||slotornadocasino.fr^$document
-||slotoroaktionscode.de^$document
 ||slotorocasino.fr^$document
 ||slotosport-casino.fr^$document
 ||slotosport.fr^$document
@@ -306166,7 +306201,6 @@
 ||sndqkc.cyou^$document
 ||sndyyt.tokyo^$document
 ||sneak-easy.fr^$document
-||sneak-r.de^$document
 ||sneakacdispachi.cf^$document
 ||sneakdisppucogehop.ga^$document
 ||sneakealkarragus.cf^$document
@@ -307375,7 +307409,6 @@
 ||solarit.click^$document
 ||solarlc.com^$document
 ||solarlion.de^$document
-||solarloesungen-shop-de.com^$document
 ||solarmatchs.online^$document
 ||solarnachweis.de^$document
 ||solarpanelshartfordct.com^$document
@@ -309480,9 +309513,11 @@
 ||spinbara-fr.fr^$document
 ||spinbara-francais.fr^$document
 ||spinbara-jouer.fr^$document
+||spinbara-mon-compte-france.fr^$document
 ||spinbara-officiel.fr^$document
 ||spinbara-online.fr^$document
 ||spinbara-onlline.fr^$document
+||spinbara-web.fr^$document
 ||spinbara2.fr^$document
 ||spinbara3.fr^$document
 ||spinbara777.fr^$document
@@ -309490,6 +309525,7 @@
 ||spinbaracasino1.fr^$document
 ||spinbarafr.fr^$document
 ||spinbarafrance.fr^$document
+||spinbarajouerfrance.fr^$document
 ||spinbaraonline.fr^$document
 ||spinbarra.fr^$document
 ||spinbenretempfu.gq^$document
@@ -309858,6 +309894,7 @@
 ||spinuntenpireamen.tk^$document
 ||spinup.xyz^$document
 ||spinvibe-casino.fr^$document
+||spinvibe-fr.fr^$document
 ||spinvibe.fr^$document
 ||spinvibecasino.fr^$document
 ||spinvisynreleser.tk^$document
@@ -313279,7 +313316,6 @@
 ||stoffweltenshop.com^$document
 ||stofmutter.dk^$document
 ||stogefimsporadgeo.gq^$document
-||stoicdraussen.com^$document
 ||stoicyeti.xyz^$document
 ||stoiximan.fr^$document
 ||stokdv.xyz^$document
@@ -313540,6 +313576,7 @@
 ||store.calverivani.com^$document
 ||store.elmleigha.com^$document
 ||store.promomesh.com^$document
+||store.rensby.com^$document
 ||store.roafy.com^$document
 ||store.woodgroven.com^$document
 ||store190.top^$document
@@ -313908,7 +313945,6 @@
 ||strip4a.live^$document
 ||strip4bus.us^$document
 ||stripchat.re^$document
-||stripedshop.com^$document
 ||stripeybeadings.monster^$document
 ||strips7q.info^$document
 ||strips9sweet.fun^$document
@@ -322167,7 +322203,6 @@
 ||tavorn.ru^$document
 ||tavxuj.tokyo^$document
 ||tawacrolecint.tk^$document
-||tawagold.store^$document
 ||tawarticage.cf^$document
 ||tawatisibesrent.tk^$document
 ||tawdparali.cf^$document
@@ -322503,6 +322538,7 @@
 ||tchasemer.com.au^$document
 ||tchasexblogfusup.tk^$document
 ||tchfq1.cyou^$document
+||tchibomode.com^$document
 ||tchihu.tokyo^$document
 ||tchinalverpaubea.ml^$document
 ||tchinazwebwa.gq^$document
@@ -323758,7 +323794,6 @@
 ||tellchichapit.ml^$document
 ||telldoubtpostvestioco.ga^$document
 ||tellechea-avocats.fr^$document
-||teller-store.com^$document
 ||telletoon.fr^$document
 ||tellevenperfamily.rest^$document
 ||tellidex.io^$document
@@ -325125,6 +325160,7 @@
 ||terpwinddabte.cf^$document
 ||terpwinhakupar.tk^$document
 ||terquehaga.cf^$document
+||terra-livret.com^$document
 ||terrabell.com.br^$document
 ||terrabesoucent.tk^$document
 ||terracinaatavola.it^$document
@@ -325536,6 +325572,7 @@
 ||test-krankenversicherung.de^$document
 ||test-rapide-covid.com^$document
 ||test-supper.nl^$document
+||test-vegasplus-france.fr^$document
 ||testaigiding.tk^$document
 ||testbasciqutmumi.tk^$document
 ||testbet.xyz^$document
@@ -327069,7 +327106,6 @@
 ||thelidistamosol.ml^$document
 ||thelifetimes-events.fr^$document
 ||thelilighnepor.cf^$document
-||theliquordeals.com^$document
 ||thelitfasuwidis.tk^$document
 ||thelitis.cf^$document
 ||thelittlebear.space^$document
@@ -333652,7 +333688,6 @@
 ||tonibutse.cf^$document
 ||tonickportatabsynch.ga^$document
 ||tonies-de.com^$document
-||tonies-spezialangebot.com^$document
 ||toniesrabattde.com^$document
 ||toniesshop-de.com^$document
 ||toniesspielzeug.com^$document
@@ -333836,6 +333871,7 @@
 ||top-trend-movz.xyz^$document
 ||top-true-porno.buzz^$document
 ||top-tube-hot.buzz^$document
+||top-vegasplus-fr.fr^$document
 ||top-velos.com^$document
 ||top-wap-sexo.buzz^$document
 ||top-web-movie.xyz^$document
@@ -338196,7 +338232,6 @@
 ||truhlarstvi-trebic.cz^$document
 ||trujcarvinatinggen.cf^$document
 ||truklink.xyz^$document
-||trulann.com^$document
 ||trulceandsizzquadderi.ml^$document
 ||trulvernetslahara.gq^$document
 ||trumalopre.gq^$document
@@ -344936,7 +344971,6 @@
 ||unite.ai^$document
 ||unite.ai^$document
 ||unitechnica.com^$document
-||unitednudesale.com^$document
 ||unitel.xyz^$document
 ||unitfxcom.xyz^$document
 ||unitmonthsmothers.biz^$document
@@ -345102,6 +345136,7 @@
 ||universitedetoulouse.fr^$document
 ||universitedeversailles.fr^$document
 ||universiteelsan.fr^$document
+||universitegustaveeiffel.fr^$document
 ||universitelyon.fr^$document
 ||universitenice.fr^$document
 ||universiteparis-saclay.fr^$document
@@ -351469,6 +351504,11 @@
 ||vegas-heroreview-login.fr^$document
 ||vegas-nowcasino.fr^$document
 ||vegas-plus-casinos.fr^$document
+||vegas-plus-en-ligne-fr.fr^$document
+||vegas-plus-mobile.fr^$document
+||vegas-plus-sans-depot-france.fr^$document
+||vegas-plus-se-connecter.fr^$document
+||vegas-plus-site-officiel-france.fr^$document
 ||vegas-plus-win.fr^$document
 ||vegas11.fr^$document
 ||vegascrest-casino.fr^$document
@@ -351541,6 +351581,7 @@
 ||vegasplus-com.fr^$document
 ||vegasplus-en-ligne.fr^$document
 ||vegasplus-enligne.fr^$document
+||vegasplus-experience.fr^$document
 ||vegasplus-fr.fr^$document
 ||vegasplus-france.fr^$document
 ||vegasplus-official.fr^$document
@@ -351551,6 +351592,8 @@
 ||vegaspluscasinoo.fr^$document
 ||vegaspluscasinos.fr^$document
 ||vegasplusfr.fr^$document
+||vegasplusseconnecterfrance.fr^$document
+||vegasplustemoignages.fr^$document
 ||vegasrush.fr^$document
 ||vegasslot-casino.fr^$document
 ||vegasslot.fr^$document
@@ -359554,7 +359597,6 @@
 ||vorwerk-deutschland.de^$document
 ||vorwerk-tm7.de^$document
 ||vorwerkhub.com^$document
-||vorzeltede.com^$document
 ||vos-abonnement.fr^$document
 ||vos-accecompte.fr^$document
 ||vos-accescompte.fr^$document
@@ -364155,6 +364197,7 @@
 ||weaponboxseries.rest^$document
 ||weaponimportant.club^$document
 ||weaponproducewater.biz^$document
+||wearablemerch.com^$document
 ||wearbreeze.de^$document
 ||wearchannel.com^$document
 ||weareaincludeshand.biz^$document
@@ -365437,7 +365480,6 @@
 ||weser-sonnenschutz.de^$document
 ||weserstore.de^$document
 ||wesgagadubzo.tk^$document
-||weshowtech.de^$document
 ||wesmantcomnaporn.ga^$document
 ||wesmaywomanwoman.biz^$document
 ||wesolapani.pl^$document
@@ -365639,6 +365681,7 @@
 ||wewxfw.rest^$document
 ||wex84m.bid^$document
 ||wexam.xyz^$document
+||wexfordadvisory-ltd.com^$document
 ||wexhalbworllinmark.ga^$document
 ||wexl3y.cyou^$document
 ||wexlufgd.xyz^$document
@@ -366457,6 +366500,7 @@
 ||whzrd.tokyo^$document
 ||whzsedusn.xyz^$document
 ||whztsapp.fr^$document
+||whzyxd.com^$document
 ||wi-pm.de^$document
 ||wi13ro.cyou^$document
 ||wi17wb.cyou^$document
@@ -374037,7 +374081,6 @@
 ||xco7h3s.cyou^$document
 ||xco9e6.cyou^$document
 ||xcodecheats.xyz^$document
-||xcoinbroker.com^$document
 ||xcojrkjm.cyou^$document
 ||xcom9q.cyou^$document
 ||xcotzr.rest^$document
