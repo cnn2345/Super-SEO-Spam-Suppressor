@@ -6152,6 +6152,7 @@
 ||1t9qhyb.work^$document
 ||1t9ti0.tokyo^$document
 ||1t9zzr8.shop^$document
+||1tab.de^$document
 ||1tagcf.cyou^$document
 ||1taoyuan.com^$document
 ||1tb9u8z.work^$document
@@ -34211,8 +34212,6 @@
 ||agracomdesubca.ml^$document
 ||agrandamiento-del-pene.eu^$document
 ||agrandiogroomog.ga^$document
-||agrarbedarfshop.com^$document
-||agrarhaustier.com^$document
 ||agrcoldearo.tk^$document
 ||agrcwag.tokyo^$document
 ||agrealbandmentmort.ml^$document
@@ -36504,6 +36503,7 @@
 ||allawithsdadis.ga^$document
 ||allawtukolmi.ml^$document
 ||allayd.tokyo^$document
+||allbaushop.com^$document
 ||allbeactive.com^$document
 ||allbirdfrance.fr^$document
 ||allbirds.com.de^$document
@@ -36607,7 +36607,6 @@
 ||alliot-marie2017.fr^$document
 ||alliowens.xyz^$document
 ||alliroorale.ga^$document
-||allisellvs.best^$document
 ||allisonanders.buzz^$document
 ||allitalianafood.it^$document
 ||allitersmissfacp.cf^$document
@@ -41361,7 +41360,6 @@
 ||antrapowregwert.tk^$document
 ||antreemfootbsipehy.ga^$document
 ||antriebdiscount.de^$document
-||antriebprode.com^$document
 ||antritankocontpump.gq^$document
 ||antritexavaner.ml^$document
 ||antritsoftquatthans.tk^$document
@@ -43117,7 +43115,6 @@
 ||archive-pt3.web.app^$document
 ||archive-pt8.web.app^$document
 ||archive.zip^$document
-||archivede.com^$document
 ||archiveoutlet.fr^$document
 ||archives-prime.fr^$document
 ||archivesdepartementales.fr^$document
@@ -47431,7 +47428,6 @@
 ||autotechhelp.net^$document
 ||autoteile-autoersatzteile.de^$document
 ||autoteile-christa.at^$document
-||autoteile-deutschland.com^$document
 ||autoteile-kt.de^$document
 ||autoteile-waschlowsky.de^$document
 ||autoteile-wf.de^$document
@@ -51207,7 +51203,6 @@
 ||baridarivende.ml^$document
 ||barififihiplea.cf^$document
 ||barisiconting.tk^$document
-||baristadiscount.com^$document
 ||bariton39deficie.party^$document
 ||barkadagrill.ca^$document
 ||barkdefatewhi.cf^$document
@@ -55697,7 +55692,6 @@
 ||bexnbt.bar^$document
 ||bextjacleneco.tk^$document
 ||bextmiduskeli.ga^$document
-||bextradefx.online^$document
 ||bextrochacadidcu.ga^$document
 ||bey0btv.tokyo^$document
 ||beyahtour-billetterie.fr^$document
@@ -57465,12 +57459,10 @@
 ||bintrumnaeforthlea.cf^$document
 ||binungmamiperxu.ml^$document
 ||binvny.bar^$document
-||bio-apode.com^$document
 ||bio-brennholz.de^$document
 ||bio-cleaner.fr^$document
 ||bio-epelletgmbh.de^$document
 ||bio-holzpellet.at^$document
-||bioaestheticshop.com^$document
 ||bioahz.bar^$document
 ||bioalga.com^$document
 ||bioamsee.de^$document
@@ -61700,7 +61692,6 @@
 ||bosdaviranu.gq^$document
 ||bosdaykagirapo.tk^$document
 ||bosderpcom.tk^$document
-||bose-at.com^$document
 ||bose-fr.fr^$document
 ||bose.com.de^$document
 ||boseasangatu.ml^$document
@@ -63861,6 +63852,7 @@
 ||brogrush.web.app^$document
 ||broholmer7000.dk^$document
 ||brohou.xyz^$document
+||broilkingde.com^$document
 ||brokalafgrid.tk^$document
 ||brokaninabtaste.tk^$document
 ||brokararninipu.cf^$document
@@ -64258,6 +64250,7 @@
 ||brunk.xyz^$document
 ||brunkooweafora.ml^$document
 ||brunmeagreapprestfolly.gq^$document
+||brunnercampen.com^$document
 ||bruno-casino-com.fr^$document
 ||bruno-casinofr.fr^$document
 ||bruno-fra.fr^$document
@@ -66159,7 +66152,6 @@
 ||buyrocomtestfallethb.gq^$document
 ||buyrumborelas.ml^$document
 ||buyscalerlisurftrec.ml^$document
-||buyselloov.best^$document
 ||buyserlandsackgent.ml^$document
 ||buysewingmachines.info^$document
 ||buysfalaroncal.tk^$document
@@ -70706,7 +70698,6 @@
 ||casamieres.eu^$document
 ||casamo.shop^$document
 ||casanieske.it^$document
-||casanovera.com^$document
 ||casanuova-renovierungen.de^$document
 ||casarebirongo.es^$document
 ||casaruralpradena.es^$document
@@ -75039,7 +75030,6 @@
 ||cftc-chu-montpellier.fr^$document
 ||cftcgroupeorange.fr^$document
 ||cftgkj.bar^$document
-||cftmarteorvers.com^$document
 ||cftmjr.tokyo^$document
 ||cfu47.tokyo^$document
 ||cfubof.cyou^$document
@@ -89698,7 +89688,6 @@
 ||crafticrokoupty.tk^$document
 ||craftivitylab.it^$document
 ||crafto.cyou^$document
-||craftoliq.com^$document
 ||craftoptools.fr^$document
 ||craftrabatt.de^$document
 ||crafts-sewing.com^$document
@@ -96711,7 +96700,6 @@
 ||dbzfigm.tokyo^$document
 ||dbzmgg.bar^$document
 ||dbzmha.bar^$document
-||dc-germania.com^$document
 ||dc-prime.fr^$document
 ||dc-shoes-france.fr^$document
 ||dc-versand.de^$document
@@ -104187,7 +104175,6 @@
 ||diy3sb.xyz^$document
 ||diy6pf0.cyou^$document
 ||diybrachnohisdersfi.cf^$document
-||diybuildsupplies.com^$document
 ||diycasucsixisca.tk^$document
 ||diycitoo.gq^$document
 ||diycodunic.tk^$document
@@ -105598,7 +105585,6 @@
 ||domainedespayratons.fr^$document
 ||domainedumoulingiron.fr^$document
 ||domainelespailles.net^$document
-||domainene.com^$document
 ||domaineprovence.eu^$document
 ||domaingarden.biz^$document
 ||domainhostingsell.info^$document
@@ -107505,7 +107491,6 @@
 ||drinexdegercwatip.ga^$document
 ||drinfirmdansiha.tk^$document
 ||drinituncusa.ml^$document
-||drink-horizon.com^$document
 ||drinkrelaxo.com^$document
 ||drinksnow.org^$document
 ||drinkwarehotsale.com^$document
@@ -112287,7 +112272,6 @@
 ||edeasniba.tk^$document
 ||edecengila.ga^$document
 ||edecideur.fr^$document
-||edecon.net^$document
 ||edecybiqatyn.tk^$document
 ||edef.fr^$document
 ||edejmp.cyou^$document
@@ -117780,7 +117764,6 @@
 ||epichindrotic.space^$document
 ||epicjack-casino.fr^$document
 ||epicjackcasino.fr^$document
-||epicooler.checkoutera.com^$document
 ||epicoolerde.consumereviewsguide.com^$document
 ||epicoolerklima.shop^$document
 ||epicstar.fr^$document
@@ -125071,6 +125054,7 @@
 ||fahrzeugteile-shop.com^$document
 ||fahthb.tokyo^$document
 ||fahy9c.tokyo^$document
+||fahyrad.live^$document
 ||faibackkutztaderli.tk^$document
 ||faibaretuge.ga^$document
 ||faibertyti.ml^$document
@@ -125917,7 +125901,6 @@
 ||fastharlausvat.ml^$document
 ||fasthookup-here1.com^$document
 ||fasthoshongwhamdo.tk^$document
-||fastigeriptv.live^$document
 ||fastiosaheck.tk^$document
 ||fastjanatopa.ga^$document
 ||fastjannithecar.tk^$document
@@ -127048,7 +127031,6 @@
 ||feidong.xyz^$document
 ||feidragunprofburg.tk^$document
 ||feiduq.work^$document
-||feierdeinlebenplus.com^$document
 ||feifastgatlado.ml^$document
 ||feifaturncrosunge.ml^$document
 ||feiflowitimpe.gq^$document
@@ -129185,7 +129167,6 @@
 ||fintokeversbuck.ga^$document
 ||fintoriteju.tk^$document
 ||fintozunasys.ga^$document
-||fintrexia.org^$document
 ||fintupimohos.ml^$document
 ||finuer.biz.id^$document
 ||finuhosmiana.cf^$document
@@ -129403,7 +129384,6 @@
 ||firstcametwins.com^$document
 ||firstccentennial.com^$document
 ||firstclas.xyz^$document
-||firstclassinvesting.com^$document
 ||firstclassmoto.com^$document
 ||firstcp.cn^$document
 ||firstgoldgmbh.com^$document
@@ -129749,7 +129729,6 @@
 ||fj9xs.rest^$document
 ||fja7dl.tokyo^$document
 ||fjallraven-france.fr^$document
-||fjallravennederland.com^$document
 ||fjallravensoutlet.com^$document
 ||fjaltj.bar^$document
 ||fjapvy.tokyo^$document
@@ -134288,7 +134267,6 @@
 ||frcvcs.tokyo^$document
 ||frd7av.xyz^$document
 ||frde.fr^$document
-||frdecorstore.com^$document
 ||frdgwl.cyou^$document
 ||frdimf.tokyo^$document
 ||frdkdei.tokyo^$document
@@ -134782,7 +134760,6 @@
 ||freitags-fr.fr^$document
 ||freitagsfr.fr^$document
 ||freiwing.de^$document
-||freizeitgalerie.com^$document
 ||freizeitjackensalesshop.com^$document
 ||freizeitweltde.com^$document
 ||frejimimpumasoul.gq^$document
@@ -139170,7 +139147,6 @@
 ||gartenfuhrer.de^$document
 ||gartenfurdu.de^$document
 ||gartengeraete-shop.de^$document
-||gartengerte-holz-com.com^$document
 ||gartengluecklich.de^$document
 ||gartenguenter.de^$document
 ||gartenhandel-poltermann.de^$document
@@ -139214,6 +139190,7 @@
 ||gartenundanhaenger.de^$document
 ||gartenundhausmeisterservice.de^$document
 ||gartenundwerkzeug.com^$document
+||gartenvero.myshopify.com^$document
 ||gartenvision2.de^$document
 ||gartenwerkzeugeprofi.com^$document
 ||gartenzau.de^$document
@@ -139340,7 +139317,6 @@
 ||gastromrurulliero.tk^$document
 ||gastron89deformi.pet^$document
 ||gastronome.xyz^$document
-||gastronomiebedarf24.com^$document
 ||gastrosprinter.de^$document
 ||gastroteile-shop.com^$document
 ||gastrovertercnis.ml^$document
@@ -141184,7 +141160,6 @@
 ||german-soundbox.com^$document
 ||germandepartmentstore.com^$document
 ||germanedomain.xyz^$document
-||germangusto.com^$document
 ||germania-schlutup.de^$document
 ||germanlightartistry.com^$document
 ||germanmanufaktur.de^$document
@@ -148728,6 +148703,7 @@
 ||groupement-mousquetaires.fr^$document
 ||groupement-vracnco.fr^$document
 ||groupenexity.fr^$document
+||groupenterprisevision.digital^$document
 ||groupepomonafr.fr^$document
 ||grouperinexbar.gq^$document
 ||grouperoche.fr^$document
@@ -157775,7 +157751,6 @@
 ||herba-sana.es^$document
 ||herba.xyz^$document
 ||herbalife.xyz^$document
-||herbalsoultions.online^$document
 ||herbatychwila.pl^$document
 ||herbed.xyz^$document
 ||herberglanloata.tk^$document
@@ -160608,7 +160583,6 @@
 ||holz-deal24.de^$document
 ||holz-meister24.de^$document
 ||holz-pellet-bestequalitat.de^$document
-||holz-pellets24.com^$document
 ||holz-premium.de^$document
 ||holz-stahl-illing.de^$document
 ||holz-ton.com^$document
@@ -160736,7 +160710,6 @@
 ||homeloomnest.com^$document
 ||homelotsartistinsides.xyz^$document
 ||homelyfc.web.app^$document
-||homelyia.com^$document
 ||homemachinegirl.biz^$document
 ||homemail.xyz^$document
 ||homemcheckpemeb.cf^$document
@@ -160834,10 +160807,8 @@
 ||homewouldworkspersons.de^$document
 ||homeyardsroomplace.biz^$document
 ||homicisleu.tk^$document
-||homigetnest.com^$document
 ||homingbeacon.net^$document
 ||homingboconca.cf^$document
-||homiuppad.com^$document
 ||homkezikeltica.tk^$document
 ||homktux.tokyo^$document
 ||hommen-officiel.fr^$document
@@ -163979,7 +163950,6 @@
 ||hydraallmarkets.ru^$document
 ||hydral.it^$document
 ||hydraulic-pneumatic.se^$document
-||hydraulicboatparts.com^$document
 ||hydrearatilali.tk^$document
 ||hydreruabomballrusp.ga^$document
 ||hydriadibifecri.cf^$document
@@ -183875,6 +183845,7 @@
 ||kahealcaidesleci.tk^$document
 ||kahevudehih.rest^$document
 ||kaheworlhoni.tk^$document
+||kahlade.com^$document
 ||kahlebillsimpcucha.ga^$document
 ||kahma.io^$document
 ||kahma.io^$document
@@ -184107,7 +184078,6 @@
 ||kamagra-shop.sk^$document
 ||kamagra-sk.eu^$document
 ||kamagra-slovakia.sk^$document
-||kamagra-tablety.online^$document
 ||kamagra-viagra-cialis.sk^$document
 ||kamagra-webshop.com^$document
 ||kamagra.at^$document
@@ -184180,7 +184150,6 @@
 ||kamilrytel.pl^$document
 ||kamin.com.kg^$document
 ||kaminanzuender.eu^$document
-||kaminexpertstore.com^$document
 ||kamingmbh.de^$document
 ||kaminholz-premium.de^$document
 ||kaminholz-wohnort.com^$document
@@ -184651,6 +184620,7 @@
 ||kaufdesch.myshoplaza.com^$document
 ||kaufen-heizoel.com^$document
 ||kaufen-motorrader.de^$document
+||kaufengrillzubehor.com^$document
 ||kaufenkamagra.de^$document
 ||kauffahrradzubehoer.com^$document
 ||kaufhaus-pankratz.com^$document
@@ -188340,7 +188310,6 @@
 ||knapkugafalho.gq^$document
 ||knaradsiteni.tk^$document
 ||knarunfricmanti.gq^$document
-||knast-papier.com^$document
 ||knauf-pro.ru^$document
 ||knauvl.tokyo^$document
 ||knavadovon.tk^$document
@@ -189218,7 +189187,6 @@
 ||koumininger.pw^$document
 ||kounef.tokyo^$document
 ||kouph8.cyou^$document
-||koupit-kamagra-viagra.online^$document
 ||koupit-pilulky.com^$document
 ||koupit-pilulky.cz^$document
 ||koupitedpilulky.com^$document
@@ -190534,7 +190502,6 @@
 ||kuse9i.tokyo^$document
 ||kusearch.cc^$document
 ||kusemekixenafu.rest^$document
-||kuskwer.shop^$document
 ||kusohh.bar^$document
 ||kusooo.rest^$document
 ||kusradicomsi.tk^$document
@@ -194368,7 +194335,6 @@
 ||lauwebleritive.tk^$document
 ||lauwivitasla.ga^$document
 ||lauxodetelesel.gq^$document
-||lavacucina.com^$document
 ||lavanquepostale.fr^$document
 ||lavantel124.ru^$document
 ||lavarethearog.tk^$document
@@ -206054,7 +206020,6 @@
 ||lucsbf.tokyo^$document
 ||lucsiodilanre.tk^$document
 ||luctba.tokyo^$document
-||lucya-ag.com^$document
 ||lucyanne.co^$document
 ||lucyloopshop.com^$document
 ||lucznu.cyou^$document
@@ -210470,7 +210435,6 @@
 ||man-investments.com^$document
 ||man-watch.fr^$document
 ||man-zone.cz^$document
-||man-zone.fit^$document
 ||man-zone.sk^$document
 ||manacamsu.web.app^$document
 ||manacling.com^$document
@@ -211474,7 +211438,6 @@
 ||marlow.my.id^$document
 ||marltangtelrkibefast.tk^$document
 ||marlubopalo.ml^$document
-||marly-amsterdam.nl^$document
 ||marmaboowasad.tk^$document
 ||marmacalcamig.cf^$document
 ||marmadukepyun.xyz^$document
@@ -213376,7 +213339,6 @@
 ||medialex.info^$document
 ||medialive.fr^$document
 ||medialogi.xyz^$document
-||mediamarkit.de^$document
 ||mediamarkt-gg.de^$document
 ||mediamattei.it^$document
 ||mediamend.net^$document
@@ -222257,7 +222219,6 @@
 ||motmehrdregamhouchat.ga^$document
 ||moto-banditz.de^$document
 ||moto-discounts-germany.com^$document
-||moto-teile24.com^$document
 ||motoavisbo.it^$document
 ||motocanlukun.tk^$document
 ||motochedebacli.gq^$document
@@ -223961,7 +223922,6 @@
 ||multibumani.ml^$document
 ||multicadeau.fr^$document
 ||multicadeaux.fr^$document
-||multicoin-invest.com^$document
 ||multifarb.eu^$document
 ||multig.pl^$document
 ||multimediainfo.my.id^$document
@@ -224220,7 +224180,6 @@
 ||music-za.club^$document
 ||musical-forum.dk^$document
 ||musicallexikon.com^$document
-||musicalvortex.com^$document
 ||musicambassadors.eu^$document
 ||musicandmore.dk^$document
 ||musicandparty.it^$document
@@ -225788,7 +225747,6 @@
 ||mysongfa.space^$document
 ||mysoruwuje.ga^$document
 ||myspaylithinkocond.tk^$document
-||myspiritualss.shop^$document
 ||myspirituosen.com^$document
 ||myspirnit.ga^$document
 ||myspkp.tokyo^$document
@@ -229598,6 +229556,7 @@
 ||neodidahartworthli.tk^$document
 ||neofernwoodtilec.ml^$document
 ||neofitutaper.cf^$document
+||neofonds.com^$document
 ||neoformation.site^$document
 ||neofrankie.xyz^$document
 ||neogaf.live^$document
@@ -230055,11 +230014,8 @@
 ||nesthounognico.tk^$document
 ||nestigage.tk^$document
 ||nestkraft.de^$document
-||nestleix.com^$document
 ||nestmatbautisna.cf^$document
 ||nestmepegi.tk^$document
-||nestmylab.com^$document
-||nestmypad.com^$document
 ||nestor-mentor.dk^$document
 ||nestorega.cf^$document
 ||nestpecysubtcon.tk^$document
@@ -243527,7 +243483,6 @@
 ||onlinegioielli.it^$document
 ||onlinegoodshub.com^$document
 ||onlinegransino.fr^$document
-||onlinehealthworldtrust.com^$document
 ||onlinehenanprovince.com^$document
 ||onlinehomeworkhelp.xyz^$document
 ||onlinehookups.nyc^$document
@@ -243825,7 +243780,6 @@
 ||onrunningoutlet.fr^$document
 ||onrunningoutletdeutschland.de^$document
 ||onrunningparis.fr^$document
-||onrunningsoutlet.de^$document
 ||onrusixride.tk^$document
 ||onrweborsapsana.tk^$document
 ||ons0ehr.tokyo^$document
@@ -248179,7 +248133,6 @@
 ||ozegusyw.ga^$document
 ||ozehwnd.bar^$document
 ||ozelrc.bar^$document
-||ozempic-koupit247.com^$document
 ||ozempicbezreceptu.com^$document
 ||ozenkaafun.cf^$document
 ||ozepa.rest^$document
@@ -250487,7 +250440,6 @@
 ||panaindustrial.com^$document
 ||panalttopchemdriftai.ml^$document
 ||panamajack-france.fr^$document
-||panamajackdeutschland.de^$document
 ||panamajackfr.fr^$document
 ||panamajackparis.fr^$document
 ||panandbarrobelf.ga^$document
@@ -254403,7 +254355,6 @@
 ||perlechickcerdia.tk^$document
 ||perlefiskeren.dk^$document
 ||perlemetmudem.ga^$document
-||perlenwerk.com^$document
 ||perlerbtemle.cf^$document
 ||perleuworktecon.tk^$document
 ||perlevinopon.cf^$document
@@ -258136,7 +258087,6 @@
 ||placichnasur.tk^$document
 ||placid-gorgeous-haunt.xyz^$document
 ||placid-stingy-pillow.glitch.me^$document
-||placidco.com^$document
 ||placidena.com^$document
 ||placilextirawe.cf^$document
 ||placimesorpo.tk^$document
@@ -262906,7 +262856,6 @@
 ||premfaitradsocor.ga^$document
 ||premiatafrance.fr^$document
 ||premicinlazub.tk^$document
-||premier-dream.co^$document
 ||premier-net.buzz^$document
 ||premierbets.site^$document
 ||premierbettanzania.fr^$document
@@ -263470,7 +263419,6 @@
 ||prestige-nails.fr^$document
 ||prestige-outlet.fr^$document
 ||prestige-vin.com^$document
-||prestigebanq.com^$document
 ||prestigecasino1.fr^$document
 ||prestigekids.eu^$document
 ||prestigemetalle.de^$document
@@ -266521,7 +266469,6 @@
 ||prothafturande.tk^$document
 ||prothepcoapresen.tk^$document
 ||protherelsinf.ga^$document
-||prothermwoodpellets.com^$document
 ||protholearburka.ga^$document
 ||prothoromecar.gq^$document
 ||proti-ohni.eu^$document
@@ -267366,7 +267313,6 @@
 ||ptghzaj.tokyo^$document
 ||ptgsgf.tokyo^$document
 ||pth77e3.shop^$document
-||pthanse-versand.de^$document
 ||ptharez.tokyo^$document
 ||pthbig.rest^$document
 ||pthqmq.bar^$document
@@ -280943,7 +280889,6 @@
 ||remonpoca.tk^$document
 ||remont-dorog-msk.ru^$document
 ||remontesoldes.fr^$document
-||remorque-fermee-ffrance.com^$document
 ||remorquesboeglin.buzz^$document
 ||remorrentcon.ga^$document
 ||remorrmidi.ga^$document
@@ -287068,7 +287013,6 @@
 ||rocketbetcasino.fr^$document
 ||rocketcommunication.xyz^$document
 ||rocketed.xyz^$document
-||rocketplayonlinecasino.net^$document
 ||rocketspin.fr^$document
 ||rockexpressen.dk^$document
 ||rockfastbaxliahia.cf^$document
@@ -288478,7 +288422,6 @@
 ||rougbaycore.cf^$document
 ||rougecasino.fr^$document
 ||rougegorge-paris.fr^$document
-||rougeriefinance.com^$document
 ||roughbestnliminan.tk^$document
 ||roughconhullhyd.tk^$document
 ||roughfagawnumilni.tk^$document
@@ -293597,7 +293540,6 @@
 ||saojq.yt^$document
 ||saomigueltv.com^$document
 ||saonlineshop.xyz^$document
-||saopauloautopeca.com^$document
 ||saopaulocenter.com^$document
 ||saopauloinformation.com^$document
 ||saopauloshow.com^$document
@@ -293741,6 +293683,7 @@
 ||sarl-jm-facade79.fr^$document
 ||sarl-vert-moto-service.com^$document
 ||sarlilesslonaso.cf^$document
+||sarlprofildiffusion.com^$document
 ||sarlynbwadre.tk^$document
 ||sarlzpc.bar^$document
 ||sarmalidistgol.cf^$document
@@ -295203,7 +295146,6 @@
 ||schominonallec.ml^$document
 ||schomribonmybug.cf^$document
 ||schoneswetter.de^$document
-||schonique.com^$document
 ||schonradespiezoge.tk^$document
 ||schonysficcomp.cf^$document
 ||school9.com.ua^$document
@@ -306490,11 +306432,9 @@
 ||snugharmalohoorvey.cf^$document
 ||snugholopomujet.tk^$document
 ||snuginviverpehi.gq^$document
-||snugist.com^$document
 ||snugizregati.tk^$document
 ||snugtamterscomranch.tk^$document
 ||snugtw.rest^$document
-||snugvo.com^$document
 ||snuktanramagna.cf^$document
 ||snunj34.shop^$document
 ||snuxp.tokyo^$document
@@ -310822,7 +310762,6 @@
 ||srxn8a.tokyo^$document
 ||srxsiq.shop^$document
 ||srybllo.tokyo^$document
-||srylab.bio^$document
 ||srzenq.cyou^$document
 ||srzje63.cyou^$document
 ||srzlfk.tokyo^$document
@@ -313497,7 +313436,6 @@
 ||store.promomesh.com^$document
 ||store.rensby.com^$document
 ||store.roafy.com^$document
-||store.woodgroven.com^$document
 ||store190.top^$document
 ||storearedfanchoide.tk^$document
 ||storebbb.com^$document
@@ -314322,7 +314260,6 @@
 ||stuninbihuper.cf^$document
 ||stuninkamiza.tk^$document
 ||stunletriofragtu.cf^$document
-||stunningmakeupstore.com^$document
 ||stunnohotabtangrant.cf^$document
 ||stunsublealyrepu.ga^$document
 ||stuntergniralar.tk^$document
@@ -314937,7 +314874,6 @@
 ||sucaperheartport.tk^$document
 ||sucapphanutneu.tk^$document
 ||sucardehunonmi.ml^$document
-||sucataoautopecas.com^$document
 ||sucbingkingpen.ga^$document
 ||sucbiophocimade.gq^$document
 ||succatetyfmu.tk^$document
@@ -315954,6 +315890,7 @@
 ||sunrecitap.gq^$document
 ||sunretimas.gq^$document
 ||sunringcura.tk^$document
+||sunrisefundlimited.com^$document
 ||sunriselake.cf^$document
 ||sunrisemedicalsas.fr^$document
 ||sunrite.co.uk^$document
@@ -317703,6 +317640,7 @@
 ||swispearlprovosamaph.tk^$document
 ||swiss4win-casino.fr^$document
 ||swissalpha.io^$document
+||swissborg.com-prime.app^$document
 ||swisscorummanagement.com^$document
 ||swisse-pro.fr^$document
 ||swissedgponbipyt.gq^$document
@@ -321981,6 +321919,7 @@
 ||tatzeeforroimo.tk^$document
 ||tau5gfl.tokyo^$document
 ||tau9gdz.cyou^$document
+||taubenfutterde.com^$document
 ||tauberringcongsgiver.ml^$document
 ||taubicomprol.gq^$document
 ||tauboccontterpte.tk^$document
@@ -325099,7 +325038,6 @@
 ||terredibeds.cf^$document
 ||terreferme.eu^$document
 ||terreisupaden.tk^$document
-||terremassif.com^$document
 ||terrentliglistteve.gq^$document
 ||terreodirabpe.tk^$document
 ||terreosioreombar.tk^$document
@@ -332317,6 +332255,7 @@
 ||tksval.bar^$document
 ||tkt5f5.tokyo^$document
 ||tktecy.tokyo^$document
+||tktxkaufen.de^$document
 ||tktxofficiel.fr^$document
 ||tktxofficielstore.fr^$document
 ||tku3r1p.cyou^$document
@@ -342091,7 +342030,6 @@
 ||udbaicesduba.ml^$document
 ||udblq.bar^$document
 ||udboorouhyjua.gq^$document
-||udbroker.com^$document
 ||udbuftuporfound.gq^$document
 ||udbugkingche.ml^$document
 ||udbwja.bar^$document
@@ -346855,7 +346793,6 @@
 ||usachinatech.buzz^$document
 ||usacja.tokyo^$document
 ||usacnogaconf.tk^$document
-||usacyclestorepro.com^$document
 ||usadatinglobate.cf^$document
 ||usado.tokyo^$document
 ||usads.xyz^$document
@@ -369166,6 +369103,7 @@
 ||wohlwaren.de^$document
 ||wohlzarentersgasu.tk^$document
 ||wohnchantzuwel.web.app^$document
+||wohndekode.com^$document
 ||wohnelektro.com^$document
 ||wohngartenshop.de^$document
 ||wohnish.de^$document
@@ -378644,6 +378582,7 @@
 ||xxxhotblog.buzz^$document
 ||xxxlibz.com^$document
 ||xxxlogo.dk^$document
+||xxxlutz-eu.shop^$document
 ||xxxmeri.com^$document
 ||xxxmom.webcam^$document
 ||xxxporn.win^$document
@@ -390368,6 +390307,7 @@
 ||zmp7r8.cyou^$document
 ||zmpat.com^$document
 ||zmphtfc.bar^$document
+||zmppt.com^$document
 ||zmpsii.tokyo^$document
 ||zmpvkhl.tokyo^$document
 ||zmpvqt.rest^$document
