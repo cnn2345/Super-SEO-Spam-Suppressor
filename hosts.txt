@@ -124708,6 +124708,8 @@
 0.0.0.0 www.bpb.jp
 0.0.0.0 bpb0yge.tokyo
 0.0.0.0 www.bpb0yge.tokyo
+0.0.0.0 bpbanquepopulaires.fr
+0.0.0.0 www.bpbanquepopulaires.fr
 0.0.0.0 bpbfc-banque-centrale.fr
 0.0.0.0 www.bpbfc-banque-centrale.fr
 0.0.0.0 bpbhqsb.rest
@@ -142304,6 +142306,8 @@
 0.0.0.0 www.casino-pampago.fr
 0.0.0.0 casino-park.fr
 0.0.0.0 www.casino-park.fr
+0.0.0.0 casino-paysafecard-fr.fr
+0.0.0.0 www.casino-paysafecard-fr.fr
 0.0.0.0 casino-peaches-fr.fr
 0.0.0.0 www.casino-peaches-fr.fr
 0.0.0.0 casino-peaches-france.fr
@@ -142586,6 +142590,8 @@
 0.0.0.0 www.casinoaphrodite.fr
 0.0.0.0 casinoas.fr
 0.0.0.0 www.casinoas.fr
+0.0.0.0 casinoavecpaysafecard.fr
+0.0.0.0 www.casinoavecpaysafecard.fr
 0.0.0.0 casinoazurfr.fr
 0.0.0.0 www.casinoazurfr.fr
 0.0.0.0 casinobanque.fr
@@ -168616,6 +168622,8 @@
 0.0.0.0 www.colombiaservers.info
 0.0.0.0 colombiawebs.club
 0.0.0.0 www.colombiawebs.club
+0.0.0.0 colombooutlet.fr
+0.0.0.0 www.colombooutlet.fr
 0.0.0.0 color-anything.com
 0.0.0.0 www.color-anything.com
 0.0.0.0 color-anything.com
@@ -249664,6 +249672,8 @@
 0.0.0.0 www.facturation-doc-wetransfer.fr
 0.0.0.0 facturation-impayer.fr
 0.0.0.0 www.facturation-impayer.fr
+0.0.0.0 facturation-leclerc.fr
+0.0.0.0 www.facturation-leclerc.fr
 0.0.0.0 facturation-leroymerlin.fr
 0.0.0.0 www.facturation-leroymerlin.fr
 0.0.0.0 facturation-litige.fr
@@ -266598,6 +266608,8 @@
 0.0.0.0 www.fr-berger-levrault.fr
 0.0.0.0 fr-bergeratmonnoyeur.fr
 0.0.0.0 www.fr-bergeratmonnoyeur.fr
+0.0.0.0 fr-betify.fr
+0.0.0.0 www.fr-betify.fr
 0.0.0.0 fr-betonred.fr
 0.0.0.0 www.fr-betonred.fr
 0.0.0.0 fr-betzino.fr
@@ -268458,6 +268470,8 @@
 0.0.0.0 www.frbeja.bar
 0.0.0.0 frbetclicenligne.fr
 0.0.0.0 www.frbetclicenligne.fr
+0.0.0.0 frbetify.fr
+0.0.0.0 www.frbetify.fr
 0.0.0.0 frbetzino.fr
 0.0.0.0 www.frbetzino.fr
 0.0.0.0 frbg5j.tokyo
@@ -270092,6 +270106,8 @@
 0.0.0.0 www.frlxbh.tokyo
 0.0.0.0 frmafia.fr
 0.0.0.0 www.frmafia.fr
+0.0.0.0 frmagicalspin.fr
+0.0.0.0 www.frmagicalspin.fr
 0.0.0.0 frmaillotfoot.fr
 0.0.0.0 www.frmaillotfoot.fr
 0.0.0.0 frmalina.fr
@@ -418498,6 +418514,8 @@
 0.0.0.0 www.magicalspin-app.fr
 0.0.0.0 magicalspin-bonus.fr
 0.0.0.0 www.magicalspin-bonus.fr
+0.0.0.0 magicalspin-casino-france.fr
+0.0.0.0 www.magicalspin-casino-france.fr
 0.0.0.0 magicalspin-com.fr
 0.0.0.0 www.magicalspin-com.fr
 0.0.0.0 magicalspin-en-ligne.fr
@@ -418516,8 +418534,12 @@
 0.0.0.0 www.magicalspin-online.fr
 0.0.0.0 magicalspin24.fr
 0.0.0.0 www.magicalspin24.fr
+0.0.0.0 magicalspincasino.fr
+0.0.0.0 www.magicalspincasino.fr
 0.0.0.0 magicalspincasino1.fr
 0.0.0.0 www.magicalspincasino1.fr
+0.0.0.0 magicalspincasinofrance.fr
+0.0.0.0 www.magicalspincasinofrance.fr
 0.0.0.0 magicalspincasinos.fr
 0.0.0.0 www.magicalspincasinos.fr
 0.0.0.0 magicalspinfr.fr
@@ -504328,6 +504350,8 @@
 0.0.0.0 www.paxqde.tokyo
 0.0.0.0 paxridusthatco.ga
 0.0.0.0 www.paxridusthatco.ga
+0.0.0.0 pay-annulation.fr
+0.0.0.0 www.pay-annulation.fr
 0.0.0.0 pay-blablacar.fr
 0.0.0.0 www.pay-blablacar.fr
 0.0.0.0 pay-cybertek.fr
@@ -505286,6 +505310,8 @@
 0.0.0.0 www.pbafhx.shop
 0.0.0.0 pbalhgr.bar
 0.0.0.0 www.pbalhgr.bar
+0.0.0.0 pbanquepopulaires.fr
+0.0.0.0 www.pbanquepopulaires.fr
 0.0.0.0 pbasar.rest
 0.0.0.0 www.pbasar.rest
 0.0.0.0 pbasiu.bar
@@ -517004,10 +517030,16 @@
 0.0.0.0 www.playfaircode.at
 0.0.0.0 playfast-online.de
 0.0.0.0 www.playfast-online.de
+0.0.0.0 playffina.fr
+0.0.0.0 www.playffina.fr
 0.0.0.0 playfina-casino.fr
 0.0.0.0 www.playfina-casino.fr
+0.0.0.0 playfina-france.fr
+0.0.0.0 www.playfina-france.fr
 0.0.0.0 playfinacasino.fr
 0.0.0.0 www.playfinacasino.fr
+0.0.0.0 playfinafr.fr
+0.0.0.0 www.playfinafr.fr
 0.0.0.0 playform.ai
 0.0.0.0 www.playform.ai
 0.0.0.0 playform.ai
@@ -632832,6 +632864,8 @@
 0.0.0.0 www.support-validation-securisation.fr
 0.0.0.0 support-verify.fr
 0.0.0.0 www.support-verify.fr
+0.0.0.0 support-virement-france.fr
+0.0.0.0 www.support-virement-france.fr
 0.0.0.0 support-vital.fr
 0.0.0.0 www.support-vital.fr
 0.0.0.0 support-vitale.fr
@@ -705282,6 +705316,8 @@
 0.0.0.0 www.verticale-blog.it
 0.0.0.0 vertice-store.fr
 0.0.0.0 www.vertice-store.fr
+0.0.0.0 vertigo-outlet.fr
+0.0.0.0 www.vertigo-outlet.fr
 0.0.0.0 vertiopersepar.tk
 0.0.0.0 www.vertiopersepar.tk
 0.0.0.0 vertisectoge.tk

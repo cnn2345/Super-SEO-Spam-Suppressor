@@ -62356,6 +62356,7 @@
 ||bpauwhw.tokyo^$document
 ||bpb.jp^$document
 ||bpb0yge.tokyo^$document
+||bpbanquepopulaires.fr^$document
 ||bpbfc-banque-centrale.fr^$document
 ||bpbhqsb.rest^$document
 ||bpbjfa.rest^$document
@@ -71154,6 +71155,7 @@
 ||casino-olympe.fr^$document
 ||casino-pampago.fr^$document
 ||casino-park.fr^$document
+||casino-paysafecard-fr.fr^$document
 ||casino-peaches-fr.fr^$document
 ||casino-peaches-france.fr^$document
 ||casino-peaches.fr^$document
@@ -71295,6 +71297,7 @@
 ||casinoantibes.fr^$document
 ||casinoaphrodite.fr^$document
 ||casinoas.fr^$document
+||casinoavecpaysafecard.fr^$document
 ||casinoazurfr.fr^$document
 ||casinobanque.fr^$document
 ||casinobanzai.fr^$document
@@ -84310,6 +84313,7 @@
 ||colokpools.com^$document
 ||colombiaservers.info^$document
 ||colombiawebs.club^$document
+||colombooutlet.fr^$document
 ||color-anything.com^$document
 ||color-anything.com^$document
 ||coloradosolarpv.com^$document
@@ -124834,6 +124838,7 @@
 ||facturation-client.fr^$document
 ||facturation-doc-wetransfer.fr^$document
 ||facturation-impayer.fr^$document
+||facturation-leclerc.fr^$document
 ||facturation-leroymerlin.fr^$document
 ||facturation-litige.fr^$document
 ||facturation-mensuelle.fr^$document
@@ -133301,6 +133306,7 @@
 ||fr-bdm.fr^$document
 ||fr-berger-levrault.fr^$document
 ||fr-bergeratmonnoyeur.fr^$document
+||fr-betify.fr^$document
 ||fr-betonred.fr^$document
 ||fr-betzino.fr^$document
 ||fr-bigclash.fr^$document
@@ -134231,6 +134237,7 @@
 ||frazpolrunona.ml^$document
 ||frbeja.bar^$document
 ||frbetclicenligne.fr^$document
+||frbetify.fr^$document
 ||frbetzino.fr^$document
 ||frbg5j.tokyo^$document
 ||frbkarate.dk^$document
@@ -135048,6 +135055,7 @@
 ||frlshax.xyz^$document
 ||frlxbh.tokyo^$document
 ||frmafia.fr^$document
+||frmagicalspin.fr^$document
 ||frmaillotfoot.fr^$document
 ||frmalina.fr^$document
 ||frmedialive.fr^$document
@@ -209251,6 +209259,7 @@
 ||magicaldefinition.xyz^$document
 ||magicalspin-app.fr^$document
 ||magicalspin-bonus.fr^$document
+||magicalspin-casino-france.fr^$document
 ||magicalspin-com.fr^$document
 ||magicalspin-en-ligne.fr^$document
 ||magicalspin-enligne.fr^$document
@@ -209260,7 +209269,9 @@
 ||magicalspin-mobile.fr^$document
 ||magicalspin-online.fr^$document
 ||magicalspin24.fr^$document
+||magicalspincasino.fr^$document
 ||magicalspincasino1.fr^$document
+||magicalspincasinofrance.fr^$document
 ||magicalspincasinos.fr^$document
 ||magicalspinfr.fr^$document
 ||magicalspinfrance.fr^$document
@@ -252166,6 +252177,7 @@
 ||paxitabjires.tk^$document
 ||paxqde.tokyo^$document
 ||paxridusthatco.ga^$document
+||pay-annulation.fr^$document
 ||pay-blablacar.fr^$document
 ||pay-cybertek.fr^$document
 ||pay-dsp2.fr^$document
@@ -252645,6 +252657,7 @@
 ||pb9q7p.cyou^$document
 ||pbafhx.shop^$document
 ||pbalhgr.bar^$document
+||pbanquepopulaires.fr^$document
 ||pbasar.rest^$document
 ||pbasiu.bar^$document
 ||pbayao.rest^$document
@@ -258504,8 +258517,11 @@
 ||playeryearshighs.biz^$document
 ||playfaircode.at^$document
 ||playfast-online.de^$document
+||playffina.fr^$document
 ||playfina-casino.fr^$document
+||playfina-france.fr^$document
 ||playfinacasino.fr^$document
+||playfinafr.fr^$document
 ||playform.ai^$document
 ||playform.ai^$document
 ||playform.io^$document
@@ -316418,6 +316434,7 @@
 ||support-ups.fr^$document
 ||support-validation-securisation.fr^$document
 ||support-verify.fr^$document
+||support-virement-france.fr^$document
 ||support-vital.fr^$document
 ||support-vitale.fr^$document
 ||support-vitaleameli.fr^$document
@@ -352643,6 +352660,7 @@
 ||verticalcity.it^$document
 ||verticale-blog.it^$document
 ||vertice-store.fr^$document
+||vertigo-outlet.fr^$document
 ||vertiopersepar.tk^$document
 ||vertisectoge.tk^$document
 ||vertisobovatact.tk^$document

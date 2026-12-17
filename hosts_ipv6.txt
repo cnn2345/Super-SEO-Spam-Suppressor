@@ -124708,6 +124708,8 @@
 ::1 www.bpb.jp
 ::1 bpb0yge.tokyo
 ::1 www.bpb0yge.tokyo
+::1 bpbanquepopulaires.fr
+::1 www.bpbanquepopulaires.fr
 ::1 bpbfc-banque-centrale.fr
 ::1 www.bpbfc-banque-centrale.fr
 ::1 bpbhqsb.rest
@@ -142304,6 +142306,8 @@
 ::1 www.casino-pampago.fr
 ::1 casino-park.fr
 ::1 www.casino-park.fr
+::1 casino-paysafecard-fr.fr
+::1 www.casino-paysafecard-fr.fr
 ::1 casino-peaches-fr.fr
 ::1 www.casino-peaches-fr.fr
 ::1 casino-peaches-france.fr
@@ -142586,6 +142590,8 @@
 ::1 www.casinoaphrodite.fr
 ::1 casinoas.fr
 ::1 www.casinoas.fr
+::1 casinoavecpaysafecard.fr
+::1 www.casinoavecpaysafecard.fr
 ::1 casinoazurfr.fr
 ::1 www.casinoazurfr.fr
 ::1 casinobanque.fr
@@ -168616,6 +168622,8 @@
 ::1 www.colombiaservers.info
 ::1 colombiawebs.club
 ::1 www.colombiawebs.club
+::1 colombooutlet.fr
+::1 www.colombooutlet.fr
 ::1 color-anything.com
 ::1 www.color-anything.com
 ::1 color-anything.com
@@ -249664,6 +249672,8 @@
 ::1 www.facturation-doc-wetransfer.fr
 ::1 facturation-impayer.fr
 ::1 www.facturation-impayer.fr
+::1 facturation-leclerc.fr
+::1 www.facturation-leclerc.fr
 ::1 facturation-leroymerlin.fr
 ::1 www.facturation-leroymerlin.fr
 ::1 facturation-litige.fr
@@ -266598,6 +266608,8 @@
 ::1 www.fr-berger-levrault.fr
 ::1 fr-bergeratmonnoyeur.fr
 ::1 www.fr-bergeratmonnoyeur.fr
+::1 fr-betify.fr
+::1 www.fr-betify.fr
 ::1 fr-betonred.fr
 ::1 www.fr-betonred.fr
 ::1 fr-betzino.fr
@@ -268458,6 +268470,8 @@
 ::1 www.frbeja.bar
 ::1 frbetclicenligne.fr
 ::1 www.frbetclicenligne.fr
+::1 frbetify.fr
+::1 www.frbetify.fr
 ::1 frbetzino.fr
 ::1 www.frbetzino.fr
 ::1 frbg5j.tokyo
@@ -270092,6 +270106,8 @@
 ::1 www.frlxbh.tokyo
 ::1 frmafia.fr
 ::1 www.frmafia.fr
+::1 frmagicalspin.fr
+::1 www.frmagicalspin.fr
 ::1 frmaillotfoot.fr
 ::1 www.frmaillotfoot.fr
 ::1 frmalina.fr
@@ -418498,6 +418514,8 @@
 ::1 www.magicalspin-app.fr
 ::1 magicalspin-bonus.fr
 ::1 www.magicalspin-bonus.fr
+::1 magicalspin-casino-france.fr
+::1 www.magicalspin-casino-france.fr
 ::1 magicalspin-com.fr
 ::1 www.magicalspin-com.fr
 ::1 magicalspin-en-ligne.fr
@@ -418516,8 +418534,12 @@
 ::1 www.magicalspin-online.fr
 ::1 magicalspin24.fr
 ::1 www.magicalspin24.fr
+::1 magicalspincasino.fr
+::1 www.magicalspincasino.fr
 ::1 magicalspincasino1.fr
 ::1 www.magicalspincasino1.fr
+::1 magicalspincasinofrance.fr
+::1 www.magicalspincasinofrance.fr
 ::1 magicalspincasinos.fr
 ::1 www.magicalspincasinos.fr
 ::1 magicalspinfr.fr
@@ -504328,6 +504350,8 @@
 ::1 www.paxqde.tokyo
 ::1 paxridusthatco.ga
 ::1 www.paxridusthatco.ga
+::1 pay-annulation.fr
+::1 www.pay-annulation.fr
 ::1 pay-blablacar.fr
 ::1 www.pay-blablacar.fr
 ::1 pay-cybertek.fr
@@ -505286,6 +505310,8 @@
 ::1 www.pbafhx.shop
 ::1 pbalhgr.bar
 ::1 www.pbalhgr.bar
+::1 pbanquepopulaires.fr
+::1 www.pbanquepopulaires.fr
 ::1 pbasar.rest
 ::1 www.pbasar.rest
 ::1 pbasiu.bar
@@ -517004,10 +517030,16 @@
 ::1 www.playfaircode.at
 ::1 playfast-online.de
 ::1 www.playfast-online.de
+::1 playffina.fr
+::1 www.playffina.fr
 ::1 playfina-casino.fr
 ::1 www.playfina-casino.fr
+::1 playfina-france.fr
+::1 www.playfina-france.fr
 ::1 playfinacasino.fr
 ::1 www.playfinacasino.fr
+::1 playfinafr.fr
+::1 www.playfinafr.fr
 ::1 playform.ai
 ::1 www.playform.ai
 ::1 playform.ai
@@ -632832,6 +632864,8 @@
 ::1 www.support-validation-securisation.fr
 ::1 support-verify.fr
 ::1 www.support-verify.fr
+::1 support-virement-france.fr
+::1 www.support-virement-france.fr
 ::1 support-vital.fr
 ::1 www.support-vital.fr
 ::1 support-vitale.fr
@@ -705282,6 +705316,8 @@
 ::1 www.verticale-blog.it
 ::1 vertice-store.fr
 ::1 www.vertice-store.fr
+::1 vertigo-outlet.fr
+::1 www.vertigo-outlet.fr
 ::1 vertiopersepar.tk
 ::1 www.vertiopersepar.tk
 ::1 vertisectoge.tk

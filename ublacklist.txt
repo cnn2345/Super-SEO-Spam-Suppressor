@@ -62357,6 +62357,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.bpauwhw.tokyo/*
 *://*.bpb.jp/*
 *://*.bpb0yge.tokyo/*
+*://*.bpbanquepopulaires.fr/*
 *://*.bpbfc-banque-centrale.fr/*
 *://*.bpbhqsb.rest/*
 *://*.bpbjfa.rest/*
@@ -71155,6 +71156,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.casino-olympe.fr/*
 *://*.casino-pampago.fr/*
 *://*.casino-park.fr/*
+*://*.casino-paysafecard-fr.fr/*
 *://*.casino-peaches-fr.fr/*
 *://*.casino-peaches-france.fr/*
 *://*.casino-peaches.fr/*
@@ -71296,6 +71298,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.casinoantibes.fr/*
 *://*.casinoaphrodite.fr/*
 *://*.casinoas.fr/*
+*://*.casinoavecpaysafecard.fr/*
 *://*.casinoazurfr.fr/*
 *://*.casinobanque.fr/*
 *://*.casinobanzai.fr/*
@@ -84311,6 +84314,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.colokpools.com/*
 *://*.colombiaservers.info/*
 *://*.colombiawebs.club/*
+*://*.colombooutlet.fr/*
 *://*.color-anything.com/*
 *://*.color-anything.com/*
 *://*.coloradosolarpv.com/*
@@ -124835,6 +124839,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.facturation-client.fr/*
 *://*.facturation-doc-wetransfer.fr/*
 *://*.facturation-impayer.fr/*
+*://*.facturation-leclerc.fr/*
 *://*.facturation-leroymerlin.fr/*
 *://*.facturation-litige.fr/*
 *://*.facturation-mensuelle.fr/*
@@ -133302,6 +133307,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.fr-bdm.fr/*
 *://*.fr-berger-levrault.fr/*
 *://*.fr-bergeratmonnoyeur.fr/*
+*://*.fr-betify.fr/*
 *://*.fr-betonred.fr/*
 *://*.fr-betzino.fr/*
 *://*.fr-bigclash.fr/*
@@ -134232,6 +134238,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.frazpolrunona.ml/*
 *://*.frbeja.bar/*
 *://*.frbetclicenligne.fr/*
+*://*.frbetify.fr/*
 *://*.frbetzino.fr/*
 *://*.frbg5j.tokyo/*
 *://*.frbkarate.dk/*
@@ -135049,6 +135056,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.frlshax.xyz/*
 *://*.frlxbh.tokyo/*
 *://*.frmafia.fr/*
+*://*.frmagicalspin.fr/*
 *://*.frmaillotfoot.fr/*
 *://*.frmalina.fr/*
 *://*.frmedialive.fr/*
@@ -209252,6 +209260,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.magicaldefinition.xyz/*
 *://*.magicalspin-app.fr/*
 *://*.magicalspin-bonus.fr/*
+*://*.magicalspin-casino-france.fr/*
 *://*.magicalspin-com.fr/*
 *://*.magicalspin-en-ligne.fr/*
 *://*.magicalspin-enligne.fr/*
@@ -209261,7 +209270,9 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.magicalspin-mobile.fr/*
 *://*.magicalspin-online.fr/*
 *://*.magicalspin24.fr/*
+*://*.magicalspincasino.fr/*
 *://*.magicalspincasino1.fr/*
+*://*.magicalspincasinofrance.fr/*
 *://*.magicalspincasinos.fr/*
 *://*.magicalspinfr.fr/*
 *://*.magicalspinfrance.fr/*
@@ -252167,6 +252178,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.paxitabjires.tk/*
 *://*.paxqde.tokyo/*
 *://*.paxridusthatco.ga/*
+*://*.pay-annulation.fr/*
 *://*.pay-blablacar.fr/*
 *://*.pay-cybertek.fr/*
 *://*.pay-dsp2.fr/*
@@ -252646,6 +252658,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.pb9q7p.cyou/*
 *://*.pbafhx.shop/*
 *://*.pbalhgr.bar/*
+*://*.pbanquepopulaires.fr/*
 *://*.pbasar.rest/*
 *://*.pbasiu.bar/*
 *://*.pbayao.rest/*
@@ -258505,8 +258518,11 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.playeryearshighs.biz/*
 *://*.playfaircode.at/*
 *://*.playfast-online.de/*
+*://*.playffina.fr/*
 *://*.playfina-casino.fr/*
+*://*.playfina-france.fr/*
 *://*.playfinacasino.fr/*
+*://*.playfinafr.fr/*
 *://*.playform.ai/*
 *://*.playform.ai/*
 *://*.playform.io/*
@@ -316419,6 +316435,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.support-ups.fr/*
 *://*.support-validation-securisation.fr/*
 *://*.support-verify.fr/*
+*://*.support-virement-france.fr/*
 *://*.support-vital.fr/*
 *://*.support-vitale.fr/*
 *://*.support-vitaleameli.fr/*
@@ -352644,6 +352661,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.verticalcity.it/*
 *://*.verticale-blog.it/*
 *://*.vertice-store.fr/*
+*://*.vertigo-outlet.fr/*
 *://*.vertiopersepar.tk/*
 *://*.vertisectoge.tk/*
 *://*.vertisobovatact.tk/*
