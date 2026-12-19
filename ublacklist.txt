@@ -43029,7 +43029,6 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.arbehazapor.ga/*
 *://*.arbeit-zuhause.com/*
 *://*.arbeitjetzt.com/*
-*://*.arbeitsanzuge24.com/*
 *://*.arbeitskleidung-shop.net/*
 *://*.arbeitsschutz-infos.de/*
 *://*.arbertercfanan.tk/*
@@ -49584,6 +49583,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.backdocofpalig.ml/*
 *://*.backdoorpeopleparticularlys.bar/*
 *://*.backduclandlosccomp.gq/*
+*://*.backen-shop.com/*
 *://*.backenundsuben.com/*
 *://*.backfangandsana.gq/*
 *://*.backfartwobirdfull.tk/*
@@ -50194,6 +50194,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.bakasekelcart.cf/*
 *://*.bakcmarket.fr/*
 *://*.bakdcrp.work/*
+*://*.bake-store.com/*
 *://*.bakecaincontricaserta.online/*
 *://*.bakecaincontrii.com/*
 *://*.baked-ai.com/*
@@ -50806,6 +50807,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.banpipetrinase.cf/*
 *://*.banpleculop.cf/*
 *://*.banpodan.ml/*
+*://*.banprestofr.fr/*
 *://*.banptihiribrusp.cf/*
 *://*.banq2france.fr/*
 *://*.banqepopulaire.fr/*
@@ -54990,6 +54992,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.betbrightcasino.fr/*
 *://*.betbuchanighrangai.cf/*
 *://*.betbuffoon-cas1no.fr/*
+*://*.betbuffoon.fr/*
 *://*.betbuyturliolisu.tk/*
 *://*.betcabaret.fr/*
 *://*.betcalawture.gq/*
@@ -57603,6 +57606,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.biohaterhouatie.tk/*
 *://*.biohealthridanice.gq/*
 *://*.biohedkorettuall.tk/*
+*://*.bioherby.de/*
 *://*.bioholzpellets.de/*
 *://*.biohoode.ml/*
 *://*.biohuuhosco.cf/*
@@ -61790,6 +61794,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.bothuveabcho.tk/*
 *://*.botibacneterc.tk/*
 *://*.botictaskmulato.tk/*
+*://*.botigachaussures.fr/*
 *://*.botilbudet-norden.dk/*
 *://*.botim.xyz/*
 *://*.botiv.xyz/*
@@ -70238,6 +70243,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.carrefour-banque-service.fr/*
 *://*.carrefour-club.fr/*
 *://*.carrefour-conexion.fr/*
+*://*.carrefour-conformite.fr/*
 *://*.carrefour-connexion-clients.fr/*
 *://*.carrefour-distribution.fr/*
 *://*.carrefour-finance.fr/*
@@ -72012,8 +72018,15 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.cassert-financement.fr/*
 *://*.cassileachtipiving.ml/*
 *://*.cassimpforwiver.ga/*
+*://*.cassino-en-ligne-fr.fr/*
+*://*.cassino-en-ligne-france.fr/*
+*://*.cassino-en-ligne.fr/*
+*://*.cassino-en-lignefr.fr/*
 *://*.cassino-en-lignes-fr.fr/*
+*://*.cassino-en-lignes-france.fr/*
 *://*.cassino-en-lignes.fr/*
+*://*.cassino-en-lignesfr.fr/*
+*://*.cassino-enlignes-fr.fr/*
 *://*.cassino-extra-fr.fr/*
 *://*.cassino-extra-france.fr/*
 *://*.cassino-extrafr.fr/*
@@ -72021,12 +72034,28 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.cassino-extras-france.fr/*
 *://*.cassino-extrasfr.fr/*
 *://*.cassino770.fr/*
+*://*.cassinoen-ligne-fr.fr/*
+*://*.cassinoen-ligne-france.fr/*
+*://*.cassinoen-ligne.fr/*
+*://*.cassinoen-lignefr.fr/*
+*://*.cassinoen-lignes-fr.fr/*
+*://*.cassinoen-lignes-france.fr/*
 *://*.cassinoen-lignes.fr/*
+*://*.cassinoen-lignesfr.fr/*
+*://*.cassinoenligne-fr.fr/*
+*://*.cassinoenligne-france.fr/*
+*://*.cassinoenligne.fr/*
+*://*.cassinoenlignefr.fr/*
 *://*.cassinoenlignes-fr.fr/*
 *://*.cassinoenlignes-france.fr/*
+*://*.cassinoenlignes.fr/*
+*://*.cassinoenlignesfr.fr/*
 *://*.cassinoextras-fr.fr/*
 *://*.cassinoextras-france.fr/*
 *://*.cassinoextrasfr.fr/*
+*://*.cassinos-en-ligne.fr/*
+*://*.cassinos-en-lignes.fr/*
+*://*.cassinos-enligne.fr/*
 *://*.cassiopiashain.xyz/*
 *://*.cassiostimlearnli.gq/*
 *://*.cassock45infamou.red/*
@@ -103937,6 +103966,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.disttrophicperde.ga/*
 *://*.disttrousbackvala.tk/*
 *://*.disttursympcidi.tk/*
+*://*.disturbia-fr.fr/*
 *://*.disturbiafrance.fr/*
 *://*.disturbialimentariviterbo.it/*
 *://*.distutakootu.ml/*
@@ -134936,6 +134966,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.friluftsbillig.com/*
 *://*.friluftsloppen.dk/*
 *://*.friluftsshopde.com/*
+*://*.friluftsverkauf.com/*
 *://*.friluftswear.com/*
 *://*.frimertrio.dk/*
 *://*.frinapopacim.tk/*
@@ -138332,7 +138363,6 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.gaincharts.net/*
 *://*.gaindolafophun.gq/*
 *://*.gainexo.com/*
-*://*.gainful-markets.com/*
 *://*.gaingeneratorpro.de/*
 *://*.gainingconreau.tk/*
 *://*.gainiracelnews.tk/*
@@ -139122,6 +139152,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.garten-unser.de/*
 *://*.garten-werkzeugshop.com/*
 *://*.garten66.ch/*
+*://*.gartenaccessoiresshop.com/*
 *://*.gartenbarriere.com/*
 *://*.gartenbau-blomberg.de/*
 *://*.gartenbau-service.de/*
@@ -145455,6 +145486,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.golden-pandar.fr/*
 *://*.golden-pandas.fr/*
 *://*.golden-pass.fr/*
+*://*.golden-paw-hold-win.fr/*
 *://*.golden-penny-x1000-super-wheel.fr/*
 *://*.golden-play.fr/*
 *://*.golden-star-casino.fr/*
@@ -168709,7 +168741,6 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.immobilbox.it/*
 *://*.immobiliaredueesse.it/*
 *://*.immobilien-gutachter-online.de/*
-*://*.immobilien-verwaltung-walter.de/*
 *://*.immobilienprofi-leipzig.de/*
 *://*.immobiliensky24.de/*
 *://*.immobilier-fortuneo.fr/*
@@ -173460,6 +173491,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.ipunmafarbter.ml/*
 *://*.ipunthenewhung.ml/*
 *://*.ipunucaresut.ga/*
+*://*.ipuroangebote.com/*
 *://*.ipusqu.rest/*
 *://*.ipuwci.tokyo/*
 *://*.ipv4-addr.pro/*
@@ -178471,6 +178503,8 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.jeton-rouge-france.fr/*
 *://*.jeton-rouge-online.fr/*
 *://*.jeton-rouge-play.fr/*
+*://*.jeton-rougecassino.fr/*
+*://*.jeton-rougecassinos.fr/*
 *://*.jeton-rougefr.fr/*
 *://*.jeton-rouges-fr.fr/*
 *://*.jeton-rouges-france.fr/*
@@ -178479,6 +178513,8 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.jeton-rougex.fr/*
 *://*.jetonrouge-app.fr/*
 *://*.jetonrouge-bonus.fr/*
+*://*.jetonrouge-cassino.fr/*
+*://*.jetonrouge-cassinos.fr/*
 *://*.jetonrouge-enligne.fr/*
 *://*.jetonrouge-fr.fr/*
 *://*.jetonrouge-login.fr/*
@@ -178573,6 +178609,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.jeuxvideo-live.com/*
 *://*.jeuxvideo.com/*
 *://*.jevalidemonnina.fr/*
+*://*.jevendsmesculottes.fr/*
 *://*.jevermoligntentsand.tk/*
 *://*.jeveux.bar/*
 *://*.jevgllf.tokyo/*
@@ -179020,7 +179057,6 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.jiahea.cn/*
 *://*.jiahonggas.com/*
 *://*.jiajiaxz.com/*
-*://*.jiajo.com/*
 *://*.jialesu.cn/*
 *://*.jiamimixyda.gq/*
 *://*.jiamocepbersconc.ml/*
@@ -184104,6 +184140,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.kamagrashop.online/*
 *://*.kamagrashop.sk/*
 *://*.kamagrastack.xyz/*
+*://*.kamagrastore.cz/*
 *://*.kamagratablets.com/*
 *://*.kamagratrade.cc/*
 *://*.kamagratrade.com/*
@@ -184214,6 +184251,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.kangmile.cn/*
 *://*.kangmomonilivo.ml/*
 *://*.kangnorthwinfmolan.tk/*
+*://*.kangol-france.fr/*
 *://*.kangolfrance.fr/*
 *://*.kangpenncrocdergprof.cf/*
 *://*.kangping.xyz/*
@@ -185301,6 +185339,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.keepass.it/*
 *://*.keepassdb.com/*
 *://*.keepasssync.com/*
+*://*.keepassxc.cn/*
 *://*.keepassxc.com/*
 *://*.keepassxc.fr/*
 *://*.keepcalmandbebeautiful.pl/*
@@ -186270,6 +186309,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.kfzonlineabmelden.de/*
 *://*.kfzteileverkaufen.com/*
 *://*.kfzxly.cyou/*
+*://*.kg-finances.com/*
 *://*.kg-see.de/*
 *://*.kg02tt.cyou/*
 *://*.kg09c.bar/*
@@ -204563,6 +204603,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.louvelec-electricite.fr/*
 *://*.louvignies-quesnoy.fr/*
 *://*.louvre-espaces-client.fr/*
+*://*.louvre-titkets.fr/*
 *://*.louvrebook.web.app/*
 *://*.louvremuseum.paris/*
 *://*.louvretickets.fr/*
@@ -243454,6 +243495,9 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.onlinecasinositeindia.com/*
 *://*.onlinecasinoslasvegas.com/*
 *://*.onlinecasinosohneverifizierung.de/*
+*://*.onlinecassino-fr.fr/*
+*://*.onlinecassino-france.fr/*
+*://*.onlinecassinos-fr.fr/*
 *://*.onlineciti.com/*
 *://*.onlineclassesfortrading.buzz/*
 *://*.onlinecollegesforaccounting.buzz/*
@@ -245061,7 +245105,9 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.orcammetocourt.ml/*
 *://*.orcartifibde.tk/*
 *://*.orcasisland.xyz/*
+*://*.orcaslicer.ai/*
 *://*.orcaslicer.in.net/*
+*://*.orcaslicers.co/*
 *://*.orcastaxbrical.gq/*
 *://*.orceanacalcio.it/*
 *://*.orcencemasfast.cf/*
@@ -246875,6 +246921,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.outletlab.fr/*
 *://*.outletlux.fr/*
 *://*.outletmaglieshop.fr/*
+*://*.outletmakeup.fr/*
 *://*.outletmiumiu.fr/*
 *://*.outletnike.fr/*
 *://*.outletpace.fr/*
@@ -260157,6 +260204,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.polemeploi.fr/*
 *://*.polemplois.fr/*
 *://*.polenboeller-deutschland.com/*
+*://*.polencapital-aml.mzgw.cc/*
 *://*.polene-bags.fr/*
 *://*.polene-france.fr/*
 *://*.polene-handbags.fr/*
@@ -260527,7 +260575,6 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.pooldayshop.shop/*
 *://*.pooldealsus.com/*
 *://*.poole-emploi.fr/*
-*://*.poolgearclearance.com/*
 *://*.poolheaterpump.com/*
 *://*.poolin.fr/*
 *://*.poollogin.com/*
@@ -268446,7 +268493,6 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.pvzdgl.cyou/*
 *://*.pvzinm.tokyo/*
 *://*.pvzxw9.tokyo/*
-*://*.pw-express.com/*
 *://*.pw-prime.fr/*
 *://*.pw0cin.cyou/*
 *://*.pw0gns.cyou/*
@@ -272527,6 +272573,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.quatclub.com/*
 *://*.quathedesawer.tk/*
 *://*.quatimibubbjares.ml/*
+*://*.quatrepellets.com/*
 *://*.quattgansilirest.ml/*
 *://*.quattkrafgardown.tk/*
 *://*.quattmasnacidegeg.tk/*
@@ -273703,6 +273750,8 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.quitrucrehaheart.ml/*
 *://*.quitruserer.tk/*
 *://*.quitus-ants.fr/*
+*://*.quitus-interieurgouv.fr/*
+*://*.quitusfiscal-ants.fr/*
 *://*.quitwicarpeiprod.tk/*
 *://*.quivapforttoti.ga/*
 *://*.quivejemoroc.tk/*
@@ -282074,6 +282123,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.reservation-vehicule-acheteurlbc.fr/*
 *://*.reservation-vehiculelbc.fr/*
 *://*.reservation-vehicules-acheteurs.fr/*
+*://*.reservationbouygues.fr/*
 *://*.reservations-oui-car.fr/*
 *://*.reservecertitude.com/*
 *://*.reservedfrance.fr/*
@@ -307157,7 +307207,6 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.soicagilan.tk/*
 *://*.soiceptitibliss.gq/*
 *://*.soidac.tokyo/*
-*://*.soideverteilung.com/*
 *://*.soidog.fr/*
 *://*.soidowncoreetari.ga/*
 *://*.soidrivacocthunthe.gq/*
@@ -338022,6 +338071,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.truecrypt.fr/*
 *://*.truecrypt.it/*
 *://*.truecrypt.pl/*
+*://*.truecrypt71a.com/*
 *://*.truehd.fr/*
 *://*.truelovefinder.club/*
 *://*.trueluck-casino-fr.fr/*
@@ -384175,6 +384225,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.youxwli.com/*
 *://*.youyaling.com/*
 *://*.youyelishi.com/*
+*://*.youyeshop.com/*
 *://*.youzuu.de/*
 *://*.yovgm.rest/*
 *://*.yovhol.tokyo/*
