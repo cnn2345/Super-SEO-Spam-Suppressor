@@ -73440,7 +73440,6 @@
 ||cefqmj.bar^$document
 ||cefqmj.rest^$document
 ||ceframe.eu^$document
-||cefybzep.shop^$document
 ||cefzgv.tokyo^$document
 ||cefzwj.shop^$document
 ||ceg32gz.cyou^$document
@@ -89913,6 +89912,7 @@
 ||crazyeights.xyz^$document
 ||crazyfortunecasino.fr^$document
 ||crazygameis.com^$document
+||crazygames.shop^$document
 ||crazyking-casino.fr^$document
 ||crazykingcasino.fr^$document
 ||crazypete.xyz^$document
@@ -134612,7 +134612,6 @@
 ||freegsibsearchnihagi.ga^$document
 ||freeguard.info^$document
 ||freeguo.com^$document
-||freegurumk.best^$document
 ||freehacovchita.cf^$document
 ||freehadtiheacisong.gq^$document
 ||freehamtecafe.tk^$document
@@ -139042,6 +139041,7 @@
 ||gardensvergen36.myshopify.com^$document
 ||gardentips.pw^$document
 ||gardentools.xyz^$document
+||gardentoolssale.com^$document
 ||gardeprowildkamera.de^$document
 ||garderepubliquefrancaise.fr^$document
 ||gardfacrali.ga^$document
@@ -143539,6 +143539,7 @@
 ||giveaway-partyband.de^$document
 ||giveduringplace.biz^$document
 ||givemesport.com^$document
+||givenchyfrance.fr^$document
 ||givenchyreplica.re^$document
 ||givenchystore.fr^$document
 ||givepapulsealin.tk^$document
@@ -200415,6 +200416,7 @@
 ||lindresfiereregot.tk^$document
 ||lindt-france.fr^$document
 ||lindteccamoletca.tk^$document
+||lindtfr.fr^$document
 ||lindtfrance.fr^$document
 ||lindtihighcomcantca.tk^$document
 ||lindtowntoolole.tk^$document
@@ -220797,6 +220799,7 @@
 ||mondtogzamendmar.cf^$document
 ||mondturthandseke.ml^$document
 ||monduna.de^$document
+||mondwal-reliye.fr^$document
 ||monecle.fr^$document
 ||monekat.ga^$document
 ||monenfnat.fr^$document
@@ -223099,6 +223102,7 @@
 ||mrelay-livraisons.fr^$document
 ||mrelay-support.fr^$document
 ||mrelay.fr^$document
+||mrelayexpress.fr^$document
 ||mretic.fr^$document
 ||mrevanishere.xyz^$document
 ||mrface.com^$document
@@ -239679,6 +239683,7 @@
 ||oakfieldy.com^$document
 ||oakhabitsy.com^$document
 ||oakley-france.fr^$document
+||oakleyfr.fr^$document
 ||oakleyfrance.fr^$document
 ||oakleygogglesuk.ru^$document
 ||oakleymarseille.fr^$document
@@ -241019,6 +241024,7 @@
 ||officialstussy.fr^$document
 ||officiel-boomerang-casino.fr^$document
 ||officiel-casinoextra-fr.fr^$document
+||officiel-gov.fr^$document
 ||officiel-irontvpro.fr^$document
 ||officiel-jott.fr^$document
 ||officiel-lancaster.fr^$document
@@ -250961,6 +250967,7 @@
 ||parfumoinscher.fr^$document
 ||parfumoutlet.fr^$document
 ||parfumpariis.fr^$document
+||parfumsdemarques.fr^$document
 ||parfumsetcosmetiques.fr^$document
 ||parfumundkosmetik.com^$document
 ||pargadarmenewit.cf^$document
@@ -298366,6 +298373,7 @@
 ||serracurjoucon.gq^$document
 ||serramentimicoli.it^$document
 ||serrandesicurezza.it^$document
+||serravalleoutlet.fr^$document
 ||serreirenrayclarcom.tk^$document
 ||serreitripiznin.tk^$document
 ||serrejenrafa.tk^$document
@@ -323729,6 +323737,7 @@
 ||tellchichapit.ml^$document
 ||telldoubtpostvestioco.ga^$document
 ||tellechea-avocats.fr^$document
+||teller-store.com^$document
 ||telletoon.fr^$document
 ||tellevenperfamily.rest^$document
 ||tellidex.io^$document
@@ -327358,6 +327367,7 @@
 ||thermomyx.fr^$document
 ||thermonix.fr^$document
 ||thermopro.ro^$document
+||thermoscup-shop.com^$document
 ||thermosfrance.fr^$document
 ||thermotrix.de^$document
 ||thermtecuk.buzz^$document
@@ -331680,6 +331690,7 @@
 ||tisbze.tokyo^$document
 ||tiscahartiologu.tk^$document
 ||tiscelabfoosuppcen.tk^$document
+||tischlampenstore.com^$document
 ||tischlerei-brouns.de^$document
 ||tischlerei-eckart.de^$document
 ||tischlereijache-shop.de^$document
@@ -333936,6 +333947,7 @@
 ||topgilosi.ml^$document
 ||topgirl.si^$document
 ||topgjq.tokyo^$document
+||topglas.shop^$document
 ||topgnessuquar.ga^$document
 ||topgolf.kr^$document
 ||topgtraphabdisplec.tk^$document
@@ -354502,6 +354514,7 @@
 ||villepinnet.fr^$document
 ||villepleneufvalandre.fr^$document
 ||villepouguesleseaux.fr^$document
+||villeroy.shop^$document
 ||villeroyat.fr^$document
 ||villesaintgalmier.fr^$document
 ||villesaintgervaislesbains.fr^$document
@@ -365097,7 +365110,6 @@
 ||wellness-angelbachtal.de^$document
 ||wellnessfrancegroupe.fr^$document
 ||wellnessmassagenhofplauen.de^$document
-||wellnessreviews.de^$document
 ||wellnesssiteshop.com^$document
 ||wellnessunlife.it^$document
 ||wellnet.fr^$document
