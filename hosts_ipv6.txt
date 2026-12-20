@@ -5486,8 +5486,6 @@
 ::1 www.1-coolzino.fr
 ::1 1-jj.xyz
 ::1 www.1-jj.xyz
-::1 1-rx-shop.com
-::1 www.1-rx-shop.com
 ::1 1-speaking.com
 ::1 www.1-speaking.com
 ::1 1-win.fr
@@ -73360,8 +73358,6 @@
 ::1 www.allstarparis.fr
 ::1 allstarslots.fr
 ::1 www.allstarslots.fr
-::1 allstickers.org
-::1 www.allstickers.org
 ::1 allstudentagencys.bar
 ::1 www.allstudentagencys.bar
 ::1 alltagsbeauty.de
@@ -104106,6 +104102,8 @@
 ::1 www.bbpx.fr
 ::1 bbpxhn.rest
 ::1 www.bbpxhn.rest
+::1 bbqaccessoriessale.com
+::1 www.bbqaccessoriessale.com
 ::1 bbqbros.com
 ::1 www.bbqbros.com
 ::1 bbqdgu.tokyo
@@ -105030,6 +105028,8 @@
 ::1 www.beamer-heimkino.buzz
 ::1 beamer74concate.network
 ::1 www.beamer74concate.network
+::1 beamg.de
+::1 www.beamg.de
 ::1 beanafelpetgger.cf
 ::1 www.beanafelpetgger.cf
 ::1 beanchefscircdab.tk
@@ -162270,6 +162270,8 @@
 ::1 www.claimcasebusinesss.biz
 ::1 claimmandayhome.biz
 ::1 www.claimmandayhome.biz
+::1 claimshub.xyz
+::1 www.claimshub.xyz
 ::1 claimyour-prizebox.life
 ::1 www.claimyour-prizebox.life
 ::1 claimyour-prizebox1.life
@@ -196056,6 +196058,8 @@
 ::1 www.dekoptheobhimeas.tk
 ::1 dekorabatt.com
 ::1 www.dekorabatt.com
+::1 dekoration-store.com
+::1 www.dekoration-store.com
 ::1 dekorations-o-grod.de
 ::1 www.dekorations-o-grod.de
 ::1 dekorationsmeister.com
@@ -218872,6 +218876,8 @@
 ::1 www.dwrjrm.tokyo
 ::1 dwroay.tokyo
 ::1 www.dwroay.tokyo
+::1 dws-international.com
+::1 www.dws-international.com
 ::1 dws4hu.cyou
 ::1 www.dws4hu.cyou
 ::1 dwsbpt.cyou
@@ -255526,6 +255532,8 @@
 ::1 www.fewo-fiedler.de
 ::1 fewo-kuss.de
 ::1 www.fewo-kuss.de
+::1 fewolio.de
+::1 www.fewolio.de
 ::1 fewpartsseemsscientist.biz
 ::1 www.fewpartsseemsscientist.biz
 ::1 fewpefectlanlo.ml
@@ -260898,6 +260906,8 @@
 ::1 www.fletomexddoubif.ga
 ::1 fleurdeselgourmet.com
 ::1 www.fleurdeselgourmet.com
+::1 fleurops.com
+::1 www.fleurops.com
 ::1 flevide.xyz
 ::1 www.flevide.xyz
 ::1 flex-sprog.dk
@@ -263268,6 +263278,8 @@
 ::1 www.foldhoodbedepdi.tk
 ::1 foldilithatly.ml
 ::1 www.foldilithatly.ml
+::1 foldingboxesstore.com
+::1 www.foldingboxesstore.com
 ::1 foldmearateko.gq
 ::1 www.foldmearateko.gq
 ::1 foldnitsarsval.tk
@@ -282420,6 +282432,8 @@
 ::1 www.germanedomain.xyz
 ::1 germania-schlutup.de
 ::1 www.germania-schlutup.de
+::1 germaniatool.com
+::1 www.germaniatool.com
 ::1 germanlightartistry.com
 ::1 www.germanlightartistry.com
 ::1 germanmanufaktur.de
@@ -296066,8 +296080,6 @@
 ::1 www.greendata-dns2cepqbar.biz
 ::1 greendata-dns4wb5p2f2.biz
 ::1 www.greendata-dns4wb5p2f2.biz
-::1 greendax.com
-::1 www.greendax.com
 ::1 greendenbripetba.tk
 ::1 www.greendenbripetba.tk
 ::1 greendisloconsvaca.gq
@@ -314666,8 +314678,6 @@
 ::1 www.heizungs-solar-webshop.de
 ::1 heizungselement.com
 ::1 www.heizungselement.com
-::1 heizungsinsel.de
-::1 www.heizungsinsel.de
 ::1 heizungsolar.com
 ::1 www.heizungsolar.com
 ::1 heizungstechnik-online.de
@@ -341966,6 +341976,8 @@
 ::1 www.infoscritairfactu.fr
 ::1 infoscritcommande.fr
 ::1 www.infoscritcommande.fr
+::1 infoscrypto.com
+::1 www.infoscrypto.com
 ::1 infosdupays.fr
 ::1 www.infosdupays.fr
 ::1 infosecu-ameli.fr
@@ -368912,6 +368924,8 @@
 ::1 www.karfifurquedira.tk
 ::1 karfudddohunt.tk
 ::1 www.karfudddohunt.tk
+::1 karger-agentur.de
+::1 www.karger-agentur.de
 ::1 karhuchaussures.fr
 ::1 www.karhuchaussures.fr
 ::1 karhufranceshop.fr
@@ -386176,6 +386190,8 @@
 ::1 www.lampmastdeheadmoiwei.tk
 ::1 lampsalnuchati.gq
 ::1 www.lampsalnuchati.gq
+::1 lampslightsshop.com
+::1 www.lampslightsshop.com
 ::1 lamptekornickjahr.ga
 ::1 www.lamptekornickjahr.ga
 ::1 lamptelotosanfbang.cf
@@ -388018,6 +388034,8 @@
 ::1 www.lasportivaoutlet.de
 ::1 lasportivaoutlet.fr
 ::1 www.lasportivaoutlet.fr
+::1 lasportivas.at
+::1 www.lasportivas.at
 ::1 lasportivaschuhe.at
 ::1 www.lasportivaschuhe.at
 ::1 lasportivaworld.com
@@ -404962,8 +404980,6 @@
 ::1 www.llowrocktiglausudy.tk
 ::1 llowtorklirexop.tk
 ::1 www.llowtorklirexop.tk
-::1 lloyd.co.at
-::1 www.lloyd.co.at
 ::1 lloydfrance.fr
 ::1 www.lloydfrance.fr
 ::1 lloydschuhesale.de
@@ -450412,8 +450428,6 @@
 ::1 www.mycredit-cetelem.fr
 ::1 mycreditdunord.fr
 ::1 www.mycreditdunord.fr
-::1 mycrypto24.com
-::1 www.mycrypto24.com
 ::1 mycryptocurrency.biz
 ::1 www.mycryptocurrency.biz
 ::1 mycugufukozy.cf
@@ -482000,6 +482014,8 @@
 ::1 www.officialdtspharmacy.shop
 ::1 officialeventss.buzz
 ::1 www.officialeventss.buzz
+::1 officialfixdessertchocolatier.com
+::1 www.officialfixdessertchocolatier.com
 ::1 officialhimself.de
 ::1 www.officialhimself.de
 ::1 officialquestion.biz
@@ -528562,8 +528578,6 @@
 ::1 www.prinranpybirchpar.ml
 ::1 prinrespisigciagal.cf
 ::1 www.prinrespisigciagal.cf
-::1 prinsale.com
-::1 www.prinsale.com
 ::1 prinsekemondphyweeb.tk
 ::1 www.prinsekemondphyweeb.tk
 ::1 prinsellwilsvilu.gq
@@ -551554,6 +551568,8 @@
 ::1 www.radteilewahl.com
 ::1 radthqk.bar
 ::1 www.radthqk.bar
+::1 radtrikotoutlet.de
+::1 www.radtrikotoutlet.de
 ::1 radtrikottourdefrance.de
 ::1 www.radtrikottourdefrance.de
 ::1 radumadmotabta.ga
@@ -596288,6 +596304,8 @@
 ::1 www.sepiyt.tokyo
 ::1 sepjacourca.tk
 ::1 www.sepjacourca.tk
+::1 sepkicks.com
+::1 www.sepkicks.com
 ::1 seplingvercachandthest.tk
 ::1 www.seplingvercachandthest.tk
 ::1 seplisfawntor.info
@@ -607550,6 +607568,8 @@
 ::1 www.skechersfranceparis.fr
 ::1 skechersoutletfrance.fr
 ::1 www.skechersoutletfrance.fr
+::1 skechersschuhe.at
+::1 www.skechersschuhe.at
 ::1 skechersshoeshop.xyz
 ::1 www.skechersshoeshop.xyz
 ::1 skecherstoresbest.de
@@ -608544,6 +608564,8 @@
 ::1 www.skyytrack.info
 ::1 skzye.cyou
 ::1 www.skzye.cyou
+::1 sl-handel.de
+::1 www.sl-handel.de
 ::1 sl-leasinggesmbh.at
 ::1 www.sl-leasinggesmbh.at
 ::1 sl-vos-comptesallocataires-caf.fr
@@ -747928,6 +747950,8 @@
 ::1 www.xco9e6.cyou
 ::1 xcodecheats.xyz
 ::1 www.xcodecheats.xyz
+::1 xcoinbroker.com
+::1 www.xcoinbroker.com
 ::1 xcojrkjm.cyou
 ::1 www.xcojrkjm.cyou
 ::1 xcom9q.cyou
@@ -761256,6 +761280,8 @@
 ::1 www.yeti-zino.fr
 ::1 yeti-zinocasino.fr
 ::1 www.yeti-zinocasino.fr
+::1 yeti.com.de
+::1 www.yeti.com.de
 ::1 yetizino-casino.fr
 ::1 www.yetizino-casino.fr
 ::1 yetizino.fr
