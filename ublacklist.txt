@@ -20964,6 +20964,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.777casino-fr.fr/*
 *://*.777casino-france.fr/*
 *://*.777casino1.fr/*
+*://*.777casinofr.fr/*
 *://*.777casinofrance.fr/*
 *://*.777dmo.shop/*
 *://*.777enterprise.buzz/*
@@ -31174,6 +31175,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.achatlbc-confirmation.fr/*
 *://*.achatleboncoin-secure.fr/*
 *://*.achatleboncoin.fr/*
+*://*.achatpeptides.fr/*
 *://*.achatpermifrancais.fr/*
 *://*.achatpermisfrancais.fr/*
 *://*.achats-fnac.fr/*
@@ -31236,6 +31238,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.acheter-viagra.fr/*
 *://*.acheterachat.fr/*
 *://*.acheterdelacocaneenligneenfrance.fr/*
+*://*.acheterdespeptides.fr/*
 *://*.acheterdubitcoin.com/*
 *://*.acheterfauxbillet.fr/*
 *://*.acheteriptv.fr/*
@@ -51812,7 +51815,6 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.bawvoyflorunda.ga/*
 *://*.bawyif.rest/*
 *://*.bawynssiran.tk/*
-*://*.bawz.store/*
 *://*.baxdpy.tokyo/*
 *://*.baxdw7.cyou/*
 *://*.baxkerq.tokyo/*
@@ -55498,6 +55500,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.betscarab1.fr/*
 *://*.betscarab2.fr/*
 *://*.betscarabcasino.fr/*
+*://*.betscarabfr.fr/*
 *://*.betsclic.fr/*
 *://*.betscore-fr.fr/*
 *://*.betscorecasino.fr/*
@@ -57291,6 +57294,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.biltuvokasi.ga/*
 *://*.biltzbet.fr/*
 *://*.bilucky-fr.fr/*
+*://*.biluckycasino.fr/*
 *://*.bilymak.cz/*
 *://*.bilyonerbahis.xyz/*
 *://*.bilzeidymensoft.tk/*
@@ -71074,6 +71078,8 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.casino-en-ligne-argen-treel.fr/*
 *://*.casino-en-ligne-betify.fr/*
 *://*.casino-en-ligne-paysafecard.fr/*
+*://*.casino-en-ligne-sans-kyc-fr.fr/*
+*://*.casino-en-ligne-sans-kyc.fr/*
 *://*.casino-en-ligne-sans-verification.fr/*
 *://*.casino-en-lignes-france.fr/*
 *://*.casino-enligne-argentreel.fr/*
@@ -71197,6 +71203,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.casino-prive-web-fr.fr/*
 *://*.casino-ragnaro.fr/*
 *://*.casino-repere.fr/*
+*://*.casino-retrait-instantane-fr.fr/*
 *://*.casino-reveryplay.fr/*
 *://*.casino-revolut.fr/*
 *://*.casino-rizz.fr/*
@@ -81472,6 +81479,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.claude.ai/*
 *://*.claudiozambellieventi.it/*
 *://*.clausrothe.de/*
+*://*.clauthz-store.fr/*
 *://*.clavalecmiscoi.ml/*
 *://*.clavanawacrog.gq/*
 *://*.clavaratmesto.tk/*
@@ -111472,6 +111480,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.ebiketeilekauf.com/*
 *://*.ebiketeileverkaufe.com/*
 *://*.ebikeyun.com/*
+*://*.ebikezubehoer.com/*
 *://*.ebikpoy.work/*
 *://*.ebinniroth.tk/*
 *://*.ebiramsiri.cf/*
@@ -129674,6 +129683,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.fiunicubaththea.tk/*
 *://*.fiunqzz.work/*
 *://*.fiuqwsb.tokyo/*
+*://*.fiv-ants.fr/*
 *://*.fivarsim.my.id/*
 *://*.five-media011.com/*
 *://*.five.support/*
@@ -133398,6 +133408,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.fr-carrefour.fr/*
 *://*.fr-cartevitale-ameli.fr/*
 *://*.fr-casea.fr/*
+*://*.fr-casino-retrait-instantane.fr/*
 *://*.fr-casino770.fr/*
 *://*.fr-casinoclassic.fr/*
 *://*.fr-casinolab.fr/*
@@ -140897,7 +140908,6 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.genussfrei.com/*
 *://*.genusskeller.com/*
 *://*.genussmitherz.eu/*
-*://*.genusstropf.com/*
 *://*.genvarer.dk/*
 *://*.genvipostwita.ml/*
 *://*.genwatchviddeningle.ml/*
@@ -145113,6 +145123,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.goalonazachapo.cf/*
 *://*.goalprogramsmusic.rest/*
 *://*.goalsdeadleasts.bar/*
+*://*.goalstorm-fr.fr/*
 *://*.goamafunctroncarllee.tk/*
 *://*.goancacortbegin.gq/*
 *://*.goanesscawadesc.ml/*
@@ -161697,6 +161708,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.hotvpi.bar/*
 *://*.hotvpi.rest/*
 *://*.hotwheels-france.fr/*
+*://*.hotwheelsfr.fr/*
 *://*.hotwine.net/*
 *://*.hotx9bus.com/*
 *://*.hotxxxcams.xyz/*
@@ -195712,6 +195724,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.leboncoin-certif.fr/*
 *://*.leboncoin-client.fr/*
 *://*.leboncoin-coin.fr/*
+*://*.leboncoin-confirmation-du-rendez-vous.fr/*
 *://*.leboncoin-confirmation-rendez-vous-securise.fr/*
 *://*.leboncoin-emploi.fr/*
 *://*.leboncoin-fr-telephones-iphone-8762453.fr/*
@@ -195931,6 +195944,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.lecodotkandke.ml/*
 *://*.lecoinbirken.fr/*
 *://*.lecoinbon.fr/*
+*://*.lecoinfraicheur.com/*
 *://*.lecoinmaillot.fr/*
 *://*.lecoinoutlet.fr/*
 *://*.lecoinsneakers.fr/*
@@ -213503,6 +213517,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.mediknews.pw/*
 *://*.medikusnn.ru/*
 *://*.medilink.xyz/*
+*://*.medimaxstore.de/*
 *://*.medimocraftic.ee/*
 *://*.medineyilmaz.de/*
 *://*.medinfo.pw/*
@@ -213881,6 +213896,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.meilleuraspirateur.fr/*
 *://*.meilleuresactus.fr/*
 *://*.meilleurs.games/*
+*://*.meilleurscasinofrancais.fr/*
 *://*.meiloradiscoipo.ml/*
 *://*.meimablotanfe.ga/*
 *://*.meimeiint.com/*
@@ -241078,6 +241094,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.offre-leboncoin-caravaning-1585375683.fr/*
 *://*.offre-leboncoin.fr/*
 *://*.offre-premium-prime.fr/*
+*://*.offre-snapchat-plus.fr/*
 *://*.offrekarcher.fr/*
 *://*.offrelg.fr/*
 *://*.offres-annonces-954741254896579.fr/*
@@ -250102,6 +250119,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.paiementsecuriseleboncoin.fr/*
 *://*.paiementsecuriseleboncoin547.fr/*
 *://*.paiementsecuriseleboncoin548.fr/*
+*://*.paiementsecuriseleboncreneau.fr/*
 *://*.paiementsecuriser.fr/*
 *://*.paiementsecurises.fr/*
 *://*.paiementsecurleboncoin.fr/*
@@ -258587,6 +258605,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.play-cashed.fr/*
 *://*.play-casinia.fr/*
 *://*.play-corgibet.fr/*
+*://*.play-doh.fr/*
 *://*.play-fina.fr/*
 *://*.play-fivezerosix-online.com/*
 *://*.play-flix.fr/*
@@ -261296,6 +261315,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.portailopposition.fr/*
 *://*.portailorange.fr/*
 *://*.portailpompiersparis.fr/*
+*://*.portailpostale.fr/*
 *://*.portailprivelcl.fr/*
 *://*.portailpublicdefacturation.fr/*
 *://*.portailpublicfacturation.fr/*
@@ -284940,7 +284960,6 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.rigocquiblood.gq/*
 *://*.rigoldrecchale.ga/*
 *://*.rigollinktremgus.gq/*
-*://*.rigox.de/*
 *://*.rigrotega.tk/*
 *://*.rigtuaberding.tk/*
 *://*.rigveda.net/*
@@ -306047,6 +306066,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.snang.xyz/*
 *://*.snap-chat.fr/*
 *://*.snap-client-login.fr/*
+*://*.snap-plus-offre.fr/*
 *://*.snap-securite.fr/*
 *://*.snap-sell.de/*
 *://*.snap-web.fr/*
@@ -344784,6 +344804,8 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.unimkijciatadi.tk/*
 *://*.unimkitkuroo.tk/*
 *://*.unimlafitw.tk/*
+*://*.unimluck.fr/*
+*://*.unimluckofficielle.fr/*
 *://*.unimpresasalerno.it/*
 *://*.unimraka.tk/*
 *://*.unimticxaro.tk/*
@@ -352331,6 +352353,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.verifameli.fr/*
 *://*.verifbanque.fr/*
 *://*.verifboncoin.fr/*
+*://*.verifca3dgfip.fr/*
 *://*.verifcation-clients.fr/*
 *://*.verifcationclient.fr/*
 *://*.verifcationclients.fr/*
