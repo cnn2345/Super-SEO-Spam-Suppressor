@@ -14780,8 +14780,6 @@
 0.0.0.0 www.24-modellstore.com
 0.0.0.0 24-na-7.ru
 0.0.0.0 www.24-na-7.ru
-0.0.0.0 24-pharm.com
-0.0.0.0 www.24-pharm.com
 0.0.0.0 24-rabat.pl
 0.0.0.0 www.24-rabat.pl
 0.0.0.0 24027bi.cyou
@@ -89672,8 +89670,6 @@
 0.0.0.0 www.asics-outlet.fr
 0.0.0.0 asics-outletfrance.fr
 0.0.0.0 www.asics-outletfrance.fr
-0.0.0.0 asics-sale.de
-0.0.0.0 www.asics-sale.de
 0.0.0.0 asics-soldes.fr
 0.0.0.0 www.asics-soldes.fr
 0.0.0.0 asics-store.fr
@@ -103540,8 +103536,6 @@
 0.0.0.0 www.bausourdestlormaras.ml
 0.0.0.0 baustellenbedarfrabatt.com
 0.0.0.0 www.baustellenbedarfrabatt.com
-0.0.0.0 baustoffe-sales.com
-0.0.0.0 www.baustoffe-sales.com
 0.0.0.0 baustoffekaufen.com
 0.0.0.0 www.baustoffekaufen.com
 0.0.0.0 baustoffestore.com
@@ -126550,8 +126544,6 @@
 0.0.0.0 www.brennholz-anhaenger.de
 0.0.0.0 brennholz-brennstoff.com
 0.0.0.0 www.brennholz-brennstoff.com
-0.0.0.0 brennholz-emsland.de
-0.0.0.0 www.brennholz-emsland.de
 0.0.0.0 brennholz-forstservice-gilbert.de
 0.0.0.0 www.brennholz-forstservice-gilbert.de
 0.0.0.0 brennholz-friedrich.com
@@ -139310,6 +139302,8 @@
 0.0.0.0 www.capitaldealwarquestions.bar
 0.0.0.0 capitaledelagalaxie.com
 0.0.0.0 www.capitaledelagalaxie.com
+0.0.0.0 capitalexpressmetatrade.net
+0.0.0.0 www.capitalexpressmetatrade.net
 0.0.0.0 capitalfrance.fr
 0.0.0.0 www.capitalfrance.fr
 0.0.0.0 capitalgiftsoutlet.com
@@ -163480,6 +163474,8 @@
 0.0.0.0 www.clevelenan.ml
 0.0.0.0 clevencrapfieprofnas.tk
 0.0.0.0 www.clevencrapfieprofnas.tk
+0.0.0.0 clever-power.de
+0.0.0.0 www.clever-power.de
 0.0.0.0 clever-sport.eu
 0.0.0.0 www.clever-sport.eu
 0.0.0.0 clever-style.de
@@ -194828,8 +194824,6 @@
 0.0.0.0 www.decanessfighsu.ga
 0.0.0.0 decanetgui.ml
 0.0.0.0 www.decanetgui.ml
-0.0.0.0 decantersale.com
-0.0.0.0 www.decantersale.com
 0.0.0.0 decants.fr
 0.0.0.0 www.decants.fr
 0.0.0.0 decapage-gommage.fr
@@ -244814,6 +244808,8 @@
 0.0.0.0 www.ewi3llf.tokyo
 0.0.0.0 ewige-stadt-rom.info
 0.0.0.0 www.ewige-stadt-rom.info
+0.0.0.0 ewigerbund.org
+0.0.0.0 www.ewigerbund.org
 0.0.0.0 ewihfuu.cn
 0.0.0.0 www.ewihfuu.cn
 0.0.0.0 ewihymytyb.ml
@@ -251716,8 +251712,6 @@
 0.0.0.0 www.fashioninsider.news
 0.0.0.0 fashionjewelry.fr
 0.0.0.0 www.fashionjewelry.fr
-0.0.0.0 fashionlink.store
-0.0.0.0 www.fashionlink.store
 0.0.0.0 fashionlooks.xyz
 0.0.0.0 www.fashionlooks.xyz
 0.0.0.0 fashionmax.news
@@ -309724,6 +309718,8 @@
 0.0.0.0 www.haustechnikmeine.de
 0.0.0.0 haustetekbomotnoo.tk
 0.0.0.0 www.haustetekbomotnoo.tk
+0.0.0.0 haustieralles.com
+0.0.0.0 www.haustieralles.com
 0.0.0.0 haustierbedarfshop.com
 0.0.0.0 www.haustierbedarfshop.com
 0.0.0.0 hausture.com
@@ -365756,6 +365752,8 @@
 0.0.0.0 www.jywlife.com
 0.0.0.0 jywvwe.rest
 0.0.0.0 www.jywvwe.rest
+0.0.0.0 jywym.com
+0.0.0.0 www.jywym.com
 0.0.0.0 jywz2w.cyou
 0.0.0.0 www.jywz2w.cyou
 0.0.0.0 jyx766d.cn
@@ -368886,6 +368884,8 @@
 0.0.0.0 www.karabukemlak.com
 0.0.0.0 karachoursco.tk
 0.0.0.0 www.karachoursco.tk
+0.0.0.0 karaffen-de.com
+0.0.0.0 www.karaffen-de.com
 0.0.0.0 karafiat.xyz
 0.0.0.0 www.karafiat.xyz
 0.0.0.0 karakoseturgut.rest
@@ -401412,8 +401412,6 @@
 0.0.0.0 www.linklisfasi.tk
 0.0.0.0 linklispaati.ga
 0.0.0.0 www.linklispaati.ga
-0.0.0.0 linklock.glycdolt.shop
-0.0.0.0 www.linklock.glycdolt.shop
 0.0.0.0 linklowetapa.tk
 0.0.0.0 www.linklowetapa.tk
 0.0.0.0 linkmansyreberquai.tk
@@ -422880,8 +422878,6 @@
 0.0.0.0 www.market.cedarbourne.com
 0.0.0.0 market.darrowmere.com
 0.0.0.0 www.market.darrowmere.com
-0.0.0.0 market.fieldcrofton.com
-0.0.0.0 www.market.fieldcrofton.com
 0.0.0.0 market.galeririva.com
 0.0.0.0 www.market.galeririva.com
 0.0.0.0 market.glenleigha.com
@@ -427154,6 +427150,8 @@
 0.0.0.0 www.medxsowefurphiu.tk
 0.0.0.0 medycalre.tk
 0.0.0.0 www.medycalre.tk
+0.0.0.0 medymarkt.live
+0.0.0.0 www.medymarkt.live
 0.0.0.0 meebmaistalfunne.cf
 0.0.0.0 www.meebmaistalfunne.cf
 0.0.0.0 meeeherranosampdi.tk
@@ -472030,6 +472028,8 @@
 0.0.0.0 www.noretechbego.gq
 0.0.0.0 noretion.my.id
 0.0.0.0 www.noretion.my.id
+0.0.0.0 norevia-client.io
+0.0.0.0 www.norevia-client.io
 0.0.0.0 norevia.io
 0.0.0.0 www.norevia.io
 0.0.0.0 norevitherecong.tk
@@ -491520,8 +491520,6 @@
 0.0.0.0 www.ortopedska-amb.si
 0.0.0.0 ortovox-eu.shop
 0.0.0.0 www.ortovox-eu.shop
-0.0.0.0 ortovoxs.de
-0.0.0.0 www.ortovoxs.de
 0.0.0.0 ortradcongistgeld.cf
 0.0.0.0 www.ortradcongistgeld.cf
 0.0.0.0 ortragen.my.id
@@ -555232,8 +555230,6 @@
 0.0.0.0 www.raven-industries.buzz
 0.0.0.0 ravenburger.fr
 0.0.0.0 www.ravenburger.fr
-0.0.0.0 ravenciax.shop
-0.0.0.0 www.ravenciax.shop
 0.0.0.0 ravenholm.dk
 0.0.0.0 www.ravenholm.dk
 0.0.0.0 ravenloumo.tk
@@ -590208,6 +590204,8 @@
 0.0.0.0 www.scheinder.fr
 0.0.0.0 scheinen.xyz
 0.0.0.0 www.scheinen.xyz
+0.0.0.0 scheitholz.store
+0.0.0.0 www.scheitholz.store
 0.0.0.0 schelahstalolzie.cf
 0.0.0.0 www.schelahstalolzie.cf
 0.0.0.0 schelassochecri.tk
@@ -600930,6 +600928,8 @@
 0.0.0.0 www.sgefnawatersca.tk
 0.0.0.0 sgel.dk
 0.0.0.0 www.sgel.dk
+0.0.0.0 sgelectrics.de
+0.0.0.0 www.sgelectrics.de
 0.0.0.0 sgelectrics24.com
 0.0.0.0 www.sgelectrics24.com
 0.0.0.0 sgen-espace-client.fr
@@ -601662,8 +601662,6 @@
 0.0.0.0 www.shinagawa-ch.com
 0.0.0.0 shine-on-wheels.be
 0.0.0.0 www.shine-on-wheels.be
-0.0.0.0 shinehomedecor.com
-0.0.0.0 www.shinehomedecor.com
 0.0.0.0 shinelab.ee
 0.0.0.0 www.shinelab.ee
 0.0.0.0 shinelampenshop.com
@@ -614968,8 +614966,6 @@
 0.0.0.0 www.solidaritysalt.com
 0.0.0.0 solidewaren.com
 0.0.0.0 www.solidewaren.com
-0.0.0.0 solidinvest.co
-0.0.0.0 www.solidinvest.co
 0.0.0.0 solidityprogramminglaguageexperts.buzz
 0.0.0.0 www.solidityprogramminglaguageexperts.buzz
 0.0.0.0 solidmediagroup.dk
@@ -634304,6 +634300,8 @@
 0.0.0.0 www.suvatie.xyz
 0.0.0.0 suvcztc.bar
 0.0.0.0 www.suvcztc.bar
+0.0.0.0 suveneoutlet.com
+0.0.0.0 www.suveneoutlet.com
 0.0.0.0 suveravi.cf
 0.0.0.0 www.suveravi.cf
 0.0.0.0 suverbehorkindre.cf
@@ -652466,8 +652464,6 @@
 0.0.0.0 www.th0eamc.tokyo
 0.0.0.0 th0euy7.tokyo
 0.0.0.0 www.th0euy7.tokyo
-0.0.0.0 th0manns0und.shop
-0.0.0.0 www.th0manns0und.shop
 0.0.0.0 th1ixea.work
 0.0.0.0 www.th1ixea.work
 0.0.0.0 th1k16.cyou
@@ -676660,6 +676656,8 @@
 0.0.0.0 www.trustonlinepharmacy.com
 0.0.0.0 trustpharm.to
 0.0.0.0 www.trustpharm.to
+0.0.0.0 trustpharmsonline.com
+0.0.0.0 www.trustpharmsonline.com
 0.0.0.0 trustpilot-fr.fr
 0.0.0.0 www.trustpilot-fr.fr
 0.0.0.0 trustss.com
@@ -757580,8 +757578,6 @@
 0.0.0.0 www.xxxxcumwap.buzz
 0.0.0.0 xxxxhereforum.buzz
 0.0.0.0 www.xxxxhereforum.buzz
-0.0.0.0 xxxxlutz.shop
-0.0.0.0 www.xxxxlutz.shop
 0.0.0.0 xxxxnewsxcams.xyz
 0.0.0.0 www.xxxxnewsxcams.xyz
 0.0.0.0 xxxxnxxhd.agency
@@ -761372,8 +761368,6 @@
 0.0.0.0 www.yeruzj.cyou
 0.0.0.0 yes-baby.ru
 0.0.0.0 www.yes-baby.ru
-0.0.0.0 yes-pharm.com
-0.0.0.0 www.yes-pharm.com
 0.0.0.0 yes-pills.com
 0.0.0.0 www.yes-pills.com
 0.0.0.0 yesaw.xyz
