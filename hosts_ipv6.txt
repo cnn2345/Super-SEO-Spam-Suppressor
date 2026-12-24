@@ -94076,6 +94076,8 @@
 ::1 www.aurtuit.xyz
 ::1 aurudium.com
 ::1 www.aurudium.com
+::1 aurum-foundation.com
+::1 www.aurum-foundation.com
 ::1 aurum.foundation
 ::1 www.aurum.foundation
 ::1 aurumrock.ru
@@ -98902,8 +98904,6 @@
 ::1 www.babysmoneyeyepeoples.bar
 ::1 babyssouthswait.biz
 ::1 www.babyssouthswait.biz
-::1 babywarepromo.com
-::1 www.babywarepromo.com
 ::1 babywearing.xyz
 ::1 www.babywearing.xyz
 ::1 bac-reunion.fr
@@ -110268,6 +110268,8 @@
 ::1 www.betify-casino-connexion.fr
 ::1 betify-casino-en-ligne.fr
 ::1 www.betify-casino-en-ligne.fr
+::1 betify-casino-fiable.fr
+::1 www.betify-casino-fiable.fr
 ::1 betify-casino-fr.fr
 ::1 www.betify-casino-fr.fr
 ::1 betify-casino-fra.fr
@@ -110334,6 +110336,8 @@
 ::1 www.betify-casinos.fr
 ::1 betify-casinos1.fr
 ::1 www.betify-casinos1.fr
+::1 betify-connexion.fr
+::1 www.betify-connexion.fr
 ::1 betify-download-apk.fr
 ::1 www.betify-download-apk.fr
 ::1 betify-download.fr
@@ -110384,6 +110388,8 @@
 ::1 www.betify-online.fr
 ::1 betify-paris.fr
 ::1 www.betify-paris.fr
+::1 betify-ph.fr
+::1 www.betify-ph.fr
 ::1 betify-play.fr
 ::1 www.betify-play.fr
 ::1 betify-pro.fr
@@ -110396,6 +110402,8 @@
 ::1 www.betify-sh.fr
 ::1 betify-sign-in.fr
 ::1 www.betify-sign-in.fr
+::1 betify-site-officiel.fr
+::1 www.betify-site-officiel.fr
 ::1 betify-site.fr
 ::1 www.betify-site.fr
 ::1 betify-slots.fr
@@ -110412,6 +110420,14 @@
 ::1 www.betify10sh.fr
 ::1 betify11.fr
 ::1 www.betify11.fr
+::1 betify11sh.fr
+::1 www.betify11sh.fr
+::1 betify12.fr
+::1 www.betify12.fr
+::1 betify12sh.fr
+::1 www.betify12sh.fr
+::1 betify13sh.fr
+::1 www.betify13sh.fr
 ::1 betify3.fr
 ::1 www.betify3.fr
 ::1 betify4.fr
@@ -110470,12 +110486,16 @@
 ::1 www.betifycasino-officiel.fr
 ::1 betifycasino-online.fr
 ::1 www.betifycasino-online.fr
+::1 betifycasino10.fr
+::1 www.betifycasino10.fr
 ::1 betifycasino11.fr
 ::1 www.betifycasino11.fr
 ::1 betifycasino3.fr
 ::1 www.betifycasino3.fr
 ::1 betifycasino4.fr
 ::1 www.betifycasino4.fr
+::1 betifycasinoconnexion.fr
+::1 www.betifycasinoconnexion.fr
 ::1 betifycasinoenligne.fr
 ::1 www.betifycasinoenligne.fr
 ::1 betifycasinofr.fr
@@ -110502,6 +110522,8 @@
 ::1 www.betifyconnexion11.fr
 ::1 betifyconnexion12.fr
 ::1 www.betifyconnexion12.fr
+::1 betifyenligne.fr
+::1 www.betifyenligne.fr
 ::1 betifyfiable.fr
 ::1 www.betifyfiable.fr
 ::1 betifyfr.fr
@@ -110516,6 +110538,10 @@
 ::1 www.betifyjeu.fr
 ::1 betifyjeux.fr
 ::1 www.betifyjeux.fr
+::1 betifylegal.fr
+::1 www.betifylegal.fr
+::1 betifylive.fr
+::1 www.betifylive.fr
 ::1 betifylogin.fr
 ::1 www.betifylogin.fr
 ::1 betifyofficial.fr
@@ -110524,6 +110550,8 @@
 ::1 www.betifyonline.fr
 ::1 betifyparis.fr
 ::1 www.betifyparis.fr
+::1 betifyparissportif.fr
+::1 www.betifyparissportif.fr
 ::1 betifyreview.fr
 ::1 www.betifyreview.fr
 ::1 betifys-casino.fr
@@ -110532,6 +110560,8 @@
 ::1 www.betifys-french.fr
 ::1 betifysh.fr
 ::1 www.betifysh.fr
+::1 betifysiteofficiel.fr
+::1 www.betifysiteofficiel.fr
 ::1 betigma-casino.fr
 ::1 www.betigma-casino.fr
 ::1 betigmacasino.fr
@@ -128498,8 +128528,6 @@
 ::1 www.brunaraclaren.ml
 ::1 brunarice-tomiles.si
 ::1 www.brunarice-tomiles.si
-::1 brunateschuhewerksverkauf.de
-::1 www.brunateschuhewerksverkauf.de
 ::1 brunatmecoperdia.gq
 ::1 www.brunatmecoperdia.gq
 ::1 brunawormerveer.nl
@@ -143086,6 +143114,8 @@
 ::1 www.casinolab-enligne.fr
 ::1 casinolab-france.fr
 ::1 www.casinolab-france.fr
+::1 casinolab-frances.fr
+::1 www.casinolab-frances.fr
 ::1 casinolab-officiel.fr
 ::1 www.casinolab-officiel.fr
 ::1 casinolab1.fr
@@ -143764,6 +143794,8 @@
 ::1 www.casinowildsino.fr
 ::1 casinowildsultan.fr
 ::1 www.casinowildsultan.fr
+::1 casinowildsultanfrance.fr
+::1 www.casinowildsultanfrance.fr
 ::1 casinowildzy.fr
 ::1 www.casinowildzy.fr
 ::1 casinowinamax.fr
@@ -167446,6 +167478,8 @@
 ::1 www.cofgt7.cyou
 ::1 cofgzx.tokyo
 ::1 www.cofgzx.tokyo
+::1 cofidis-conso.fr
+::1 www.cofidis-conso.fr
 ::1 cofidis-finances.fr
 ::1 www.cofidis-finances.fr
 ::1 cofidis-sa.fr
@@ -237810,8 +237844,6 @@
 ::1 www.erjlte.tokyo
 ::1 erjoperedisc.tk
 ::1 www.erjoperedisc.tk
-::1 erjteroerp.xyz
-::1 www.erjteroerp.xyz
 ::1 erjzczg.cyou
 ::1 www.erjzczg.cyou
 ::1 erka-woningontwerp.nl
@@ -257724,6 +257756,8 @@
 ::1 www.filtviminsbocom.ml
 ::1 filumenie.eu
 ::1 www.filumenie.eu
+::1 filumi-officiel.fr
+::1 www.filumi-officiel.fr
 ::1 filurambnickber.ml
 ::1 www.filurambnickber.ml
 ::1 filwestlourdabbprosduck.tk
@@ -257890,6 +257924,8 @@
 ::1 www.finances-public.fr
 ::1 finances-publique.fr
 ::1 www.finances-publique.fr
+::1 finances-publiques-sie.fr
+::1 www.finances-publiques-sie.fr
 ::1 finances-verbalisations.fr
 ::1 www.finances-verbalisations.fr
 ::1 financesgouv.fr
@@ -344830,6 +344866,8 @@
 ::1 www.instantpaylibencaissement.fr
 ::1 instantpoolquote.site
 ::1 www.instantpoolquote.site
+::1 instantpot-france.fr
+::1 www.instantpot-france.fr
 ::1 instants-casino.fr
 ::1 www.instants-casino.fr
 ::1 instantscasino.fr
@@ -404056,6 +404094,8 @@
 ::1 www.lizaro-online-casino.fr
 ::1 lizaro-online-fr.fr
 ::1 www.lizaro-online-fr.fr
+::1 lizaro-online.fr
+::1 www.lizaro-online.fr
 ::1 lizaro-play.fr
 ::1 www.lizaro-play.fr
 ::1 lizaroapp.fr
@@ -405314,8 +405354,6 @@
 ::1 www.lmfhyu.tokyo
 ::1 lmfjkou.tokyo
 ::1 www.lmfjkou.tokyo
-::1 lmfmotoculture.com
-::1 www.lmfmotoculture.com
 ::1 lmfuxfc.work
 ::1 www.lmfuxfc.work
 ::1 lmfwyb.bar
@@ -412536,6 +412574,8 @@
 ::1 www.lukzio.tokyo
 ::1 lulabcase.tk
 ::1 www.lulabcase.tk
+::1 luladiffusion.com
+::1 www.luladiffusion.com
 ::1 lulakichbie.tk
 ::1 www.lulakichbie.tk
 ::1 lulamdalidibedt.cf
@@ -423866,8 +423906,6 @@
 ::1 www.masscumcatinaro.ml
 ::1 massdorelandiasymp.ga
 ::1 www.massdorelandiasymp.ga
-::1 massen.shop
-::1 www.massen.shop
 ::1 masseovn-nord.dk
 ::1 www.masseovn-nord.dk
 ::1 masseriacaporosso.it
@@ -435038,6 +435076,8 @@
 ::1 www.ministeredesfinancesparis.fr
 ::1 ministereinterieur.fr
 ::1 www.ministereinterieur.fr
+::1 ministerepublic.fr
+::1 www.ministerepublic.fr
 ::1 ministerepublique.fr
 ::1 www.ministerepublique.fr
 ::1 ministre-affaire-etrangere.fr
@@ -517354,6 +517394,8 @@
 ::1 www.playingstrategy.site
 ::1 playingwithdickandjane.com
 ::1 www.playingwithdickandjane.com
+::1 playio-casino.fr
+::1 www.playio-casino.fr
 ::1 playio-fr.fr
 ::1 www.playio-fr.fr
 ::1 playio4.fr
@@ -521120,6 +521162,8 @@
 ::1 www.poncballnirotreapar.ga
 ::1 poncevibabbnocor.ga
 ::1 www.poncevibabbnocor.ga
+::1 ponchos-homme.fr
+::1 www.ponchos-homme.fr
 ::1 poncpeh.rest
 ::1 www.poncpeh.rest
 ::1 poncwattverquectur.tk
@@ -522616,6 +522660,8 @@
 ::1 www.portailopposition.fr
 ::1 portailorange.fr
 ::1 www.portailorange.fr
+::1 portailoranglrar.fr
+::1 www.portailoranglrar.fr
 ::1 portailpompiersparis.fr
 ::1 www.portailpompiersparis.fr
 ::1 portailpostale.fr
@@ -594264,6 +594310,8 @@
 ::1 www.seemno.re
 ::1 seemo-re.re
 ::1 www.seemo-re.re
+::1 seemoe.re
+::1 www.seemoe.re
 ::1 seemoo.re
 ::1 www.seemoo.re
 ::1 seemore-e.re
@@ -678984,6 +679032,8 @@
 ::1 www.turbowinsfrance.fr
 ::1 turbowinz-casino.fr
 ::1 www.turbowinz-casino.fr
+::1 turbowinz-casinos.fr
+::1 www.turbowinz-casinos.fr
 ::1 turbowinz-fr.fr
 ::1 www.turbowinz-fr.fr
 ::1 turbuitragavflatam.tk
@@ -698956,6 +699006,8 @@
 ::1 www.vansphurenisqui.tk
 ::1 vanspot.fr
 ::1 www.vanspot.fr
+::1 vanss.de
+::1 www.vanss.de
 ::1 vanss.fr
 ::1 www.vanss.fr
 ::1 vanssfrance.fr
@@ -733712,6 +733764,8 @@
 ::1 www.wildhub1.fr
 ::1 wildhunters.it
 ::1 www.wildhunters.it
+::1 wildice.fr
+::1 www.wildice.fr
 ::1 wildies-fr.fr
 ::1 www.wildies-fr.fr
 ::1 wildiescasino.fr
@@ -733944,6 +733998,8 @@
 ::1 www.wildzycasino-fr.fr
 ::1 wildzycasino.fr
 ::1 www.wildzycasino.fr
+::1 wildzycasinoenligne.fr
+::1 www.wildzycasinoenligne.fr
 ::1 wildzyfr.fr
 ::1 www.wildzyfr.fr
 ::1 wildzyofficiel.fr
