@@ -33181,7 +33181,6 @@
 ||aewbef.rest^$document
 ||aewjwo.tokyo^$document
 ||aewp.eu^$document
-||aewr4rshrrn490l.shop^$document
 ||aewxkk.bar^$document
 ||aexg2j.cyou^$document
 ||aexjop.tokyo^$document
@@ -58243,7 +58242,6 @@
 ||bitcoin-shop.ro^$document
 ||bitcoin-xact.fr^$document
 ||bitcoinblackfriday.com^$document
-||bitcoineer.ai^$document
 ||bitcoinera.app^$document
 ||bitcoinera.com^$document
 ||bitcoinge.pw^$document
@@ -64803,6 +64801,7 @@
 ||buchlaterne.de^$document
 ||buchluzip.ga^$document
 ||buchmessles.ga^$document
+||buchnergmbh.com^$document
 ||buchsfromepsaipe.cf^$document
 ||buchshiresubpubbprod.gq^$document
 ||buchsrundbotiri.tk^$document
@@ -144007,6 +144006,7 @@
 ||glanlavawhomosis.ml^$document
 ||glanosdesurdblog.tk^$document
 ||glanunobbronal.ml^$document
+||glanzlampen.com^$document
 ||glanzschuh.com^$document
 ||glaphu.xyz^$document
 ||glararunidflow.ga^$document
@@ -187682,7 +187682,6 @@
 ||kizikfrance.fr^$document
 ||kizikshoesparis.fr^$document
 ||kizlzs.tokyo^$document
-||kizndderstadttrend.com^$document
 ||kizomba-berlinal.de^$document
 ||kizziem543.web.app^$document
 ||kj-flyt.dk^$document
@@ -216529,7 +216528,6 @@
 ||midasluck-fr.fr^$document
 ||midasluckcasino.fr^$document
 ||midasluckfr.fr^$document
-||midasmarkt.com^$document
 ||midasowe.pl^$document
 ||midax.website^$document
 ||midboticavenjawb.ml^$document
@@ -247816,7 +247814,6 @@
 ||owjcsfq.tokyo^$document
 ||owjmfbct.cyou^$document
 ||owjmgw.work^$document
-||owjswdks.shop^$document
 ||owjsyp.cyou^$document
 ||owkjcqp.shop^$document
 ||owl7y7o.cyou^$document
@@ -260718,6 +260715,7 @@
 ||pooldayshop.shop^$document
 ||pooldealsus.com^$document
 ||poole-emploi.fr^$document
+||poolfreunde.com^$document
 ||poolheaterpump.com^$document
 ||poolin.fr^$document
 ||poollogin.com^$document
@@ -265310,6 +265308,7 @@
 ||prodys.eu^$document
 ||proer.my.id^$document
 ||proestilo.eu^$document
+||prof-vet.com^$document
 ||prof-zao.ru^$document
 ||profabatex.tk^$document
 ||profabclogpalte.ml^$document
@@ -302470,7 +302469,6 @@
 ||sinamax.fr^$document
 ||sinanipend.ml^$document
 ||sinanphenannarth.gq^$document
-||sinarbrand.com^$document
 ||sinarepocagar.ml^$document
 ||sinastciricor.cf^$document
 ||sinaviroleco.ml^$document
@@ -315898,6 +315896,7 @@
 ||summerconference.info^$document
 ||summerdaydayjoin.biz^$document
 ||summerfamilysmonth.bar^$document
+||summerhill.co^$document
 ||summerroomrocks.buzz^$document
 ||summersandalsdeals.shop^$document
 ||summersciencehomes.rest^$document
@@ -332977,7 +332976,6 @@
 ||tnkzfma.bar^$document
 ||tnl7jo5.tokyo^$document
 ||tnlfut.bar^$document
-||tnlinvesting.co^$document
 ||tnlunn.bar^$document
 ||tnm7d.rest^$document
 ||tnmbq.tokyo^$document
@@ -347473,7 +347471,6 @@
 ||utilisateur-prime.fr^$document
 ||utilisateurs-prime.fr^$document
 ||utilisation-prime.fr^$document
-||utilitech-anhaenger.com^$document
 ||utimconmaltmor.ga^$document
 ||utimxh.cyou^$document
 ||utindianotansupp.tk^$document
@@ -353631,7 +353628,6 @@
 ||viagogo-transfert.fr^$document
 ||viagra-cialis-kamagra.sk^$document
 ||viagra-en-pharmacie.com^$document
-||viagra-shop.cz^$document
 ||viagraeshop.sk^$document
 ||viagramed.fr^$document
 ||viagraobchod.cz^$document
@@ -376665,7 +376661,6 @@
 ||xnjkxp.tokyo^$document
 ||xnjuko.tokyo^$document
 ||xnjvop.shop^$document
-||xnjxhhys.shop^$document
 ||xnjxxz.tokyo^$document
 ||xnkiex.bar^$document
 ||xnkmsh.bar^$document

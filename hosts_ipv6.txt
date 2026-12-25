@@ -66358,8 +66358,6 @@
 ::1 www.aewjwo.tokyo
 ::1 aewp.eu
 ::1 www.aewp.eu
-::1 aewr4rshrrn490l.shop
-::1 www.aewr4rshrrn490l.shop
 ::1 aewxkk.bar
 ::1 www.aewxkk.bar
 ::1 aexg2j.cyou
@@ -116482,8 +116480,6 @@
 ::1 www.bitcoin-xact.fr
 ::1 bitcoinblackfriday.com
 ::1 www.bitcoinblackfriday.com
-::1 bitcoineer.ai
-::1 www.bitcoineer.ai
 ::1 bitcoinera.app
 ::1 www.bitcoinera.app
 ::1 bitcoinera.com
@@ -129602,6 +129598,8 @@
 ::1 www.buchluzip.ga
 ::1 buchmessles.ga
 ::1 www.buchmessles.ga
+::1 buchnergmbh.com
+::1 www.buchnergmbh.com
 ::1 buchsfromepsaipe.cf
 ::1 www.buchsfromepsaipe.cf
 ::1 buchshiresubpubbprod.gq
@@ -288010,6 +288008,8 @@
 ::1 www.glanosdesurdblog.tk
 ::1 glanunobbronal.ml
 ::1 www.glanunobbronal.ml
+::1 glanzlampen.com
+::1 www.glanzlampen.com
 ::1 glanzschuh.com
 ::1 www.glanzschuh.com
 ::1 glaphu.xyz
@@ -375360,8 +375360,6 @@
 ::1 www.kizikshoesparis.fr
 ::1 kizlzs.tokyo
 ::1 www.kizlzs.tokyo
-::1 kizndderstadttrend.com
-::1 www.kizndderstadttrend.com
 ::1 kizomba-berlinal.de
 ::1 www.kizomba-berlinal.de
 ::1 kizziem543.web.app
@@ -433054,8 +433052,6 @@
 ::1 www.midasluckcasino.fr
 ::1 midasluckfr.fr
 ::1 www.midasluckfr.fr
-::1 midasmarkt.com
-::1 www.midasmarkt.com
 ::1 midasowe.pl
 ::1 www.midasowe.pl
 ::1 midax.website
@@ -495628,8 +495624,6 @@
 ::1 www.owjmfbct.cyou
 ::1 owjmgw.work
 ::1 www.owjmgw.work
-::1 owjswdks.shop
-::1 www.owjswdks.shop
 ::1 owjsyp.cyou
 ::1 www.owjsyp.cyou
 ::1 owkjcqp.shop
@@ -521432,6 +521426,8 @@
 ::1 www.pooldealsus.com
 ::1 poole-emploi.fr
 ::1 www.poole-emploi.fr
+::1 poolfreunde.com
+::1 www.poolfreunde.com
 ::1 poolheaterpump.com
 ::1 www.poolheaterpump.com
 ::1 poolin.fr
@@ -530616,6 +530612,8 @@
 ::1 www.proer.my.id
 ::1 proestilo.eu
 ::1 www.proestilo.eu
+::1 prof-vet.com
+::1 www.prof-vet.com
 ::1 prof-zao.ru
 ::1 www.prof-zao.ru
 ::1 profabatex.tk
@@ -604936,8 +604934,6 @@
 ::1 www.sinanipend.ml
 ::1 sinanphenannarth.gq
 ::1 www.sinanphenannarth.gq
-::1 sinarbrand.com
-::1 www.sinarbrand.com
 ::1 sinarepocagar.ml
 ::1 www.sinarepocagar.ml
 ::1 sinastciricor.cf
@@ -631792,6 +631788,8 @@
 ::1 www.summerdaydayjoin.biz
 ::1 summerfamilysmonth.bar
 ::1 www.summerfamilysmonth.bar
+::1 summerhill.co
+::1 www.summerhill.co
 ::1 summerroomrocks.buzz
 ::1 www.summerroomrocks.buzz
 ::1 summersandalsdeals.shop
@@ -665950,8 +665948,6 @@
 ::1 www.tnl7jo5.tokyo
 ::1 tnlfut.bar
 ::1 www.tnlfut.bar
-::1 tnlinvesting.co
-::1 www.tnlinvesting.co
 ::1 tnlunn.bar
 ::1 www.tnlunn.bar
 ::1 tnm7d.rest
@@ -694942,8 +694938,6 @@
 ::1 www.utilisateurs-prime.fr
 ::1 utilisation-prime.fr
 ::1 www.utilisation-prime.fr
-::1 utilitech-anhaenger.com
-::1 www.utilitech-anhaenger.com
 ::1 utimconmaltmor.ga
 ::1 www.utimconmaltmor.ga
 ::1 utimxh.cyou
@@ -707258,8 +707252,6 @@
 ::1 www.viagra-cialis-kamagra.sk
 ::1 viagra-en-pharmacie.com
 ::1 www.viagra-en-pharmacie.com
-::1 viagra-shop.cz
-::1 www.viagra-shop.cz
 ::1 viagraeshop.sk
 ::1 www.viagraeshop.sk
 ::1 viagramed.fr
@@ -753326,8 +753318,6 @@
 ::1 www.xnjuko.tokyo
 ::1 xnjvop.shop
 ::1 www.xnjvop.shop
-::1 xnjxhhys.shop
-::1 www.xnjxhhys.shop
 ::1 xnjxxz.tokyo
 ::1 www.xnjxxz.tokyo
 ::1 xnkiex.bar
