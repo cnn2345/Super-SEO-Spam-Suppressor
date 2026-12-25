@@ -5486,8 +5486,6 @@
 0.0.0.0 www.1-coolzino.fr
 0.0.0.0 1-jj.xyz
 0.0.0.0 www.1-jj.xyz
-0.0.0.0 1-rx-shop.com
-0.0.0.0 www.1-rx-shop.com
 0.0.0.0 1-speaking.com
 0.0.0.0 www.1-speaking.com
 0.0.0.0 1-win.fr
@@ -24454,8 +24452,6 @@
 0.0.0.0 www.3r7xv77.work
 0.0.0.0 3r8oxgh.cyou
 0.0.0.0 www.3r8oxgh.cyou
-0.0.0.0 3racingparts.com
-0.0.0.0 www.3racingparts.com
 0.0.0.0 3ralegi.shop
 0.0.0.0 www.3ralegi.shop
 0.0.0.0 3rb7x2.cyou
@@ -64478,8 +64474,6 @@
 0.0.0.0 www.addifontotes.cf
 0.0.0.0 addimumocap.cf
 0.0.0.0 www.addimumocap.cf
-0.0.0.0 addinno-kauf.de
-0.0.0.0 www.addinno-kauf.de
 0.0.0.0 addisonhund.dk
 0.0.0.0 www.addisonhund.dk
 0.0.0.0 addisonlee.fr
@@ -105588,6 +105582,12 @@
 0.0.0.0 www.beconnected.xyz
 0.0.0.0 becontdom.gq
 0.0.0.0 www.becontdom.gq
+0.0.0.0 becoquin-app.fr
+0.0.0.0 www.becoquin-app.fr
+0.0.0.0 becoquin-connexion.fr
+0.0.0.0 www.becoquin-connexion.fr
+0.0.0.0 becoquin-france.fr
+0.0.0.0 www.becoquin-france.fr
 0.0.0.0 becorlovasi.tk
 0.0.0.0 www.becorlovasi.tk
 0.0.0.0 becourrepercia.ga
@@ -110198,6 +110198,8 @@
 0.0.0.0 www.bethekutskaposhe.gq
 0.0.0.0 bethelroadsweepers.buzz
 0.0.0.0 www.bethelroadsweepers.buzz
+0.0.0.0 bethere-app.fr
+0.0.0.0 www.bethere-app.fr
 0.0.0.0 bethesda.or.id
 0.0.0.0 www.bethesda.or.id
 0.0.0.0 bethinlepires.cf
@@ -126628,8 +126630,6 @@
 0.0.0.0 www.brennholzhof-marktzeuln.de
 0.0.0.0 brennholzkamin.de
 0.0.0.0 www.brennholzkamin.de
-0.0.0.0 brennholzkontorscharf.de
-0.0.0.0 www.brennholzkontorscharf.de
 0.0.0.0 brennholzmeister.de
 0.0.0.0 www.brennholzmeister.de
 0.0.0.0 brennholzmuscheid.com
@@ -137750,6 +137750,14 @@
 0.0.0.0 www.cam384hardcore.xyz
 0.0.0.0 cam388news.xyz
 0.0.0.0 www.cam388news.xyz
+0.0.0.0 cam4-francais.fr
+0.0.0.0 www.cam4-francais.fr
+0.0.0.0 cam4-france.fr
+0.0.0.0 www.cam4-france.fr
+0.0.0.0 cam4-gratuit.fr
+0.0.0.0 www.cam4-gratuit.fr
+0.0.0.0 cam4-live.fr
+0.0.0.0 www.cam4-live.fr
 0.0.0.0 cam418horny.xyz
 0.0.0.0 www.cam418horny.xyz
 0.0.0.0 cam4327free.xyz
@@ -152036,6 +152044,14 @@
 0.0.0.0 www.chatthephiseemo.tk
 0.0.0.0 chattraphetibo.ga
 0.0.0.0 www.chattraphetibo.ga
+0.0.0.0 chaturbate-francais.fr
+0.0.0.0 www.chaturbate-francais.fr
+0.0.0.0 chaturbate-france.fr
+0.0.0.0 www.chaturbate-france.fr
+0.0.0.0 chaturbate-gratuit.fr
+0.0.0.0 www.chaturbate-gratuit.fr
+0.0.0.0 chaturbate-live.fr
+0.0.0.0 www.chaturbate-live.fr
 0.0.0.0 chaturbate-porn.com
 0.0.0.0 www.chaturbate-porn.com
 0.0.0.0 chaturbate.re
@@ -175646,6 +175662,8 @@
 0.0.0.0 www.conzim.xyz
 0.0.0.0 conzopamoder.ga
 0.0.0.0 www.conzopamoder.ga
+0.0.0.0 coo-meet.fr
+0.0.0.0 www.coo-meet.fr
 0.0.0.0 coo2ms5.cyou
 0.0.0.0 www.coo2ms5.cyou
 0.0.0.0 cooac0h.tokyo
@@ -175904,6 +175922,12 @@
 0.0.0.0 www.coolzy.com
 0.0.0.0 coomcalllurorba.tk
 0.0.0.0 www.coomcalllurorba.tk
+0.0.0.0 coomeet-france.fr
+0.0.0.0 www.coomeet-france.fr
+0.0.0.0 coomeet-gratuit.fr
+0.0.0.0 www.coomeet-gratuit.fr
+0.0.0.0 coomeet-live.fr
+0.0.0.0 www.coomeet-live.fr
 0.0.0.0 coomenhospportio.cf
 0.0.0.0 www.coomenhospportio.cf
 0.0.0.0 coomicjarepdisc.gq
@@ -244840,8 +244864,6 @@
 0.0.0.0 www.ewi3llf.tokyo
 0.0.0.0 ewige-stadt-rom.info
 0.0.0.0 www.ewige-stadt-rom.info
-0.0.0.0 ewigerbund.org
-0.0.0.0 www.ewigerbund.org
 0.0.0.0 ewihfuu.cn
 0.0.0.0 www.ewihfuu.cn
 0.0.0.0 ewihymytyb.ml
@@ -265386,6 +265408,8 @@
 0.0.0.0 www.fortmeafnecheti.ga
 0.0.0.0 fortnamelachenpa.tk
 0.0.0.0 www.fortnamelachenpa.tk
+0.0.0.0 fortnite-france.fr
+0.0.0.0 www.fortnite-france.fr
 0.0.0.0 fortniteshop.ro
 0.0.0.0 www.fortniteshop.ro
 0.0.0.0 fortoitufimans.tk
@@ -280602,6 +280626,8 @@
 0.0.0.0 www.gedimaster.eu
 0.0.0.0 gedimat-france.fr
 0.0.0.0 www.gedimat-france.fr
+0.0.0.0 gedimats.fr
+0.0.0.0 www.gedimats.fr
 0.0.0.0 gedinorata.tk
 0.0.0.0 www.gedinorata.tk
 0.0.0.0 gedipdistcolu.ml
@@ -318702,6 +318728,8 @@
 0.0.0.0 www.historystylecultural.biz
 0.0.0.0 historyswhomfirsts.biz
 0.0.0.0 www.historyswhomfirsts.biz
+0.0.0.0 histovec-gov.fr
+0.0.0.0 www.histovec-gov.fr
 0.0.0.0 histovec-lbc.fr
 0.0.0.0 www.histovec-lbc.fr
 0.0.0.0 histphevirolin.tk
@@ -344620,6 +344648,8 @@
 0.0.0.0 www.insseriousdropstudy.biz
 0.0.0.0 insta-cams.fr
 0.0.0.0 www.insta-cams.fr
+0.0.0.0 insta-coquine.fr
+0.0.0.0 www.insta-coquine.fr
 0.0.0.0 insta-flirt-books2.com
 0.0.0.0 www.insta-flirt-books2.com
 0.0.0.0 insta-flirt-books3.com
@@ -344648,6 +344678,12 @@
 0.0.0.0 www.instacams-5.fr
 0.0.0.0 instacams-fr.fr
 0.0.0.0 www.instacams-fr.fr
+0.0.0.0 instacoquine-app.fr
+0.0.0.0 www.instacoquine-app.fr
+0.0.0.0 instacoquine-france.fr
+0.0.0.0 www.instacoquine-france.fr
+0.0.0.0 instacoquine.fr
+0.0.0.0 www.instacoquine.fr
 0.0.0.0 instacredit.xyz
 0.0.0.0 www.instacredit.xyz
 0.0.0.0 instaflirt-book1.com
@@ -351324,6 +351360,8 @@
 0.0.0.0 www.iwildcasinoonline.com
 0.0.0.0 iwinanob.ga
 0.0.0.0 www.iwinanob.ga
+0.0.0.0 iwinfortune.fr
+0.0.0.0 www.iwinfortune.fr
 0.0.0.0 iwitbv.tokyo
 0.0.0.0 www.iwitbv.tokyo
 0.0.0.0 iwitfrugimre.tk
@@ -363910,8 +363948,6 @@
 0.0.0.0 www.julianti.web.app
 0.0.0.0 juliapostunternehmensberatung.de
 0.0.0.0 www.juliapostunternehmensberatung.de
-0.0.0.0 julielektronik.de
-0.0.0.0 www.julielektronik.de
 0.0.0.0 julien-outlet.fr
 0.0.0.0 www.julien-outlet.fr
 0.0.0.0 julienfabre.info
@@ -403560,6 +403596,14 @@
 0.0.0.0 www.livehotmail.fr
 0.0.0.0 liveidc.cn
 0.0.0.0 www.liveidc.cn
+0.0.0.0 livejasmin-app.fr
+0.0.0.0 www.livejasmin-app.fr
+0.0.0.0 livejasmin-connexion.fr
+0.0.0.0 www.livejasmin-connexion.fr
+0.0.0.0 livejasmin-france.fr
+0.0.0.0 www.livejasmin-france.fr
+0.0.0.0 livejasmin-live.fr
+0.0.0.0 www.livejasmin-live.fr
 0.0.0.0 livekafali.tk
 0.0.0.0 www.livekafali.tk
 0.0.0.0 livekurs.ru
@@ -403670,8 +403714,6 @@
 0.0.0.0 www.livezfoot.fr
 0.0.0.0 livicy.xyz
 0.0.0.0 www.livicy.xyz
-0.0.0.0 liviele.com
-0.0.0.0 www.liviele.com
 0.0.0.0 livifisidisli.ga
 0.0.0.0 www.livifisidisli.ga
 0.0.0.0 livilcompfi.tk
@@ -425874,6 +425916,8 @@
 0.0.0.0 www.mcdo-fidelite.fr
 0.0.0.0 mcdo-roue.fr
 0.0.0.0 www.mcdo-roue.fr
+0.0.0.0 mcdo-sc.fr
+0.0.0.0 www.mcdo-sc.fr
 0.0.0.0 mcdonads.fr
 0.0.0.0 www.mcdonads.fr
 0.0.0.0 mcdonalds-donneescorporate.fr
@@ -467074,6 +467118,8 @@
 0.0.0.0 www.nikejordan.fr
 0.0.0.0 nikel-service-rhone-alpes.fr
 0.0.0.0 www.nikel-service-rhone-alpes.fr
+0.0.0.0 nikelo.fr
+0.0.0.0 www.nikelo.fr
 0.0.0.0 nikenetpdowngems.ga
 0.0.0.0 www.nikenetpdowngems.ga
 0.0.0.0 nikennpubsudi.ml
@@ -476456,6 +476502,8 @@
 0.0.0.0 www.nutzrestocalditan.cf
 0.0.0.0 nutzrubefwocovak.cf
 0.0.0.0 www.nutzrubefwocovak.cf
+0.0.0.0 nuubu.com
+0.0.0.0 www.nuubu.com
 0.0.0.0 nuujz3w.work
 0.0.0.0 www.nuujz3w.work
 0.0.0.0 nuulh2.cyou
@@ -487522,6 +487570,8 @@
 0.0.0.0 www.onlyspins-en-ligne.fr
 0.0.0.0 onlyspins-enligne.fr
 0.0.0.0 www.onlyspins-enligne.fr
+0.0.0.0 onlyspins-fr.fr
+0.0.0.0 www.onlyspins-fr.fr
 0.0.0.0 onlyspins-francais.fr
 0.0.0.0 www.onlyspins-francais.fr
 0.0.0.0 onlyspins-france.fr
@@ -487534,6 +487584,8 @@
 0.0.0.0 www.onlyspins1.fr
 0.0.0.0 onlyspins2.fr
 0.0.0.0 www.onlyspins2.fr
+0.0.0.0 onlyspins7.fr
+0.0.0.0 www.onlyspins7.fr
 0.0.0.0 onlyspinscasino-fr.fr
 0.0.0.0 www.onlyspinscasino-fr.fr
 0.0.0.0 onlyspinscassino-fr.fr
@@ -521162,6 +521214,8 @@
 0.0.0.0 www.poncballnirotreapar.ga
 0.0.0.0 poncevibabbnocor.ga
 0.0.0.0 www.poncevibabbnocor.ga
+0.0.0.0 ponchos-bebe.fr
+0.0.0.0 www.ponchos-bebe.fr
 0.0.0.0 ponchos-homme.fr
 0.0.0.0 www.ponchos-homme.fr
 0.0.0.0 poncpeh.rest
@@ -585028,6 +585082,8 @@
 0.0.0.0 www.sagelistphoba.ml
 0.0.0.0 sagema.biz
 0.0.0.0 www.sagema.biz
+0.0.0.0 sagemaster.io
+0.0.0.0 www.sagemaster.io
 0.0.0.0 sagethidapen.gq
 0.0.0.0 www.sagethidapen.gq
 0.0.0.0 sagetsadar.web.app
@@ -587334,6 +587390,8 @@
 0.0.0.0 www.santolocode.de
 0.0.0.0 santony.nl
 0.0.0.0 www.santony.nl
+0.0.0.0 santorinicasa.com
+0.0.0.0 www.santorinicasa.com
 0.0.0.0 santrarero.tk
 0.0.0.0 www.santrarero.tk
 0.0.0.0 santthepbelato.ga
@@ -627934,6 +627992,12 @@
 0.0.0.0 www.strip4a.live
 0.0.0.0 strip4bus.us
 0.0.0.0 www.strip4bus.us
+0.0.0.0 stripchat-francais.fr
+0.0.0.0 www.stripchat-francais.fr
+0.0.0.0 stripchat-france.fr
+0.0.0.0 www.stripchat-france.fr
+0.0.0.0 stripchat-live.fr
+0.0.0.0 www.stripchat-live.fr
 0.0.0.0 stripchat.re
 0.0.0.0 www.stripchat.re
 0.0.0.0 stripeybeadings.monster
@@ -635620,8 +635684,6 @@
 0.0.0.0 www.swiss4win-casino.fr
 0.0.0.0 swissalpha.io
 0.0.0.0 www.swissalpha.io
-0.0.0.0 swissborg.com-prime.app
-0.0.0.0 www.swissborg.com-prime.app
 0.0.0.0 swisscorummanagement.com
 0.0.0.0 www.swisscorummanagement.com
 0.0.0.0 swisse-pro.fr
@@ -653368,8 +653430,6 @@
 0.0.0.0 www.the-biggest-prize8.life
 0.0.0.0 the-biggest-prize9.life
 0.0.0.0 www.the-biggest-prize9.life
-0.0.0.0 the-bitcoin-bank.com
-0.0.0.0 www.the-bitcoin-bank.com
 0.0.0.0 the-car-glass.fr
 0.0.0.0 www.the-car-glass.fr
 0.0.0.0 the-cuties.com
@@ -743810,8 +743870,6 @@
 0.0.0.0 www.wwmjlx.tokyo
 0.0.0.0 wwmkfo.tokyo
 0.0.0.0 www.wwmkfo.tokyo
-0.0.0.0 wwmode.de
-0.0.0.0 www.wwmode.de
 0.0.0.0 wwmque.bar
 0.0.0.0 www.wwmque.bar
 0.0.0.0 wwmwvh.bar
@@ -751054,6 +751112,14 @@
 0.0.0.0 www.xloowjt.rest
 0.0.0.0 xlotcoxd.tokyo
 0.0.0.0 www.xlotcoxd.tokyo
+0.0.0.0 xlovecam-app.fr
+0.0.0.0 www.xlovecam-app.fr
+0.0.0.0 xlovecam-france.fr
+0.0.0.0 www.xlovecam-france.fr
+0.0.0.0 xlovecam-gratuit.fr
+0.0.0.0 www.xlovecam-gratuit.fr
+0.0.0.0 xlovecam-live.fr
+0.0.0.0 www.xlovecam-live.fr
 0.0.0.0 xlp6su.cyou
 0.0.0.0 www.xlp6su.cyou
 0.0.0.0 xlpacv.rest

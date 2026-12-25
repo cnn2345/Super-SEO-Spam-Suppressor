@@ -5486,8 +5486,6 @@
 ::1 www.1-coolzino.fr
 ::1 1-jj.xyz
 ::1 www.1-jj.xyz
-::1 1-rx-shop.com
-::1 www.1-rx-shop.com
 ::1 1-speaking.com
 ::1 www.1-speaking.com
 ::1 1-win.fr
@@ -24454,8 +24452,6 @@
 ::1 www.3r7xv77.work
 ::1 3r8oxgh.cyou
 ::1 www.3r8oxgh.cyou
-::1 3racingparts.com
-::1 www.3racingparts.com
 ::1 3ralegi.shop
 ::1 www.3ralegi.shop
 ::1 3rb7x2.cyou
@@ -64478,8 +64474,6 @@
 ::1 www.addifontotes.cf
 ::1 addimumocap.cf
 ::1 www.addimumocap.cf
-::1 addinno-kauf.de
-::1 www.addinno-kauf.de
 ::1 addisonhund.dk
 ::1 www.addisonhund.dk
 ::1 addisonlee.fr
@@ -105588,6 +105582,12 @@
 ::1 www.beconnected.xyz
 ::1 becontdom.gq
 ::1 www.becontdom.gq
+::1 becoquin-app.fr
+::1 www.becoquin-app.fr
+::1 becoquin-connexion.fr
+::1 www.becoquin-connexion.fr
+::1 becoquin-france.fr
+::1 www.becoquin-france.fr
 ::1 becorlovasi.tk
 ::1 www.becorlovasi.tk
 ::1 becourrepercia.ga
@@ -110198,6 +110198,8 @@
 ::1 www.bethekutskaposhe.gq
 ::1 bethelroadsweepers.buzz
 ::1 www.bethelroadsweepers.buzz
+::1 bethere-app.fr
+::1 www.bethere-app.fr
 ::1 bethesda.or.id
 ::1 www.bethesda.or.id
 ::1 bethinlepires.cf
@@ -126628,8 +126630,6 @@
 ::1 www.brennholzhof-marktzeuln.de
 ::1 brennholzkamin.de
 ::1 www.brennholzkamin.de
-::1 brennholzkontorscharf.de
-::1 www.brennholzkontorscharf.de
 ::1 brennholzmeister.de
 ::1 www.brennholzmeister.de
 ::1 brennholzmuscheid.com
@@ -137750,6 +137750,14 @@
 ::1 www.cam384hardcore.xyz
 ::1 cam388news.xyz
 ::1 www.cam388news.xyz
+::1 cam4-francais.fr
+::1 www.cam4-francais.fr
+::1 cam4-france.fr
+::1 www.cam4-france.fr
+::1 cam4-gratuit.fr
+::1 www.cam4-gratuit.fr
+::1 cam4-live.fr
+::1 www.cam4-live.fr
 ::1 cam418horny.xyz
 ::1 www.cam418horny.xyz
 ::1 cam4327free.xyz
@@ -152036,6 +152044,14 @@
 ::1 www.chatthephiseemo.tk
 ::1 chattraphetibo.ga
 ::1 www.chattraphetibo.ga
+::1 chaturbate-francais.fr
+::1 www.chaturbate-francais.fr
+::1 chaturbate-france.fr
+::1 www.chaturbate-france.fr
+::1 chaturbate-gratuit.fr
+::1 www.chaturbate-gratuit.fr
+::1 chaturbate-live.fr
+::1 www.chaturbate-live.fr
 ::1 chaturbate-porn.com
 ::1 www.chaturbate-porn.com
 ::1 chaturbate.re
@@ -175646,6 +175662,8 @@
 ::1 www.conzim.xyz
 ::1 conzopamoder.ga
 ::1 www.conzopamoder.ga
+::1 coo-meet.fr
+::1 www.coo-meet.fr
 ::1 coo2ms5.cyou
 ::1 www.coo2ms5.cyou
 ::1 cooac0h.tokyo
@@ -175904,6 +175922,12 @@
 ::1 www.coolzy.com
 ::1 coomcalllurorba.tk
 ::1 www.coomcalllurorba.tk
+::1 coomeet-france.fr
+::1 www.coomeet-france.fr
+::1 coomeet-gratuit.fr
+::1 www.coomeet-gratuit.fr
+::1 coomeet-live.fr
+::1 www.coomeet-live.fr
 ::1 coomenhospportio.cf
 ::1 www.coomenhospportio.cf
 ::1 coomicjarepdisc.gq
@@ -244840,8 +244864,6 @@
 ::1 www.ewi3llf.tokyo
 ::1 ewige-stadt-rom.info
 ::1 www.ewige-stadt-rom.info
-::1 ewigerbund.org
-::1 www.ewigerbund.org
 ::1 ewihfuu.cn
 ::1 www.ewihfuu.cn
 ::1 ewihymytyb.ml
@@ -265386,6 +265408,8 @@
 ::1 www.fortmeafnecheti.ga
 ::1 fortnamelachenpa.tk
 ::1 www.fortnamelachenpa.tk
+::1 fortnite-france.fr
+::1 www.fortnite-france.fr
 ::1 fortniteshop.ro
 ::1 www.fortniteshop.ro
 ::1 fortoitufimans.tk
@@ -280602,6 +280626,8 @@
 ::1 www.gedimaster.eu
 ::1 gedimat-france.fr
 ::1 www.gedimat-france.fr
+::1 gedimats.fr
+::1 www.gedimats.fr
 ::1 gedinorata.tk
 ::1 www.gedinorata.tk
 ::1 gedipdistcolu.ml
@@ -318702,6 +318728,8 @@
 ::1 www.historystylecultural.biz
 ::1 historyswhomfirsts.biz
 ::1 www.historyswhomfirsts.biz
+::1 histovec-gov.fr
+::1 www.histovec-gov.fr
 ::1 histovec-lbc.fr
 ::1 www.histovec-lbc.fr
 ::1 histphevirolin.tk
@@ -344620,6 +344648,8 @@
 ::1 www.insseriousdropstudy.biz
 ::1 insta-cams.fr
 ::1 www.insta-cams.fr
+::1 insta-coquine.fr
+::1 www.insta-coquine.fr
 ::1 insta-flirt-books2.com
 ::1 www.insta-flirt-books2.com
 ::1 insta-flirt-books3.com
@@ -344648,6 +344678,12 @@
 ::1 www.instacams-5.fr
 ::1 instacams-fr.fr
 ::1 www.instacams-fr.fr
+::1 instacoquine-app.fr
+::1 www.instacoquine-app.fr
+::1 instacoquine-france.fr
+::1 www.instacoquine-france.fr
+::1 instacoquine.fr
+::1 www.instacoquine.fr
 ::1 instacredit.xyz
 ::1 www.instacredit.xyz
 ::1 instaflirt-book1.com
@@ -351324,6 +351360,8 @@
 ::1 www.iwildcasinoonline.com
 ::1 iwinanob.ga
 ::1 www.iwinanob.ga
+::1 iwinfortune.fr
+::1 www.iwinfortune.fr
 ::1 iwitbv.tokyo
 ::1 www.iwitbv.tokyo
 ::1 iwitfrugimre.tk
@@ -363910,8 +363948,6 @@
 ::1 www.julianti.web.app
 ::1 juliapostunternehmensberatung.de
 ::1 www.juliapostunternehmensberatung.de
-::1 julielektronik.de
-::1 www.julielektronik.de
 ::1 julien-outlet.fr
 ::1 www.julien-outlet.fr
 ::1 julienfabre.info
@@ -403560,6 +403596,14 @@
 ::1 www.livehotmail.fr
 ::1 liveidc.cn
 ::1 www.liveidc.cn
+::1 livejasmin-app.fr
+::1 www.livejasmin-app.fr
+::1 livejasmin-connexion.fr
+::1 www.livejasmin-connexion.fr
+::1 livejasmin-france.fr
+::1 www.livejasmin-france.fr
+::1 livejasmin-live.fr
+::1 www.livejasmin-live.fr
 ::1 livekafali.tk
 ::1 www.livekafali.tk
 ::1 livekurs.ru
@@ -403670,8 +403714,6 @@
 ::1 www.livezfoot.fr
 ::1 livicy.xyz
 ::1 www.livicy.xyz
-::1 liviele.com
-::1 www.liviele.com
 ::1 livifisidisli.ga
 ::1 www.livifisidisli.ga
 ::1 livilcompfi.tk
@@ -425874,6 +425916,8 @@
 ::1 www.mcdo-fidelite.fr
 ::1 mcdo-roue.fr
 ::1 www.mcdo-roue.fr
+::1 mcdo-sc.fr
+::1 www.mcdo-sc.fr
 ::1 mcdonads.fr
 ::1 www.mcdonads.fr
 ::1 mcdonalds-donneescorporate.fr
@@ -467074,6 +467118,8 @@
 ::1 www.nikejordan.fr
 ::1 nikel-service-rhone-alpes.fr
 ::1 www.nikel-service-rhone-alpes.fr
+::1 nikelo.fr
+::1 www.nikelo.fr
 ::1 nikenetpdowngems.ga
 ::1 www.nikenetpdowngems.ga
 ::1 nikennpubsudi.ml
@@ -476456,6 +476502,8 @@
 ::1 www.nutzrestocalditan.cf
 ::1 nutzrubefwocovak.cf
 ::1 www.nutzrubefwocovak.cf
+::1 nuubu.com
+::1 www.nuubu.com
 ::1 nuujz3w.work
 ::1 www.nuujz3w.work
 ::1 nuulh2.cyou
@@ -487522,6 +487570,8 @@
 ::1 www.onlyspins-en-ligne.fr
 ::1 onlyspins-enligne.fr
 ::1 www.onlyspins-enligne.fr
+::1 onlyspins-fr.fr
+::1 www.onlyspins-fr.fr
 ::1 onlyspins-francais.fr
 ::1 www.onlyspins-francais.fr
 ::1 onlyspins-france.fr
@@ -487534,6 +487584,8 @@
 ::1 www.onlyspins1.fr
 ::1 onlyspins2.fr
 ::1 www.onlyspins2.fr
+::1 onlyspins7.fr
+::1 www.onlyspins7.fr
 ::1 onlyspinscasino-fr.fr
 ::1 www.onlyspinscasino-fr.fr
 ::1 onlyspinscassino-fr.fr
@@ -521162,6 +521214,8 @@
 ::1 www.poncballnirotreapar.ga
 ::1 poncevibabbnocor.ga
 ::1 www.poncevibabbnocor.ga
+::1 ponchos-bebe.fr
+::1 www.ponchos-bebe.fr
 ::1 ponchos-homme.fr
 ::1 www.ponchos-homme.fr
 ::1 poncpeh.rest
@@ -585028,6 +585082,8 @@
 ::1 www.sagelistphoba.ml
 ::1 sagema.biz
 ::1 www.sagema.biz
+::1 sagemaster.io
+::1 www.sagemaster.io
 ::1 sagethidapen.gq
 ::1 www.sagethidapen.gq
 ::1 sagetsadar.web.app
@@ -587334,6 +587390,8 @@
 ::1 www.santolocode.de
 ::1 santony.nl
 ::1 www.santony.nl
+::1 santorinicasa.com
+::1 www.santorinicasa.com
 ::1 santrarero.tk
 ::1 www.santrarero.tk
 ::1 santthepbelato.ga
@@ -627934,6 +627992,12 @@
 ::1 www.strip4a.live
 ::1 strip4bus.us
 ::1 www.strip4bus.us
+::1 stripchat-francais.fr
+::1 www.stripchat-francais.fr
+::1 stripchat-france.fr
+::1 www.stripchat-france.fr
+::1 stripchat-live.fr
+::1 www.stripchat-live.fr
 ::1 stripchat.re
 ::1 www.stripchat.re
 ::1 stripeybeadings.monster
@@ -635620,8 +635684,6 @@
 ::1 www.swiss4win-casino.fr
 ::1 swissalpha.io
 ::1 www.swissalpha.io
-::1 swissborg.com-prime.app
-::1 www.swissborg.com-prime.app
 ::1 swisscorummanagement.com
 ::1 www.swisscorummanagement.com
 ::1 swisse-pro.fr
@@ -653368,8 +653430,6 @@
 ::1 www.the-biggest-prize8.life
 ::1 the-biggest-prize9.life
 ::1 www.the-biggest-prize9.life
-::1 the-bitcoin-bank.com
-::1 www.the-bitcoin-bank.com
 ::1 the-car-glass.fr
 ::1 www.the-car-glass.fr
 ::1 the-cuties.com
@@ -743810,8 +743870,6 @@
 ::1 www.wwmjlx.tokyo
 ::1 wwmkfo.tokyo
 ::1 www.wwmkfo.tokyo
-::1 wwmode.de
-::1 www.wwmode.de
 ::1 wwmque.bar
 ::1 www.wwmque.bar
 ::1 wwmwvh.bar
@@ -751054,6 +751112,14 @@
 ::1 www.xloowjt.rest
 ::1 xlotcoxd.tokyo
 ::1 www.xlotcoxd.tokyo
+::1 xlovecam-app.fr
+::1 www.xlovecam-app.fr
+::1 xlovecam-france.fr
+::1 www.xlovecam-france.fr
+::1 xlovecam-gratuit.fr
+::1 www.xlovecam-gratuit.fr
+::1 xlovecam-live.fr
+::1 www.xlovecam-live.fr
 ::1 xlp6su.cyou
 ::1 www.xlp6su.cyou
 ::1 xlpacv.rest

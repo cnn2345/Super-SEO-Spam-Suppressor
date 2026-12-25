@@ -2745,7 +2745,6 @@
 ||1-class-sexshop.dk^$document
 ||1-coolzino.fr^$document
 ||1-jj.xyz^$document
-||1-rx-shop.com^$document
 ||1-speaking.com^$document
 ||1-win.fr^$document
 ||1-wins.fr^$document
@@ -12229,7 +12228,6 @@
 ||3r78fk.tokyo^$document
 ||3r7xv77.work^$document
 ||3r8oxgh.cyou^$document
-||3racingparts.com^$document
 ||3ralegi.shop^$document
 ||3rb7x2.cyou^$document
 ||3rd76k.shop^$document
@@ -32241,7 +32239,6 @@
 ||addideslanakin.gq^$document
 ||addifontotes.cf^$document
 ||addimumocap.cf^$document
-||addinno-kauf.de^$document
 ||addisonhund.dk^$document
 ||addisonlee.fr^$document
 ||addisymbiowal.tk^$document
@@ -52796,6 +52793,9 @@
 ||becongpostsig.tk^$document
 ||beconnected.xyz^$document
 ||becontdom.gq^$document
+||becoquin-app.fr^$document
+||becoquin-connexion.fr^$document
+||becoquin-france.fr^$document
 ||becorlovasi.tk^$document
 ||becourrepercia.ga^$document
 ||becovesi.web.app^$document
@@ -55101,6 +55101,7 @@
 ||bethehero.fr^$document
 ||bethekutskaposhe.gq^$document
 ||bethelroadsweepers.buzz^$document
+||bethere-app.fr^$document
 ||bethesda.or.id^$document
 ||bethinlepires.cf^$document
 ||bethsapepelro.ga^$document
@@ -63316,7 +63317,6 @@
 ||brennholzhochwald-de.com^$document
 ||brennholzhof-marktzeuln.de^$document
 ||brennholzkamin.de^$document
-||brennholzkontorscharf.de^$document
 ||brennholzmeister.de^$document
 ||brennholzmuscheid.com^$document
 ||brennholzrupp.de^$document
@@ -68877,6 +68877,10 @@
 ||cam3400mov.xyz^$document
 ||cam384hardcore.xyz^$document
 ||cam388news.xyz^$document
+||cam4-francais.fr^$document
+||cam4-france.fr^$document
+||cam4-gratuit.fr^$document
+||cam4-live.fr^$document
 ||cam418horny.xyz^$document
 ||cam4327free.xyz^$document
 ||cam485porn.xyz^$document
@@ -76020,6 +76024,10 @@
 ||chatsmenfiruco.tk^$document
 ||chatthephiseemo.tk^$document
 ||chattraphetibo.ga^$document
+||chaturbate-francais.fr^$document
+||chaturbate-france.fr^$document
+||chaturbate-gratuit.fr^$document
+||chaturbate-live.fr^$document
 ||chaturbate-porn.com^$document
 ||chaturbate.re^$document
 ||chatwatugel.tk^$document
@@ -87825,6 +87833,7 @@
 ||conzileseldocktis.ga^$document
 ||conzim.xyz^$document
 ||conzopamoder.ga^$document
+||coo-meet.fr^$document
 ||coo2ms5.cyou^$document
 ||cooac0h.tokyo^$document
 ||cooberdistlecto.ml^$document
@@ -87954,6 +87963,9 @@
 ||coolzinoscasino.fr^$document
 ||coolzy.com^$document
 ||coomcalllurorba.tk^$document
+||coomeet-france.fr^$document
+||coomeet-gratuit.fr^$document
+||coomeet-live.fr^$document
 ||coomenhospportio.cf^$document
 ||coomicjarepdisc.gq^$document
 ||coomitphirylu.tk^$document
@@ -122422,7 +122434,6 @@
 ||ewi2r.bar^$document
 ||ewi3llf.tokyo^$document
 ||ewige-stadt-rom.info^$document
-||ewigerbund.org^$document
 ||ewihfuu.cn^$document
 ||ewihymytyb.ml^$document
 ||ewimalpopti.cf^$document
@@ -132695,6 +132706,7 @@
 ||fortmalilidansa.tk^$document
 ||fortmeafnecheti.ga^$document
 ||fortnamelachenpa.tk^$document
+||fortnite-france.fr^$document
 ||fortniteshop.ro^$document
 ||fortoitufimans.tk^$document
 ||forton.biz.id^$document
@@ -140303,6 +140315,7 @@
 ||gedifmoovi.cf^$document
 ||gedimaster.eu^$document
 ||gedimat-france.fr^$document
+||gedimats.fr^$document
 ||gedinorata.tk^$document
 ||gedipdistcolu.ml^$document
 ||gedipescartcircthen.tk^$document
@@ -159353,6 +159366,7 @@
 ||historystatefears.bar^$document
 ||historystylecultural.biz^$document
 ||historyswhomfirsts.biz^$document
+||histovec-gov.fr^$document
 ||histovec-lbc.fr^$document
 ||histphevirolin.tk^$document
 ||histrethesasu.tk^$document
@@ -172312,6 +172326,7 @@
 ||inssee.fr^$document
 ||insseriousdropstudy.biz^$document
 ||insta-cams.fr^$document
+||insta-coquine.fr^$document
 ||insta-flirt-books2.com^$document
 ||insta-flirt-books3.com^$document
 ||insta-localhookup4.com^$document
@@ -172326,6 +172341,9 @@
 ||instabook.fr^$document
 ||instacams-5.fr^$document
 ||instacams-fr.fr^$document
+||instacoquine-app.fr^$document
+||instacoquine-france.fr^$document
+||instacoquine.fr^$document
 ||instacredit.xyz^$document
 ||instaflirt-book1.com^$document
 ||instagam.fr^$document
@@ -175664,6 +175682,7 @@
 ||iwildcasino.fr^$document
 ||iwildcasinoonline.com^$document
 ||iwinanob.ga^$document
+||iwinfortune.fr^$document
 ||iwitbv.tokyo^$document
 ||iwitfrugimre.tk^$document
 ||iwizifiqeg.ml^$document
@@ -181957,7 +181976,6 @@
 ||julianne.xyz^$document
 ||julianti.web.app^$document
 ||juliapostunternehmensberatung.de^$document
-||julielektronik.de^$document
 ||julien-outlet.fr^$document
 ||julienfabre.info^$document
 ||juliet-johnson5290.web.app^$document
@@ -201782,6 +201800,10 @@
 ||livefilestore.cn^$document
 ||livehotmail.fr^$document
 ||liveidc.cn^$document
+||livejasmin-app.fr^$document
+||livejasmin-connexion.fr^$document
+||livejasmin-france.fr^$document
+||livejasmin-live.fr^$document
 ||livekafali.tk^$document
 ||livekurs.ru^$document
 ||livelearnloveleave.com^$document
@@ -201837,7 +201859,6 @@
 ||liveyoutube.fr^$document
 ||livezfoot.fr^$document
 ||livicy.xyz^$document
-||liviele.com^$document
 ||livifisidisli.ga^$document
 ||livilcompfi.tk^$document
 ||livilla.ee^$document
@@ -212939,6 +212960,7 @@
 ||mcdmebm.bar^$document
 ||mcdo-fidelite.fr^$document
 ||mcdo-roue.fr^$document
+||mcdo-sc.fr^$document
 ||mcdonads.fr^$document
 ||mcdonalds-donneescorporate.fr^$document
 ||mcdonalds-livraison.fr^$document
@@ -233539,6 +233561,7 @@
 ||nikeinsuomi.com^$document
 ||nikejordan.fr^$document
 ||nikel-service-rhone-alpes.fr^$document
+||nikelo.fr^$document
 ||nikenetpdowngems.ga^$document
 ||nikennpubsudi.ml^$document
 ||nikeofficial.fr^$document
@@ -238230,6 +238253,7 @@
 ||nutzholz.com^$document
 ||nutzrestocalditan.cf^$document
 ||nutzrubefwocovak.cf^$document
+||nuubu.com^$document
 ||nuujz3w.work^$document
 ||nuulh2.cyou^$document
 ||nuumericable.fr^$document
@@ -243763,12 +243787,14 @@
 ||onlyspins-casinos.fr^$document
 ||onlyspins-en-ligne.fr^$document
 ||onlyspins-enligne.fr^$document
+||onlyspins-fr.fr^$document
 ||onlyspins-francais.fr^$document
 ||onlyspins-france.fr^$document
 ||onlyspins-officiel.fr^$document
 ||onlyspins.fr^$document
 ||onlyspins1.fr^$document
 ||onlyspins2.fr^$document
+||onlyspins7.fr^$document
 ||onlyspinscasino-fr.fr^$document
 ||onlyspinscassino-fr.fr^$document
 ||onlyspinsfr.fr^$document
@@ -260583,6 +260609,7 @@
 ||poncacitlys.cf^$document
 ||poncballnirotreapar.ga^$document
 ||poncevibabbnocor.ga^$document
+||ponchos-bebe.fr^$document
 ||ponchos-homme.fr^$document
 ||poncpeh.rest^$document
 ||poncwattverquectur.tk^$document
@@ -292516,6 +292543,7 @@
 ||sagefr.fr^$document
 ||sagelistphoba.ml^$document
 ||sagema.biz^$document
+||sagemaster.io^$document
 ||sagethidapen.gq^$document
 ||sagetsadar.web.app^$document
 ||sagevevo.gq^$document
@@ -293669,6 +293697,7 @@
 ||santlasikala.ga^$document
 ||santolocode.de^$document
 ||santony.nl^$document
+||santorinicasa.com^$document
 ||santrarero.tk^$document
 ||santthepbelato.ga^$document
 ||santwingbertcar.gq^$document
@@ -313969,6 +313998,9 @@
 ||strip-spoker-gratuit.fr^$document
 ||strip4a.live^$document
 ||strip4bus.us^$document
+||stripchat-francais.fr^$document
+||stripchat-france.fr^$document
+||stripchat-live.fr^$document
 ||stripchat.re^$document
 ||stripeybeadings.monster^$document
 ||strips7q.info^$document
@@ -317812,7 +317844,6 @@
 ||swispearlprovosamaph.tk^$document
 ||swiss4win-casino.fr^$document
 ||swissalpha.io^$document
-||swissborg.com-prime.app^$document
 ||swisscorummanagement.com^$document
 ||swisse-pro.fr^$document
 ||swissedgponbipyt.gq^$document
@@ -326686,7 +326717,6 @@
 ||the-biggest-prize7.life^$document
 ||the-biggest-prize8.life^$document
 ||the-biggest-prize9.life^$document
-||the-bitcoin-bank.com^$document
 ||the-car-glass.fr^$document
 ||the-cuties.com^$document
 ||the-ethereumcode-pro.com^$document
@@ -371907,7 +371937,6 @@
 ||wwmha.xyz^$document
 ||wwmjlx.tokyo^$document
 ||wwmkfo.tokyo^$document
-||wwmode.de^$document
 ||wwmque.bar^$document
 ||wwmwvh.bar^$document
 ||wwnfak.shop^$document
@@ -375529,6 +375558,10 @@
 ||xlolorg.xyz^$document
 ||xloowjt.rest^$document
 ||xlotcoxd.tokyo^$document
+||xlovecam-app.fr^$document
+||xlovecam-france.fr^$document
+||xlovecam-gratuit.fr^$document
+||xlovecam-live.fr^$document
 ||xlp6su.cyou^$document
 ||xlpacv.rest^$document
 ||xlpayc.rest^$document
