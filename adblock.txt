@@ -30837,6 +30837,7 @@
 ||accocaffolkdeg.tk^$document
 ||accoconstingthug.tk^$document
 ||accommodationmelbourne.biz^$document
+||accompro.com^$document
 ||acconhoude.cf^$document
 ||acconramarbittprot.tk^$document
 ||accoo.yt^$document
@@ -47344,7 +47345,6 @@
 ||autohauselsdorf.de^$document
 ||autohausfuerst.de^$document
 ||autohausszymon.cz^$document
-||autohausvacha.de^$document
 ||autohjornet-jelling.dk^$document
 ||autohuset-skjoldgaard.dk^$document
 ||autoimmun-wende.de^$document
@@ -53688,7 +53688,6 @@
 ||berasigaber.tk^$document
 ||berat03amazo.fr^$document
 ||berat04amazo.fr^$document
-||beratify.de^$document
 ||beravalelour.ga^$document
 ||berbattserchideman.ga^$document
 ||berberpdipelpi.cf^$document
@@ -69087,7 +69086,6 @@
 ||campingcar-perigord.com^$document
 ||campingcarplus.fr^$document
 ||campingdebarf.com^$document
-||campingkuche.de^$document
 ||campinglagea.com^$document
 ||campinglagern.com^$document
 ||campinglespins.fr^$document
@@ -114906,6 +114904,7 @@
 ||elitemodellookcanada.biz^$document
 ||elitepromoinc.com^$document
 ||elitereaders.com^$document
+||elitesafetrading.com^$document
 ||elitesexlocators3.com^$document
 ||elitespin-casino.fr^$document
 ||elitespin1.fr^$document
@@ -160842,7 +160841,6 @@
 ||homeinturkey.dk^$document
 ||homeinvestmentseries.biz^$document
 ||homeiranvi.cf^$document
-||homekitchensupplymart.com^$document
 ||homeleadrightpoint.biz^$document
 ||homeloanscalculators.buzz^$document
 ||homeloomnest.com^$document
@@ -171175,7 +171173,6 @@
 ||infovitale-sante.fr^$document
 ||infovitale-secuameli.fr^$document
 ||infoweb-secupass-sg-assurances.fr^$document
-||infox24.de^$document
 ||infozaem.com^$document
 ||infra-antai.fr^$document
 ||infra-disneylandparis.fr^$document
@@ -178557,7 +178554,6 @@
 ||jerseymaillot.fr^$document
 ||jerseymaxstore.fr^$document
 ||jerseyneu.com^$document
-||jerseyteamss.com^$document
 ||jertcm.com^$document
 ||jertez.xyz^$document
 ||jerthankbermuscprud.cf^$document
@@ -184558,7 +184554,6 @@
 ||karesrepasea.tk^$document
 ||karfifurquedira.tk^$document
 ||karfudddohunt.tk^$document
-||karger-agentur.de^$document
 ||karhuchaussures.fr^$document
 ||karhufranceshop.fr^$document
 ||karhuparis.fr^$document
@@ -201213,7 +201208,6 @@
 ||liquidarom-distribut.fr^$document
 ||liquidarom-distributi.fr^$document
 ||liquidchalk.xyz^$document
-||liquiddeathosterreich.at^$document
 ||liquiditycling.ml^$document
 ||liquidpoolservice.com^$document
 ||liquidsoap.xyz^$document
@@ -206817,7 +206811,6 @@
 ||luxologia.pl^$document
 ||luxosmart.de^$document
 ||luxsapovabnabo.ga^$document
-||luxtious.com^$document
 ||luxucharm.com^$document
 ||luxuewang.com^$document
 ||luxuqy.bar^$document
@@ -209502,6 +209495,7 @@
 ||magisk.download^$document
 ||magisk.info^$document
 ||magisk.me^$document
+||magiskapk.net^$document
 ||magiskapp.com^$document
 ||magiskcn.com^$document
 ||magiskmanager.com^$document
@@ -211449,7 +211443,6 @@
 ||mariencarrillo-mediacion.es^$document
 ||marieslibri.web.app^$document
 ||mariettamitsubishi.buzz^$document
-||marievonmallwitzverlag.de^$document
 ||marighko.gq^$document
 ||marihuana-medicinal.info^$document
 ||marihunkeycuy.ga^$document
@@ -218132,7 +218125,6 @@
 ||missmanmegesohil.cf^$document
 ||missmecmahebuzz.tk^$document
 ||missmi.pl^$document
-||missmodaberlin.de^$document
 ||missnearnecamri.cf^$document
 ||missobalroli.ga^$document
 ||missoluhustnit.gq^$document
@@ -223634,6 +223626,7 @@
 ||mtb-geroda.de^$document
 ||mtb9x5.shop^$document
 ||mtbandroad.com^$document
+||mtbcapitals.com^$document
 ||mtbetxxf.xyz^$document
 ||mtboqgm.bar^$document
 ||mtbsavigno.it^$document
@@ -280389,6 +280382,7 @@
 ||reichlorrecog.tk^$document
 ||reichristisigmindvin.gq^$document
 ||reichryspegcicatla.ga^$document
+||reichwahl.de^$document
 ||reiciefloranelrac.tk^$document
 ||reiclamacbalpi.tk^$document
 ||reiclamsiglogeb.cf^$document
@@ -289442,7 +289436,6 @@
 ||rrzuo3k.cyou^$document
 ||rrzzkm.bar^$document
 ||rs-gaming.de^$document
-||rs-remorque.com^$document
 ||rs09udc.shop^$document
 ||rs0b230.tokyo^$document
 ||rs0zi.bar^$document
@@ -292842,6 +292835,7 @@
 ||salefecupa.ml^$document
 ||saleforholiday.vin^$document
 ||salehasafdarglobalconsulting.com^$document
+||salehokasports.com^$document
 ||salejcb.de^$document
 ||salelcov.click^$document
 ||salemeds24.com^$document
@@ -301652,6 +301646,7 @@
 ||sidee.xyz^$document
 ||sideeyemothersdinner.xyz^$document
 ||sidehalfra.ga^$document
+||sideinstaller.com^$document
 ||sidencuchisoft.cf^$document
 ||sidening.my.id^$document
 ||sidennabarcha.tk^$document
@@ -316133,6 +316128,7 @@
 ||sunpairecguelo.tk^$document
 ||sunpaym1.world^$document
 ||sunpaysarosugmi.ml^$document
+||sunplux.com^$document
 ||sunpoed.asia^$document
 ||sunpohydcandpholsges.tk^$document
 ||sunpowerprofi.de^$document
@@ -321497,6 +321493,7 @@
 ||tannaeblacnersta.gq^$document
 ||tannalulalnati.tk^$document
 ||tannaverseeta.cf^$document
+||tanner-shoes.com^$document
 ||tannibabforktar.tk^$document
 ||tannighcetbera.tk^$document
 ||tannimurni.tk^$document
@@ -327115,6 +327112,7 @@
 ||thehenryrange.co.uk^$document
 ||thehepsttars.cf^$document
 ||theheraldnewstoday.com^$document
+||thehickorygolfer.com^$document
 ||thehiddenlibrary.xyz^$document
 ||thehjgja561e2p.biz^$document
 ||theholder.org^$document
@@ -332684,7 +332682,6 @@
 ||tlmduc.bar^$document
 ||tlmmnb.bar^$document
 ||tlmp5.tokyo^$document
-||tln-transport.de^$document
 ||tlneln.bar^$document
 ||tlnmjh.tokyo^$document
 ||tlnyj.cyou^$document
@@ -333781,7 +333778,6 @@
 ||toni-greif.de^$document
 ||tonibutse.cf^$document
 ||tonickportatabsynch.ga^$document
-||tonies-de.com^$document
 ||toniesrabattde.com^$document
 ||toniesspielzeug.com^$document
 ||tonightnoteoften.bar^$document
@@ -346191,6 +346187,7 @@
 ||upangioringsleev.tk^$document
 ||upantanboonkdisc.tk^$document
 ||upanymmen.ml^$document
+||upap-papu.post^$document
 ||upaphaptimi.tk^$document
 ||upapver.my.id^$document
 ||upaq507.shop^$document
@@ -362878,6 +362875,7 @@
 ||warmringbangslican.tk^$document
 ||warmstorinfogi.cf^$document
 ||warmthless.best^$document
+||warmthota.com^$document
 ||warmtistpharnidula.cf^$document
 ||warmtofeadowsfitwa.cf^$document
 ||warmuzzparnada.gq^$document
@@ -365095,6 +365093,7 @@
 ||weinekaufen.com^$document
 ||weinemotionen.de^$document
 ||weinesprituosen.com^$document
+||weinfreunoutlet.com^$document
 ||weinfrisch.com^$document
 ||weingartenamrotweinwanderweg.de^$document
 ||weinglossar.eu^$document
@@ -382405,6 +382404,7 @@
 ||ying997.com^$document
 ||ying998.com^$document
 ||ying999.com^$document
+||yinga-vital.de^$document
 ||yingfeidi.com^$document
 ||yinghuawang.com^$document
 ||yingkehz.com^$document
