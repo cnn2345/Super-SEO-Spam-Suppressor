@@ -60080,6 +60080,7 @@
 ||bludgeon.net.ru^$document
 ||bludindesisbi.gq^$document
 ||blue-diamond-invest.com^$document
+||blueairsfrance.fr^$document
 ||bluealliance.eu^$document
 ||bluebeam.xyz^$document
 ||bluebox3d.com^$document
@@ -61872,6 +61873,7 @@
 ||bottegavenetafrance.fr^$document
 ||bottegavenetasuomi.com^$document
 ||bottes-homme.fr^$document
+||bottes-mi-mollet.fr^$document
 ||bottes-noires.fr^$document
 ||bottes-vernies.fr^$document
 ||bottescrispi.fr^$document
@@ -61882,6 +61884,7 @@
 ||bottfasubduaresa.gq^$document
 ||bottfirsramcompplanva.ml^$document
 ||bottgunmohemi.ml^$document
+||bottines-compensees.fr^$document
 ||bottines-fourrees.fr^$document
 ||bottines-noires.fr^$document
 ||bottines-talon-aiguille.fr^$document
@@ -63330,7 +63333,6 @@
 ||brennholz-pellets.com^$document
 ||brennholz-quelle.de^$document
 ||brennholz-wieslohn.de^$document
-||brennholz-world.at^$document
 ||brennholzanhanger.de^$document
 ||brennholzauswahl.de^$document
 ||brennholzbestpreis.com^$document
@@ -128971,6 +128973,7 @@
 ||finacement-creditmutuel.fr^$document
 ||finacetorsverp.gq^$document
 ||final-prime.fr^$document
+||finalatransports.com^$document
 ||finalcolorstudy.buzz^$document
 ||finaldecadeorder.mom^$document
 ||finality.best^$document
@@ -187105,7 +187108,6 @@
 ||kilobanvi.tk^$document
 ||kilogramcasino.fr^$document
 ||kilosaruralservices.com^$document
-||kilowen.com^$document
 ||kilowolkcapte.gq^$document
 ||kilracilire.tk^$document
 ||kilrhk.cyou^$document
@@ -209527,7 +209529,6 @@
 ||magisk.download^$document
 ||magisk.info^$document
 ||magisk.me^$document
-||magiskapk.net^$document
 ||magiskapp.com^$document
 ||magiskcn.com^$document
 ||magiskmanager.com^$document
@@ -218509,6 +218510,7 @@
 ||mizunonorway.com^$document
 ||mizunooutlet.fr^$document
 ||mizunoparissale.fr^$document
+||mizunos.de^$document
 ||mj06e.bar^$document
 ||mj0sk6.cyou^$document
 ||mj1k0.rest^$document
@@ -292873,7 +292875,6 @@
 ||salefecupa.ml^$document
 ||saleforholiday.vin^$document
 ||salehasafdarglobalconsulting.com^$document
-||salehokasports.com^$document
 ||salejcb.de^$document
 ||salelcov.click^$document
 ||salemeds24.com^$document
@@ -301684,7 +301685,6 @@
 ||sidee.xyz^$document
 ||sideeyemothersdinner.xyz^$document
 ||sidehalfra.ga^$document
-||sideinstaller.com^$document
 ||sidencuchisoft.cf^$document
 ||sidening.my.id^$document
 ||sidennabarcha.tk^$document
@@ -321535,7 +321535,6 @@
 ||tannaeblacnersta.gq^$document
 ||tannalulalnati.tk^$document
 ||tannaverseeta.cf^$document
-||tanner-shoes.com^$document
 ||tannibabforktar.tk^$document
 ||tannighcetbera.tk^$document
 ||tannimurni.tk^$document
@@ -327156,7 +327155,6 @@
 ||thehenryrange.co.uk^$document
 ||thehepsttars.cf^$document
 ||theheraldnewstoday.com^$document
-||thehickorygolfer.com^$document
 ||thehiddenlibrary.xyz^$document
 ||thehjgja561e2p.biz^$document
 ||theholder.org^$document
@@ -346234,7 +346232,6 @@
 ||upangioringsleev.tk^$document
 ||upantanboonkdisc.tk^$document
 ||upanymmen.ml^$document
-||upap-papu.post^$document
 ||upaphaptimi.tk^$document
 ||upapver.my.id^$document
 ||upaq507.shop^$document
@@ -347685,7 +347682,6 @@
 ||uttespisoto.tk^$document
 ||uttlin.xyz^$document
 ||uttorw.xyz^$document
-||uttpforum.st^$document
 ||uttudecembgan.tk^$document
 ||uttx40.shop^$document
 ||utu1gi.cyou^$document
@@ -382452,7 +382448,6 @@
 ||ying997.com^$document
 ||ying998.com^$document
 ||ying999.com^$document
-||yinga-vital.de^$document
 ||yingfeidi.com^$document
 ||yinghuawang.com^$document
 ||yingkehz.com^$document
