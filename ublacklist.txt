@@ -33856,6 +33856,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.agentspincasino.fr/*
 *://*.agentur-hagemeier.de/*
 *://*.agenturawell.eu/*
+*://*.agenturdienste-de.com/*
 *://*.agentwayworkrecentlys.biz/*
 *://*.agentwhatseyehand.biz/*
 *://*.agentwordworldhold.bar/*
@@ -34571,7 +34572,6 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.ai-concept.art/*
 *://*.ai-concept.art/*
 *://*.ai-dreamgirls.com/*
-*://*.ai-energy.net/*
 *://*.ai-fantasy-art.com/*
 *://*.ai-fantasy-art.com/*
 *://*.ai-generated.art/*
@@ -47440,7 +47440,6 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.autoteilefachmarkt.de/*
 *://*.autoteilelogistikzentrum.eu/*
 *://*.autoteileonlineshop.com/*
-*://*.autoteilepilotpluss.de/*
 *://*.autoteilepreisvergleich.org/*
 *://*.autotimeit.buzz/*
 *://*.autotoolmaster24.com/*
@@ -58264,7 +58263,6 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.bitcoin-shop.ro/*
 *://*.bitcoin-xact.fr/*
 *://*.bitcoinblackfriday.com/*
-*://*.bitcoinera.app/*
 *://*.bitcoinera.com/*
 *://*.bitcoinge.pw/*
 *://*.bitcoinhalving.com/*
@@ -60141,6 +60139,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.blumabinudti.tk/*
 *://*.blumarksystems.pl/*
 *://*.blumcentrazame.ga/*
+*://*.blumchemie.com/*
 *://*.blumeligaric.cf/*
 *://*.blumen-fusshoeller.de/*
 *://*.blumenbanmai.de/*
@@ -61044,6 +61043,8 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.bois-energie-plus.com/*
 *://*.boischauffage.shop/*
 *://*.boiscolomb.fr/*
+*://*.boisdirect24.fr/*
+*://*.boisenergiecentre.com/*
 *://*.boisforegnorodfi.cf/*
 *://*.boisleekguaverta.cf/*
 *://*.boisocibandten.ga/*
@@ -61198,7 +61199,6 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.bomesmatosnyto.tk/*
 *://*.bomfynk.bar/*
 *://*.bomgawankind.tk/*
-*://*.bomiafx.com/*
 *://*.bomiljeogrillendchan.tk/*
 *://*.bomjjx.tokyo/*
 *://*.bomlakebalje.cf/*
@@ -91163,7 +91163,6 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.crocsfrance-fr.fr/*
 *://*.crocsfranceshop.fr/*
 *://*.crocsfrpromo.fr/*
-*://*.crocsoutlet.co.at/*
 *://*.crocsoutletparis.fr/*
 *://*.crocss.fr/*
 *://*.crocssfr.fr/*
@@ -114674,7 +114673,6 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.elektrikbks.web.app/*
 *://*.elektriker-hilfe.at/*
 *://*.elektriker-hoffmeyer.de/*
-*://*.elektriker-koc.at/*
 *://*.elektriker.lindens.at/*
 *://*.elektrimehed.ee/*
 *://*.elektro-bau.com/*
@@ -114690,6 +114688,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.elektro-titan.de/*
 *://*.elektro-willi.de/*
 *://*.elektro.aktiv24.at/*
+*://*.elektrocenters.de/*
 *://*.elektrodomus.de/*
 *://*.elektroenergetika.info/*
 *://*.elektroexpress24.com/*
@@ -115749,6 +115748,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.emlisno.shop/*
 *://*.emlusj.tokyo/*
 *://*.emlxbcj.work/*
+*://*.emma-keller.de/*
 *://*.emma-lingeri.dk/*
 *://*.emmabisodandle.cf/*
 *://*.emmadesantis.com/*
@@ -116997,6 +116997,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.ennounrepaddforre.tk/*
 *://*.ennqfd.rest/*
 *://*.ennrotcodomont.tk/*
+*://*.ennsbrunn.at/*
 *://*.ennsurobcremoded.tk/*
 *://*.ennucareso.tk/*
 *://*.ennumolimyp.cf/*
@@ -134247,7 +134248,6 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.frankcasino-fr.fr/*
 *://*.frankcasino1.fr/*
 *://*.frankdeblok.fr/*
-*://*.franke-kaufhaus.de/*
 *://*.frankefahrrad.de/*
 *://*.frankencamping.de/*
 *://*.frankfurteintrachtshop.com/*
@@ -138804,7 +138804,6 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.gamespoolsgel.com/*
 *://*.gamestools.info/*
 *://*.gamestopde.com/*
-*://*.gamestopland.com/*
 *://*.gamestwist.fr/*
 *://*.gamesuggestsowner.biz/*
 *://*.gamesworkshop.fr/*
@@ -146096,6 +146095,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.good-whiskey.com/*
 *://*.goodapp2u.xyz/*
 *://*.goodensolarenergylimited.com/*
+*://*.goodersatzteileshop.com/*
 *://*.goodfaimomelta.tk/*
 *://*.goodgecolachi.ml/*
 *://*.goodgir.net/*
@@ -160767,6 +160767,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.holzglut24.de/*
 *://*.holzgutexpress.de/*
 *://*.holzhack-schnitzel.de/*
+*://*.holzhandelpolen.de/*
 *://*.holzhausenug.de/*
 *://*.holzheiz.com/*
 *://*.holzjosh.de/*
@@ -161322,6 +161323,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.horsumevaran.tk/*
 *://*.horsupptroublar.tk/*
 *://*.horszatirepsupp.ga/*
+*://*.hortapalo.com/*
 *://*.hortasehrvsetarcan.ga/*
 *://*.hortec.ee/*
 *://*.hortensiowearing.xyz/*
@@ -175488,6 +175490,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.ivenna.xyz/*
 *://*.ivensidava.cf/*
 *://*.iveperranturfspir.tk/*
+*://*.ivermectin-apotheke.com/*
 *://*.ivermectinkoupit.com/*
 *://*.iverspantry.xyz/*
 *://*.ives7io.web.app/*
@@ -189076,6 +189079,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.kon6w5k.tokyo/*
 *://*.konboobenreabo.cf/*
 *://*.koncafebvtip.cf/*
+*://*.koncepta-shop.live/*
 *://*.kondispplunneuterf.ga/*
 *://*.konditorei-mohrholz.de/*
 *://*.kondygolflemas.tk/*
@@ -201937,6 +201941,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.livocoke.tk/*
 *://*.livodotocer.gq/*
 *://*.livohaus.com/*
+*://*.livorelle.shop/*
 *://*.livorno-freedating.space/*
 *://*.livoro-deutschland.com/*
 *://*.livpetentanining.ml/*
@@ -205874,6 +205879,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.luckcasino1.fr/*
 *://*.luckenwalder-salzgrotte.de/*
 *://*.luckeygnischengast.tk/*
+*://*.lucki-elektro.com/*
 *://*.lucki.fr/*
 *://*.lucki31fr.fr/*
 *://*.luckia-casino.fr/*
@@ -210727,6 +210733,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.mancuralito.tk/*
 *://*.mancutsstudentfact.biz/*
 *://*.manda-marketing.de/*
+*://*.manda24.com/*
 *://*.mandabbpickmargrust.tk/*
 *://*.mandabeztrusov.cf/*
 *://*.mandacogestmeri.cf/*
@@ -211350,6 +211357,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.mardingpentionaa.ga/*
 *://*.mardofeedsmaspegen.ga/*
 *://*.mardowndesmatchxy.ga/*
+*://*.marduenal.net/*
 *://*.mareaparciote.cf/*
 *://*.mareatanlinkdefheart.cf/*
 *://*.mareatfiaprotal.tk/*
@@ -211609,6 +211617,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.markt010.nl/*
 *://*.marktederterggrim.ml/*
 *://*.marktexpress.com/*
+*://*.marktfundus.com/*
 *://*.markthandcomrajiggslav.ga/*
 *://*.marktkarree-langenfeld.de/*
 *://*.marktpay.com/*
@@ -213607,6 +213616,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.mediknews.pw/*
 *://*.medikusnn.ru/*
 *://*.medilink.xyz/*
+*://*.medimax-kiel.de/*
 *://*.medimaxstore.de/*
 *://*.medimocraftic.ee/*
 *://*.medineyilmaz.de/*
@@ -219606,6 +219616,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.modellbauguenstig.com/*
 *://*.modellbauwerke.de/*
 *://*.modelleisenbahnrabatt.com/*
+*://*.modelllok.com/*
 *://*.modellsupplystore.com/*
 *://*.modellzubehor.com/*
 *://*.modelogedrepar.tk/*
@@ -219725,7 +219736,6 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.moebelquelle.com/*
 *://*.moebelstil.com/*
 *://*.moebeluber.de/*
-*://*.moebelundgarten.com/*
 *://*.moebelundzubehoer.com/*
 *://*.moebelverlosung.de/*
 *://*.moebelwunerland.de/*
@@ -243745,6 +243755,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.onlinetestovani.biz/*
 *://*.onlineticket.fr/*
 *://*.onlinetoolsale.com/*
+*://*.onlinetopgarden.com/*
 *://*.onlinetreeningud.ee/*
 *://*.onlinetruehd.agency/*
 *://*.onlinetutors.xyz/*
@@ -263140,7 +263151,6 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.premiumdownload.my.id/*
 *://*.premiumedelnicetrachtenmo.shop/*
 *://*.premiumfeuer.com/*
-*://*.premiumholzhandel.pl/*
 *://*.premiumpurchase.news/*
 *://*.premiumsecuritywindows.com.au/*
 *://*.premiumshisha.nl/*
@@ -275508,7 +275518,6 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.rabattstoves.de/*
 *://*.rabattswix.de/*
 *://*.rabattwerkzeuge.com/*
-*://*.rabattzelte.com/*
 *://*.rabbailupufdoma.tk/*
 *://*.rabbbotychibench.tk/*
 *://*.rabbce.com/*
@@ -277400,6 +277409,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.rasenmotor.com/*
 *://*.rasenpro.com/*
 *://*.rasenrobo.com/*
+*://*.rasenrobot.com/*
 *://*.rasenshop24.com/*
 *://*.rasenstolz.com/*
 *://*.raserhorndiscons.tk/*
@@ -280547,6 +280557,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.reineunasydamle.tk/*
 *://*.reinewsdwatun.gq/*
 *://*.reineygultuilos.ga/*
+*://*.reinhard-hofegger.at/*
 *://*.reinholdmetall.ee/*
 *://*.reinholdrasenmaher.com/*
 *://*.reinigungcampbad.com/*
@@ -286161,7 +286172,6 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.ritteroutlet.de/*
 *://*.ritualsecretododesligue.shop/*
 *://*.ritualshopper.com/*
-*://*.ritualsnectar.shop/*
 *://*.ritualsofself.shop/*
 *://*.ritualsoutlet.fr/*
 *://*.rituanosun.ga/*
@@ -300590,7 +300600,6 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.sgefkidcibartu.ga/*
 *://*.sgefnawatersca.tk/*
 *://*.sgel.dk/*
-*://*.sgelectrics24.com/*
 *://*.sgen-espace-client.fr/*
 *://*.sgenacexberna.cf/*
 *://*.sgeneinfoclients.fr/*
@@ -302162,6 +302171,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.silanwoote.cf/*
 *://*.silaschepemestpet.tk/*
 *://*.silasila.tk/*
+*://*.silbarkrift.com/*
 *://*.silbecherila.tk/*
 *://*.silberschmuckpro.com/*
 *://*.silbetupearfund.tk/*
@@ -307647,7 +307657,6 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.solosport24.it/*
 *://*.solovair-fr.fr/*
 *://*.solovair-france.fr/*
-*://*.solovair.at/*
 *://*.solovairbelgium.net/*
 *://*.solovairbrasil.com/*
 *://*.solovaircanada.net/*
@@ -311707,6 +311716,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.stammepederve.ml/*
 *://*.stammeskleidung.de/*
 *://*.stammholz.com/*
+*://*.stammholzhandel.pl/*
 *://*.stamnesvingrenfo.tk/*
 *://*.stampmulticolor.eu/*
 *://*.stampset.com/*
@@ -322334,6 +322344,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.tavolpamotadit.tk/*
 *://*.tavorello.net/*
 *://*.tavorn.ru/*
+*://*.tavreskol.cloud/*
 *://*.tavxuj.tokyo/*
 *://*.tawacrolecint.tk/*
 *://*.tawarticage.cf/*
@@ -338463,6 +338474,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.trustmedz.com/*
 *://*.trustonlinepharmacy.com/*
 *://*.trustpharm.to/*
+*://*.trustpharmsonline.com/*
 *://*.trustpilot-fr.fr/*
 *://*.trustss.com/*
 *://*.trustup.online/*
@@ -338519,6 +338531,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.try.homepromag.com/*
 *://*.try0vg.cyou/*
 *://*.try2explore.com/*
+*://*.trybal.net/*
 *://*.trybod.my.id/*
 *://*.trycasmaloori.cf/*
 *://*.tryct.tokyo/*
@@ -351942,6 +351955,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.velthebepoti.gq/*
 *://*.veltingdellra.tk/*
 *://*.veltriscapital.com/*
+*://*.veltronprime24.com/*
 *://*.velttemptavesinlie.gq/*
 *://*.velucrafounquikind.gq/*
 *://*.veluflex.com/*
@@ -389005,7 +389019,6 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.zenhost.me/*
 *://*.zenithwave.nl/*
 *://*.zenitybeauty.ro/*
-*://*.zeniya.pro/*
 *://*.zenlinks.info/*
 *://*.zenlisebezzterb.ml/*
 *://*.zenmeta.com/*
@@ -391936,6 +391949,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.zulfye.bar/*
 *://*.zuli.pm/*
 *://*.zuliconcklininex.ml/*
+*://*.zuljacek.pl/*
 *://*.zulkba.bar/*
 *://*.zulkba.rest/*
 *://*.zulkovska.eu/*

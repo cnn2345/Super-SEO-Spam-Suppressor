@@ -33855,6 +33855,7 @@
 ||agentspincasino.fr^$document
 ||agentur-hagemeier.de^$document
 ||agenturawell.eu^$document
+||agenturdienste-de.com^$document
 ||agentwayworkrecentlys.biz^$document
 ||agentwhatseyehand.biz^$document
 ||agentwordworldhold.bar^$document
@@ -34570,7 +34571,6 @@
 ||ai-concept.art^$document
 ||ai-concept.art^$document
 ||ai-dreamgirls.com^$document
-||ai-energy.net^$document
 ||ai-fantasy-art.com^$document
 ||ai-fantasy-art.com^$document
 ||ai-generated.art^$document
@@ -47439,7 +47439,6 @@
 ||autoteilefachmarkt.de^$document
 ||autoteilelogistikzentrum.eu^$document
 ||autoteileonlineshop.com^$document
-||autoteilepilotpluss.de^$document
 ||autoteilepreisvergleich.org^$document
 ||autotimeit.buzz^$document
 ||autotoolmaster24.com^$document
@@ -58263,7 +58262,6 @@
 ||bitcoin-shop.ro^$document
 ||bitcoin-xact.fr^$document
 ||bitcoinblackfriday.com^$document
-||bitcoinera.app^$document
 ||bitcoinera.com^$document
 ||bitcoinge.pw^$document
 ||bitcoinhalving.com^$document
@@ -60140,6 +60138,7 @@
 ||blumabinudti.tk^$document
 ||blumarksystems.pl^$document
 ||blumcentrazame.ga^$document
+||blumchemie.com^$document
 ||blumeligaric.cf^$document
 ||blumen-fusshoeller.de^$document
 ||blumenbanmai.de^$document
@@ -61043,6 +61042,8 @@
 ||bois-energie-plus.com^$document
 ||boischauffage.shop^$document
 ||boiscolomb.fr^$document
+||boisdirect24.fr^$document
+||boisenergiecentre.com^$document
 ||boisforegnorodfi.cf^$document
 ||boisleekguaverta.cf^$document
 ||boisocibandten.ga^$document
@@ -61197,7 +61198,6 @@
 ||bomesmatosnyto.tk^$document
 ||bomfynk.bar^$document
 ||bomgawankind.tk^$document
-||bomiafx.com^$document
 ||bomiljeogrillendchan.tk^$document
 ||bomjjx.tokyo^$document
 ||bomlakebalje.cf^$document
@@ -91162,7 +91162,6 @@
 ||crocsfrance-fr.fr^$document
 ||crocsfranceshop.fr^$document
 ||crocsfrpromo.fr^$document
-||crocsoutlet.co.at^$document
 ||crocsoutletparis.fr^$document
 ||crocss.fr^$document
 ||crocssfr.fr^$document
@@ -114673,7 +114672,6 @@
 ||elektrikbks.web.app^$document
 ||elektriker-hilfe.at^$document
 ||elektriker-hoffmeyer.de^$document
-||elektriker-koc.at^$document
 ||elektriker.lindens.at^$document
 ||elektrimehed.ee^$document
 ||elektro-bau.com^$document
@@ -114689,6 +114687,7 @@
 ||elektro-titan.de^$document
 ||elektro-willi.de^$document
 ||elektro.aktiv24.at^$document
+||elektrocenters.de^$document
 ||elektrodomus.de^$document
 ||elektroenergetika.info^$document
 ||elektroexpress24.com^$document
@@ -115748,6 +115747,7 @@
 ||emlisno.shop^$document
 ||emlusj.tokyo^$document
 ||emlxbcj.work^$document
+||emma-keller.de^$document
 ||emma-lingeri.dk^$document
 ||emmabisodandle.cf^$document
 ||emmadesantis.com^$document
@@ -116996,6 +116996,7 @@
 ||ennounrepaddforre.tk^$document
 ||ennqfd.rest^$document
 ||ennrotcodomont.tk^$document
+||ennsbrunn.at^$document
 ||ennsurobcremoded.tk^$document
 ||ennucareso.tk^$document
 ||ennumolimyp.cf^$document
@@ -134246,7 +134247,6 @@
 ||frankcasino-fr.fr^$document
 ||frankcasino1.fr^$document
 ||frankdeblok.fr^$document
-||franke-kaufhaus.de^$document
 ||frankefahrrad.de^$document
 ||frankencamping.de^$document
 ||frankfurteintrachtshop.com^$document
@@ -138803,7 +138803,6 @@
 ||gamespoolsgel.com^$document
 ||gamestools.info^$document
 ||gamestopde.com^$document
-||gamestopland.com^$document
 ||gamestwist.fr^$document
 ||gamesuggestsowner.biz^$document
 ||gamesworkshop.fr^$document
@@ -146095,6 +146094,7 @@
 ||good-whiskey.com^$document
 ||goodapp2u.xyz^$document
 ||goodensolarenergylimited.com^$document
+||goodersatzteileshop.com^$document
 ||goodfaimomelta.tk^$document
 ||goodgecolachi.ml^$document
 ||goodgir.net^$document
@@ -160766,6 +160766,7 @@
 ||holzglut24.de^$document
 ||holzgutexpress.de^$document
 ||holzhack-schnitzel.de^$document
+||holzhandelpolen.de^$document
 ||holzhausenug.de^$document
 ||holzheiz.com^$document
 ||holzjosh.de^$document
@@ -161321,6 +161322,7 @@
 ||horsumevaran.tk^$document
 ||horsupptroublar.tk^$document
 ||horszatirepsupp.ga^$document
+||hortapalo.com^$document
 ||hortasehrvsetarcan.ga^$document
 ||hortec.ee^$document
 ||hortensiowearing.xyz^$document
@@ -175487,6 +175489,7 @@
 ||ivenna.xyz^$document
 ||ivensidava.cf^$document
 ||iveperranturfspir.tk^$document
+||ivermectin-apotheke.com^$document
 ||ivermectinkoupit.com^$document
 ||iverspantry.xyz^$document
 ||ives7io.web.app^$document
@@ -189075,6 +189078,7 @@
 ||kon6w5k.tokyo^$document
 ||konboobenreabo.cf^$document
 ||koncafebvtip.cf^$document
+||koncepta-shop.live^$document
 ||kondispplunneuterf.ga^$document
 ||konditorei-mohrholz.de^$document
 ||kondygolflemas.tk^$document
@@ -201936,6 +201940,7 @@
 ||livocoke.tk^$document
 ||livodotocer.gq^$document
 ||livohaus.com^$document
+||livorelle.shop^$document
 ||livorno-freedating.space^$document
 ||livoro-deutschland.com^$document
 ||livpetentanining.ml^$document
@@ -205873,6 +205878,7 @@
 ||luckcasino1.fr^$document
 ||luckenwalder-salzgrotte.de^$document
 ||luckeygnischengast.tk^$document
+||lucki-elektro.com^$document
 ||lucki.fr^$document
 ||lucki31fr.fr^$document
 ||luckia-casino.fr^$document
@@ -210726,6 +210732,7 @@
 ||mancuralito.tk^$document
 ||mancutsstudentfact.biz^$document
 ||manda-marketing.de^$document
+||manda24.com^$document
 ||mandabbpickmargrust.tk^$document
 ||mandabeztrusov.cf^$document
 ||mandacogestmeri.cf^$document
@@ -211349,6 +211356,7 @@
 ||mardingpentionaa.ga^$document
 ||mardofeedsmaspegen.ga^$document
 ||mardowndesmatchxy.ga^$document
+||marduenal.net^$document
 ||mareaparciote.cf^$document
 ||mareatanlinkdefheart.cf^$document
 ||mareatfiaprotal.tk^$document
@@ -211608,6 +211616,7 @@
 ||markt010.nl^$document
 ||marktederterggrim.ml^$document
 ||marktexpress.com^$document
+||marktfundus.com^$document
 ||markthandcomrajiggslav.ga^$document
 ||marktkarree-langenfeld.de^$document
 ||marktpay.com^$document
@@ -213606,6 +213615,7 @@
 ||mediknews.pw^$document
 ||medikusnn.ru^$document
 ||medilink.xyz^$document
+||medimax-kiel.de^$document
 ||medimaxstore.de^$document
 ||medimocraftic.ee^$document
 ||medineyilmaz.de^$document
@@ -219605,6 +219615,7 @@
 ||modellbauguenstig.com^$document
 ||modellbauwerke.de^$document
 ||modelleisenbahnrabatt.com^$document
+||modelllok.com^$document
 ||modellsupplystore.com^$document
 ||modellzubehor.com^$document
 ||modelogedrepar.tk^$document
@@ -219724,7 +219735,6 @@
 ||moebelquelle.com^$document
 ||moebelstil.com^$document
 ||moebeluber.de^$document
-||moebelundgarten.com^$document
 ||moebelundzubehoer.com^$document
 ||moebelverlosung.de^$document
 ||moebelwunerland.de^$document
@@ -243744,6 +243754,7 @@
 ||onlinetestovani.biz^$document
 ||onlineticket.fr^$document
 ||onlinetoolsale.com^$document
+||onlinetopgarden.com^$document
 ||onlinetreeningud.ee^$document
 ||onlinetruehd.agency^$document
 ||onlinetutors.xyz^$document
@@ -263139,7 +263150,6 @@
 ||premiumdownload.my.id^$document
 ||premiumedelnicetrachtenmo.shop^$document
 ||premiumfeuer.com^$document
-||premiumholzhandel.pl^$document
 ||premiumpurchase.news^$document
 ||premiumsecuritywindows.com.au^$document
 ||premiumshisha.nl^$document
@@ -275507,7 +275517,6 @@
 ||rabattstoves.de^$document
 ||rabattswix.de^$document
 ||rabattwerkzeuge.com^$document
-||rabattzelte.com^$document
 ||rabbailupufdoma.tk^$document
 ||rabbbotychibench.tk^$document
 ||rabbce.com^$document
@@ -277399,6 +277408,7 @@
 ||rasenmotor.com^$document
 ||rasenpro.com^$document
 ||rasenrobo.com^$document
+||rasenrobot.com^$document
 ||rasenshop24.com^$document
 ||rasenstolz.com^$document
 ||raserhorndiscons.tk^$document
@@ -280546,6 +280556,7 @@
 ||reineunasydamle.tk^$document
 ||reinewsdwatun.gq^$document
 ||reineygultuilos.ga^$document
+||reinhard-hofegger.at^$document
 ||reinholdmetall.ee^$document
 ||reinholdrasenmaher.com^$document
 ||reinigungcampbad.com^$document
@@ -286160,7 +286171,6 @@
 ||ritteroutlet.de^$document
 ||ritualsecretododesligue.shop^$document
 ||ritualshopper.com^$document
-||ritualsnectar.shop^$document
 ||ritualsofself.shop^$document
 ||ritualsoutlet.fr^$document
 ||rituanosun.ga^$document
@@ -300589,7 +300599,6 @@
 ||sgefkidcibartu.ga^$document
 ||sgefnawatersca.tk^$document
 ||sgel.dk^$document
-||sgelectrics24.com^$document
 ||sgen-espace-client.fr^$document
 ||sgenacexberna.cf^$document
 ||sgeneinfoclients.fr^$document
@@ -302161,6 +302170,7 @@
 ||silanwoote.cf^$document
 ||silaschepemestpet.tk^$document
 ||silasila.tk^$document
+||silbarkrift.com^$document
 ||silbecherila.tk^$document
 ||silberschmuckpro.com^$document
 ||silbetupearfund.tk^$document
@@ -307646,7 +307656,6 @@
 ||solosport24.it^$document
 ||solovair-fr.fr^$document
 ||solovair-france.fr^$document
-||solovair.at^$document
 ||solovairbelgium.net^$document
 ||solovairbrasil.com^$document
 ||solovaircanada.net^$document
@@ -311706,6 +311715,7 @@
 ||stammepederve.ml^$document
 ||stammeskleidung.de^$document
 ||stammholz.com^$document
+||stammholzhandel.pl^$document
 ||stamnesvingrenfo.tk^$document
 ||stampmulticolor.eu^$document
 ||stampset.com^$document
@@ -322333,6 +322343,7 @@
 ||tavolpamotadit.tk^$document
 ||tavorello.net^$document
 ||tavorn.ru^$document
+||tavreskol.cloud^$document
 ||tavxuj.tokyo^$document
 ||tawacrolecint.tk^$document
 ||tawarticage.cf^$document
@@ -338462,6 +338473,7 @@
 ||trustmedz.com^$document
 ||trustonlinepharmacy.com^$document
 ||trustpharm.to^$document
+||trustpharmsonline.com^$document
 ||trustpilot-fr.fr^$document
 ||trustss.com^$document
 ||trustup.online^$document
@@ -338518,6 +338530,7 @@
 ||try.homepromag.com^$document
 ||try0vg.cyou^$document
 ||try2explore.com^$document
+||trybal.net^$document
 ||trybod.my.id^$document
 ||trycasmaloori.cf^$document
 ||tryct.tokyo^$document
@@ -351941,6 +351954,7 @@
 ||velthebepoti.gq^$document
 ||veltingdellra.tk^$document
 ||veltriscapital.com^$document
+||veltronprime24.com^$document
 ||velttemptavesinlie.gq^$document
 ||velucrafounquikind.gq^$document
 ||veluflex.com^$document
@@ -389004,7 +389018,6 @@
 ||zenhost.me^$document
 ||zenithwave.nl^$document
 ||zenitybeauty.ro^$document
-||zeniya.pro^$document
 ||zenlinks.info^$document
 ||zenlisebezzterb.ml^$document
 ||zenmeta.com^$document
@@ -391935,6 +391948,7 @@
 ||zulfye.bar^$document
 ||zuli.pm^$document
 ||zuliconcklininex.ml^$document
+||zuljacek.pl^$document
 ||zulkba.bar^$document
 ||zulkba.rest^$document
 ||zulkovska.eu^$document
