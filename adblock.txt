@@ -42144,7 +42144,6 @@
 ||apollodentalcentre.xyz^$document
 ||apollona.ee^$document
 ||apolloniosoluzioni.it^$document
-||apollus24.com^$document
 ||apollus24.com.com^$document
 ||apolm.xyz^$document
 ||apologi46impart.racing^$document
@@ -61255,7 +61254,6 @@
 ||bongacam.fr^$document
 ||bongacams.re^$document
 ||bongochat.de^$document
-||bongochat.me^$document
 ||bonhellhahandtun.tk^$document
 ||bonhourmadame.fr^$document
 ||bonicatocaxy.ga^$document
@@ -77552,6 +77550,7 @@
 ||chilwiribowhoufan.cf^$document
 ||chimacakara.ga^$document
 ||chimavolthengerp.tk^$document
+||chimballsas.com^$document
 ||chimedaful.tk^$document
 ||chimembtalisboi.ml^$document
 ||chimeneasyaccesorios.es^$document
@@ -121574,7 +121573,6 @@
 ||eu-venum.shop^$document
 ||eu.bagsvalley.cn^$document
 ||eu.fwbdl.com^$document
-||eu.zooplusclub.com^$document
 ||eu0nua.xyz^$document
 ||eu13niu.cyou^$document
 ||eu18r.tokyo^$document
@@ -140826,7 +140824,6 @@
 ||generators.art^$document
 ||generazionearcoes.it^$document
 ||genereli.fr^$document
-||genericeupills.com^$document
 ||generika-original.com^$document
 ||generika-profi.shop^$document
 ||genes-ensai.fr^$document
@@ -144060,7 +144057,6 @@
 ||glanlavawhomosis.ml^$document
 ||glanosdesurdblog.tk^$document
 ||glanunobbronal.ml^$document
-||glanzlampen.com^$document
 ||glanzschuh.com^$document
 ||glaphu.xyz^$document
 ||glararunidflow.ga^$document
@@ -145822,7 +145818,6 @@
 ||goldnada.tk^$document
 ||goldnombdrubworti.cf^$document
 ||goldnpanda.fr^$document
-||goldofficemaster.com^$document
 ||goldpandacasino.fr^$document
 ||goldparlockderough.tk^$document
 ||goldpatamapebur.cf^$document
@@ -173170,6 +173165,7 @@
 ||investmentswiss.com^$document
 ||investmenttypes.buzz^$document
 ||investpremier.fr^$document
+||investproai.fr^$document
 ||investsierraleone.biz^$document
 ||invesurnere.cf^$document
 ||invetuvitjugg.tk^$document
@@ -182451,7 +182447,6 @@
 ||juxvaponeke.tk^$document
 ||juyaka.tokyo^$document
 ||juz2ha.shop^$document
-||juzjtvud.shop^$document
 ||juznotiresunti.ml^$document
 ||juzpcesbverkymo.tk^$document
 ||juzpphilbtextchea.ml^$document
@@ -184790,6 +184785,7 @@
 ||katzderti.cf^$document
 ||katzende.de^$document
 ||katzenquatsch.de^$document
+||katzenweltde.com^$document
 ||katzenweltde.de^$document
 ||katzenzeithavelland.de^$document
 ||katznanbaffhanra.ga^$document
@@ -204811,6 +204807,7 @@
 ||lovellis.website^$document
 ||lovelsdere.tk^$document
 ||lovely-sweet-nude.com^$document
+||lovelyiqar.click^$document
 ||lovelysweet-nude.com^$document
 ||loveoutlet.fr^$document
 ||lovepluslogic.com^$document
@@ -211558,6 +211555,7 @@
 ||marketbarogmbh.de^$document
 ||marketbistrita.ro^$document
 ||marketbreakstate.biz^$document
+||marketct.com^$document
 ||marketestablish.biz^$document
 ||marketfinances.xyz^$document
 ||marketguru.eu^$document
@@ -232022,6 +232020,7 @@
 ||nextbet7.fr^$document
 ||nextbinary.com^$document
 ||nextcar.xyz^$document
+||nextchain.at^$document
 ||nextcosculomasa.gq^$document
 ||nextdetictasu.cf^$document
 ||nextdiffusion.ai^$document
@@ -235994,7 +235993,6 @@
 ||noodkagarefme.gq^$document
 ||noodle-point.com^$document
 ||noodv.com^$document
-||nookgobay.com^$document
 ||nookhavenz.com^$document
 ||nookproperty.com.au^$document
 ||noonkanndelnemahdist.gq^$document
@@ -260803,7 +260801,6 @@
 ||pooldayshop.shop^$document
 ||pooldealsus.com^$document
 ||poole-emploi.fr^$document
-||poolfreunde.com^$document
 ||poolheaterpump.com^$document
 ||poolin.fr^$document
 ||poollogin.com^$document
@@ -264005,6 +264002,7 @@
 ||primassigtohaphi.tk^$document
 ||primatinwe.tk^$document
 ||primavaraxr400.site^$document
+||primavo24.de^$document
 ||primazgranolper.cf^$document
 ||primcalbosi.web.app^$document
 ||primchouetosenge.ga^$document
@@ -265396,7 +265394,6 @@
 ||prodys.eu^$document
 ||proer.my.id^$document
 ||proestilo.eu^$document
-||prof-vet.com^$document
 ||prof-zao.ru^$document
 ||profabatex.tk^$document
 ||profabclogpalte.ml^$document
@@ -276427,7 +276424,6 @@
 ||raiscoraseqspirnia.tk^$document
 ||raiseaficonpo.tk^$document
 ||raisedeadseemthings.bar^$document
-||raisefx.com^$document
 ||raisehittowards.bar^$document
 ||raiseitstonight.biz^$document
 ||raiselifephysical.biz^$document
@@ -312154,6 +312150,7 @@
 ||startoptions.com^$document
 ||startoucyclworlfark.gq^$document
 ||startprimevid.fr^$document
+||startrade.co^$document
 ||startroomsrichs.rest^$document
 ||startupfit.org^$document
 ||startupjunkies.eu^$document
